@@ -1,0 +1,928 @@
+{
+ "made": "2026-12-06",
+ "made_by": "ANCHOR_improved/reports/audit25/scripts/analyze_audit25.py",
+ "convention": "ANCHOR_composite - X per case (each method on its own filled pixels; cases where any compared run is unscored are dropped from both), runs averaged per case, mean per night, paired 7-night moving-block bootstrap over date-sorted nights (compile_results.block_bootstrap: 10,000 resamples, rng 0); nights_won_by_composite = share of nights with higher R2 / lower MAE (analyze_baselines24.paired)",
+ "sets": {
+  "track_A": {
+   "CMViT": {
+    "cases": 8550,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.014548530097465887,
+     "ci95": [
+      0.010185188123781672,
+      0.01921436111500974
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 0.8713450292397661
+    },
+    "MAE": {
+     "night_mean_delta": -0.33932925617933724,
+     "ci95": [
+      -0.39280296277972704,
+      -0.2938896012670566
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "NASA temporal": {
+    "cases": 8550,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.08575445477582846,
+     "ci95": [
+      0.05161620791910332,
+      0.1337677143216374
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 0.9415204678362573
+    },
+    "MAE": {
+     "night_mean_delta": -0.7479508509161793,
+     "ci95": [
+      -1.3075638142222223,
+      -0.39402049008089673
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "CRYSTAL (published)": {
+    "cases": 8550,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.069749921208577,
+     "ci95": [
+      0.04498327948343079,
+      0.09998320748440545
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 0.9766081871345029
+    },
+    "MAE": {
+     "night_mean_delta": -0.44613075196881097,
+     "ci95": [
+      -0.6209391176695908,
+      -0.2998882861559455
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "Hao et al. (published)": {
+    "cases": 8550,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.0849099128576998,
+     "ci95": [
+      0.07240161362612087,
+      0.10050482754269004
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -0.6213227016530214,
+     "ci95": [
+      -0.8611416342189083,
+      -0.4529200676643274
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "Senseiver": {
+    "cases": 8550,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.08749996502923978,
+     "ci95": [
+      0.08273136418615985,
+      0.0927710835448343
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 0.9941520467836257
+    },
+    "MAE": {
+     "night_mean_delta": -0.5238605179337232,
+     "ci95": [
+      -0.6441344305243664,
+      -0.43959483125731
+     ],
+     "nights": 171,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "track_B_all": {
+   "CMViT": {
+    "cases": 2835,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.0390889209224259,
+     "ci95": [
+      0.03036452540984173,
+      0.048863860178467174
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.9629629629629629
+    },
+    "MAE": {
+     "night_mean_delta": -0.8539372671450876,
+     "ci95": [
+      -0.9206416547672224,
+      -0.8036040423293156
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "NASA temporal": {
+    "cases": 2835,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.034650718499615055,
+     "ci95": [
+      0.02304967702769706,
+      0.04494516475288714
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.9259259259259259
+    },
+    "MAE": {
+     "night_mean_delta": -0.36865348722946967,
+     "ci95": [
+      -0.4774445572664468,
+      -0.24532005196200835
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "CRYSTAL (published)": {
+    "cases": 2835,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.03286119858906526,
+     "ci95": [
+      0.02517648095825987,
+      0.035871019091710754
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.9629629629629629
+    },
+    "MAE": {
+     "night_mean_delta": -0.23871644232804232,
+     "ci95": [
+      -0.26340352030276304,
+      -0.1738521878071723
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "Hao et al. (published)": {
+    "cases": 2835,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.06218987971781305,
+     "ci95": [
+      0.04964096254085832,
+      0.07504057304291593
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -0.38725714151675483,
+     "ci95": [
+      -0.4565851201552028,
+      -0.30871781490476197
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "Senseiver": {
+    "cases": 2835,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.12333242339800118,
+     "ci95": [
+      0.11833173457378013,
+      0.1300835477189888
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -0.5810438952380952,
+     "ci95": [
+      -0.63443032404174,
+      -0.5223706850117579
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "track_B_80": {
+   "CMViT": {
+    "cases": 567,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.07975395044240832,
+     "ci95": [
+      0.06307069637461368,
+      0.10253844682377652
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.9876543209876543
+    },
+    "MAE": {
+     "night_mean_delta": -2.850477921532292,
+     "ci95": [
+      -3.0425589413247844,
+      -2.686306219697561
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "NASA temporal": {
+    "cases": 567,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.014452609119102318,
+     "ci95": [
+      0.0021179215777609546,
+      0.026107365585301166
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.5802469135802469
+    },
+    "MAE": {
+     "night_mean_delta": -0.2950340690832441,
+     "ci95": [
+      -0.4003917726571434,
+      -0.17340576034205124
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.9012345679012346
+    }
+   },
+   "CRYSTAL (published)": {
+    "cases": 567,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.015793349630645187,
+     "ci95": [
+      0.006925376250332031,
+      0.020087777508468373
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.7160493827160493
+    },
+    "MAE": {
+     "night_mean_delta": -0.20674110279782415,
+     "ci95": [
+      -0.23525284303756508,
+      -0.1334500711097544
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.8641975308641975
+    }
+   },
+   "Hao et al. (published)": {
+    "cases": 567,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.04827695815046313,
+     "ci95": [
+      0.033554738770239824,
+      0.06621779152367434
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.9876543209876543
+    },
+    "MAE": {
+     "night_mean_delta": -0.346577030879779,
+     "ci95": [
+      -0.38246549108386746,
+      -0.3003541920639087
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 0.9629629629629629
+    }
+   },
+   "Senseiver": {
+    "cases": 567,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.18725570025020505,
+     "ci95": [
+      0.1690810690391238,
+      0.21452428681631097
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -0.9768533791647471,
+     "ci95": [
+      -1.0748718055088162,
+      -0.8769155201730924
+     ],
+     "nights": 81,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "phoenix_zero_shot__ANCHOR_composite (city norm)": {
+   "CMViT (city norm)": {
+    "cases": 14150,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": -0.003638801012956423,
+     "ci95": [
+      -0.005435629756772679,
+      -0.0021927536207302697
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 0.26501766784452296
+    },
+    "MAE": {
+     "night_mean_delta": -0.2769923042402827,
+     "ci95": [
+      -0.3243157746007067,
+      -0.22861717312544172
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 0.9787985865724381
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 14150,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.017307874252061248,
+     "ci95": [
+      0.014130832645465257,
+      0.019744038644876335
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 0.9328621908127208
+    },
+    "MAE": {
+     "night_mean_delta": -0.7899696361837456,
+     "ci95": [
+      -0.8564940581083629,
+      -0.7058078550064781
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "phoenix_zero_shot__ANCHOR_composite (Columbus norm)": {
+   "CMViT (city norm)": {
+    "cases": 14150,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.010204558068315663,
+     "ci95": [
+      0.009012082929328613,
+      0.011418673995288568
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 0.9964664310954063
+    },
+    "MAE": {
+     "night_mean_delta": -0.6124200396937575,
+     "ci95": [
+      -0.6476365940400471,
+      -0.5760719304976442
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 14150,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.031151233333333337,
+     "ci95": [
+      0.028312295077738518,
+      0.033375331611307416
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -1.12539737163722,
+     "ci95": [
+      -1.1995143630217904,
+      -1.0331623698733805
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "phoenix_fine_tuned": {
+   "reference": "CMViT-ft",
+   "CMViT-ft": {
+    "cases": 14150,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.008339011118963487,
+     "ci95": [
+      0.005047319249116613,
+      0.014010059219081274
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 0.9611307420494699
+    },
+    "MAE": {
+     "night_mean_delta": -0.3382376602355713,
+     "ci95": [
+      -0.3590561974416962,
+      -0.317927765631331
+     ],
+     "nights": 283,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "dfw_zero_shot__ANCHOR_composite (city norm)": {
+   "CMViT (city norm)": {
+    "cases": 10500,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": -0.019208637619047612,
+     "ci95": [
+      -0.03171225151349205,
+      0.00010704440079365942
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 0.18571428571428572
+    },
+    "MAE": {
+     "night_mean_delta": -0.1261915001904762,
+     "ci95": [
+      -0.39116319935238086,
+      0.08914974028095239
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 0.5285714285714286
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 10500,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.19943747923809524,
+     "ci95": [
+      0.17384712605317462,
+      0.21862845016904764
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 0.9952380952380953
+    },
+    "MAE": {
+     "night_mean_delta": -4.762634941809524,
+     "ci95": [
+      -5.2445482475730145,
+      -4.166635497590476
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "dfw_zero_shot__ANCHOR_composite (Columbus norm)": {
+   "CMViT (city norm)": {
+    "cases": 10500,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.02376930555555556,
+     "ci95": [
+      0.012968168670634923,
+      0.0424767637
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 0.9571428571428572
+    },
+    "MAE": {
+     "night_mean_delta": -1.2762228282222225,
+     "ci95": [
+      -1.4468230132031747,
+      -1.134601864893651
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 10500,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.2424154224126984,
+     "ci95": [
+      0.21455216139920638,
+      0.2636297035071428
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -5.91266626984127,
+     "ci95": [
+      -6.4281910856039675,
+      -5.250507702073015
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "dfw_fine_tuned": {
+   "reference": "CMViT (city norm)",
+   "CMViT (city norm)": {
+    "cases": 10500,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.038632956158730164,
+     "ci95": [
+      0.026891062375396835,
+      0.057861789213492075
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -1.4943113782857143,
+     "ci95": [
+      -1.6536014125603176,
+      -1.3512948717952382
+     ],
+     "nights": 210,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "cairo_zero_shot__ANCHOR_composite (city norm)": {
+   "CMViT (city norm)": {
+    "cases": 13400,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": -0.01287377878109452,
+     "ci95": [
+      -0.01804730432898009,
+      -0.008266652197139297
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 0.2873134328358209
+    },
+    "MAE": {
+     "night_mean_delta": -0.13800847542288563,
+     "ci95": [
+      -0.22944257934079612,
+      -0.054704147986318494
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 0.5335820895522388
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 13400,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.06322025890547263,
+     "ci95": [
+      0.05268370158022388,
+      0.07337938149813432
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 0.9402985074626866
+    },
+    "MAE": {
+     "night_mean_delta": -1.7635795885572139,
+     "ci95": [
+      -1.9571896747991295,
+      -1.5554446067456469
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 0.9776119402985075
+    }
+   }
+  },
+  "cairo_zero_shot__ANCHOR_composite (Columbus norm)": {
+   "CMViT (city norm)": {
+    "cases": 13400,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.015039299626865675,
+     "ci95": [
+      0.011774264914800998,
+      0.018729044456467666
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 0.8208955223880597
+    },
+    "MAE": {
+     "night_mean_delta": -0.8645462931094529,
+     "ci95": [
+      -0.9253211083016168,
+      -0.8084057266579603
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 13400,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.09113333731343284,
+     "ci95": [
+      0.0795404650068408,
+      0.1031284907754975
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 0.9850746268656716
+    },
+    "MAE": {
+     "night_mean_delta": -2.490117406243781,
+     "ci95": [
+      -2.702903787983209,
+      -2.255203944797264
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "cairo_fine_tuned": {
+   "reference": "CMViT (city norm)",
+   "CMViT (city norm)": {
+    "cases": 13400,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.03467265213930349,
+     "ci95": [
+      0.030583173253109466,
+      0.039368433238184085
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -1.1629224554477613,
+     "ci95": [
+      -1.2306010969962686,
+      -1.097350562478234
+     ],
+     "nights": 268,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "paris_zero_shot__ANCHOR_composite (city norm)": {
+   "CMViT (city norm)": {
+    "cases": 6750,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.026696818814814817,
+     "ci95": [
+      0.011912954354320989,
+      0.05183937875925924
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 0.7555555555555555
+    },
+    "MAE": {
+     "night_mean_delta": -0.6455883325432098,
+     "ci95": [
+      -0.8445279431864199,
+      -0.49468654306172843
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 0.9629629629629629
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 6750,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.007308214074074082,
+     "ci95": [
+      -0.00021799617160493188,
+      0.019755865365432116
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 0.7703703703703704
+    },
+    "MAE": {
+     "night_mean_delta": -0.3220223879506173,
+     "ci95": [
+      -0.36324008681728404,
+      -0.2873343837654321
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 0.9629629629629629
+    }
+   }
+  },
+  "paris_zero_shot__ANCHOR_composite (Columbus norm)": {
+   "CMViT (city norm)": {
+    "cases": 6750,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.05377995530864197,
+     "ci95": [
+      0.03589434752098764,
+      0.07780120812592592
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 0.9925925925925926
+    },
+    "MAE": {
+     "night_mean_delta": -0.9124281689876543,
+     "ci95": [
+      -1.0912419363185184,
+      -0.7612800395074075
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 6750,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.03439135056790124,
+     "ci95": [
+      0.02805553108148148,
+      0.042360843097530854
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 0.9925925925925926
+    },
+    "MAE": {
+     "night_mean_delta": -0.5888622243950616,
+     "ci95": [
+      -0.6235140570320988,
+      -0.5368012189160494
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "paris_fine_tuned": {
+   "reference": "CMViT-ft",
+   "CMViT-ft": {
+    "cases": 6750,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.029604618024691366,
+     "ci95": [
+      0.021036282403703702,
+      0.03918647899012346
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 0.9555555555555556
+    },
+    "MAE": {
+     "night_mean_delta": -0.5027094939753087,
+     "ci95": [
+      -0.5464057425617282,
+      -0.4523168399950618
+     ],
+     "nights": 135,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "xian_zero_shot__ANCHOR_composite (city norm)": {
+   "CMViT (city norm)": {
+    "cases": 10250,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.019291339317073174,
+     "ci95": [
+      0.017559480682926835,
+      0.020396002227642287
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -0.4968854057886179,
+     "ci95": [
+      -0.5230706456276422,
+      -0.4652312775260163
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 10250,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.018837692780487802,
+     "ci95": [
+      0.017176872984552848,
+      0.019917153059349595
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -0.5014812166178861,
+     "ci95": [
+      -0.5262774870487805,
+      -0.470080264810569
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "xian_zero_shot__ANCHOR_composite (Columbus norm)": {
+   "CMViT (city norm)": {
+    "cases": 10250,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.019374479089430897,
+     "ci95": [
+      0.017638673541463416,
+      0.020476997570731716
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -0.4953182736585366,
+     "ci95": [
+      -0.5218021725178862,
+      -0.463230689088618
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    }
+   },
+   "CMViT (Columbus norm)": {
+    "cases": 10250,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.01892083255284552,
+     "ci95": [
+      0.017249721366666665,
+      0.01998729396422763
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    },
+    "MAE": {
+     "night_mean_delta": -0.49991408448780494,
+     "ci95": [
+      -0.5251693526073171,
+      -0.46808392885934963
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  },
+  "xian_fine_tuned": {
+   "reference": "CMViT-ft",
+   "CMViT-ft": {
+    "cases": 10250,
+    "cases_dropped_unscored": 0,
+    "R2_COD": {
+     "night_mean_delta": 0.012253640780487796,
+     "ci95": [
+      0.010221662808943079,
+      0.014390008878048777
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 0.9707317073170731
+    },
+    "MAE": {
+     "night_mean_delta": -0.2891106455934959,
+     "ci95": [
+      -0.308702055596748,
+      -0.26849259242764223
+     ],
+     "nights": 205,
+     "nights_won_by_composite": 1.0
+    }
+   }
+  }
+ }
+}

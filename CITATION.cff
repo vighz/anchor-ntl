@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ANCHOR: Attention over neighbours conditioned on a historical reference"
+version: 1.0.0
+date-released: 2026-12-07
+repository-code: "https://github.com/vighz/anchor-ntl"
+license: MIT
+abstract: >-
+  Code, trained weights and frozen benchmarks for ANCHOR, a 33,843-parameter model that fills
+  cloud gaps in NASA's daily VIIRS Black Marble nighttime lights (VNP46A2). Each hidden pixel is
+  predicted as a learned correction to the mean of its last 30 clear observations, from the
+  night's visible pixels, the previous nights and the pixel's nearest visible neighbours.
+keywords:
+  - nighttime lights
+  - VIIRS Black Marble
+  - VNP46A2
+  - cloud gap filling
+  - remote sensing
+  - deep learning
+authors:
+  - given-names: Vighnesh
+    family-names: Prabhu
+    affiliation: The Ohio State University
+  - given-names: Shayan
+    family-names: Mazloom
+    affiliation: The Ohio State University
+  - given-names: Jieun
+    family-names: Hur
+    affiliation: The Ohio State University
+  - given-names: Abdollah
+    family-names: Shafieezadeh
+    affiliation: The Ohio State University

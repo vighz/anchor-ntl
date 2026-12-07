@@ -1,0 +1,38 @@
+{
+ "model": "anchor",
+ "config": "configs/anchor.yaml",
+ "original_run": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr32lin_simple__attention_seed<k>",
+ "fp_standardiser_source": "dual-encoder-senseiver-ntl/data/prior_feat_std_strict.json",
+ "seeds": {
+  "0": {
+   "epoch": 189,
+   "source": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr32lin_simple__attention_seed0/version_0/checkpoints/best-epoch=189.ckpt",
+   "clean": "seed0.pt",
+   "clean_sha256": "68ad7702d8b5b11cdfaf7dbc93c671c03f758d7bb2604d406e6ca6a1ba6d3590",
+   "legacy": "legacy/seed0.ckpt",
+   "legacy_sha256": "9c6a61aea87c8c1fc4a657e60cb80ee4e5a466fc5f95711d50acb686c832a96a",
+   "n_params": 306843,
+   "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+  },
+  "1": {
+   "epoch": 193,
+   "source": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr32lin_simple__attention_seed1/version_0/checkpoints/best-epoch=193.ckpt",
+   "clean": "seed1.pt",
+   "clean_sha256": "43f81df26c5c49ad2222b19617bc2130a25100addec825cc270e09962b8d925d",
+   "legacy": "legacy/seed1.ckpt",
+   "legacy_sha256": "a53164cedfd3421872a31dda7f938d2fc84ac88bc8d6784964c10630da5f0fb2",
+   "n_params": 306843,
+   "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+  },
+  "2": {
+   "epoch": 193,
+   "source": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr32lin_simple__attention_seed2/version_0/checkpoints/best-epoch=193.ckpt",
+   "clean": "seed2.pt",
+   "clean_sha256": "21a96eb3692e7e109d3a161a80eb99252962f41375ebc22056255a73621475f4",
+   "legacy": "legacy/seed2.ckpt",
+   "legacy_sha256": "0c8c8ec1896c91dcc0a57d6e6aac01a1d6ea6994abb5e0cfd05c560dad0e931a",
+   "n_params": 306843,
+   "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+  }
+ }
+}

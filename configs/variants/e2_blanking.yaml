@@ -1,0 +1,6 @@
+# configs/variants/e2_blanking.yaml — encoder 2's image zeroed on 30 % of training nights (the original setting).
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: p30_ep200_retr32lin_nostats__attention (same model, blanking on); result: 0.8530 +/- 0.0005 (3 seeds). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+model:
+  e2_dropout: 0.3

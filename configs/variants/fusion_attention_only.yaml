@@ -1,0 +1,8 @@
+# configs/variants/fusion_attention_only.yaml — fusion = the cross-attention step only:
+# h3 = h1 + Attention(LayerNorm(h1) <- LayerNorm(h2)); the block's per-token MLP (h3 + MLP(h3),
+# 576 parameters) is removed. Every other block, the loss and the training recipe are unchanged.
+# Never tested before 2026-10-26 (the fusion ablation's "mlp" arm REPLACED attention with an MLP).
+# Only the keys below differ from configs/anchor.yaml.
+base: ../anchor.yaml
+model:
+  fusion_mlp: false

@@ -1,0 +1,12 @@
+# configs/variants/prior_features_in_e2.yaml — f_p moved from the pixel question into encoder 2's image.
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: p30_ep200_retr32lin_simple_fpE2__attention; result: 0.8464 +/- 0.0013 (3 seeds). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+model:
+  n_prior_features: 0
+  prior_channels:
+  - p30
+  - mean3x3
+  - std3x3
+  - gradmag
+  - p_std30

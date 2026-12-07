@@ -1,0 +1,130 @@
+{
+  "attempts": [
+    {
+      "start": "2026-11-24T17:28:37Z",
+      "command": "ANCHOR_improved/scripts/train.py --config ANCHOR_improved/configs/experiments/cities/S20E2s_FT_cairo.yaml --seed 43 --run-mode full --score-test --init-weights ANCHOR_improved/runs/S20E2s_seed43_full --run-dir ANCHOR_improved/runs/S20E2s_FT_cairo_seed43_full",
+      "slurm_job_id": null
+    }
+  ],
+  "experiment_id": "S20E2s_FT_cairo",
+  "variant": "cities:S20E2s_FT_cairo",
+  "phase": 10,
+  "run_mode": "full",
+  "seed": 43,
+  "config_path": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_cairo.yaml",
+  "config_hash": "9e3cf39ae876cb34",
+  "information_regime": "causal",
+  "history_regime": "target_present",
+  "code": {
+    "git_commit": "73b6472",
+    "dirty_tree": true,
+    "src_hash": "6e6744a084e100a1"
+  },
+  "data": {
+    "split_idx": "368b96a561cf5972",
+    "frame_dates": "5adbd8e9f78185d7",
+    "test_masks": "4bd0ae4143acaaa8",
+    "data_head": "f804eadf5f90fd73",
+    "mask_head": "66bab337b1daae2a",
+    "prior_info": "36d48f0299d0a95c"
+  },
+  "env": {
+    "python": "3.11.13",
+    "torch": "2.5.1+cu121",
+    "cuda": "12.1",
+    "host": "<LAB_WORKSTATION>",
+    "slurm_job_id": null,
+    "slurm_cluster": null,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "nvidia_smi": "NVIDIA GeForce RTX 4090, 550.163.01, 24564 MiB\nNVIDIA GeForce RTX 4090, 550.163.01, 24564 MiB"
+  },
+  "status": "COMPLETED",
+  "init_weights": {
+    "source": "ANCHOR_improved/runs/S20E2s_seed43_full/best.pt",
+    "source_config_hash": "03eccf1f7353aba4"
+  },
+  "best_val_loss": 0.010450558917110851,
+  "train_seconds": 29417.70265841484,
+  "param_count": 33843,
+  "best_epoch": 186,
+  "val": {
+    "median": {
+      "R2_COD": 0.881947302994375,
+      "R2": 0.8826098997844202,
+      "MAE": 4.691227921508511,
+      "RMSE": 11.231595257368133,
+      "Bias": -0.23300831449587311,
+      "MedAE": 1.1450098156929016,
+      "P90AE": 12.705303764343267,
+      "P95AE": 20.734187340736305,
+      "Pearson_r": 0.9394732032138053,
+      "MAE_p30": 5.798518005009657,
+      "RMSE_p30": 12.812620614514948,
+      "R2_COD_p30": 0.8357686383138698
+    },
+    "pooled": {
+      "MAE": 4.843460575647226,
+      "RMSE": 12.793278343669336,
+      "Bias": -0.30285280219768224,
+      "R2_COD": 0.8603383798512731,
+      "MAE_p30": 6.151019540478729,
+      "RMSE_p30": 15.075948585542372,
+      "improvement_mae_pct": 21.25759731743165,
+      "improvement_rmse_pct": 15.141138409440359
+    }
+  },
+  "test": {
+    "median": {
+      "R2_COD": 0.8773692818776628,
+      "R2": 0.8782535730011978,
+      "MAE": 4.768389060419955,
+      "RMSE": 11.707794336237892,
+      "Bias": -0.2165703285089473,
+      "MedAE": 1.0931057929992676,
+      "P90AE": 13.087685513496396,
+      "P95AE": 21.320248413085938,
+      "Pearson_r": 0.9371518409511052,
+      "MAE_p30": 5.876484151898653,
+      "RMSE_p30": 13.485565033180048,
+      "R2_COD_p30": 0.8349169932041629
+    },
+    "pooled": {
+      "MAE": 4.826822526023064,
+      "RMSE": 13.170380795909288,
+      "Bias": -0.2652668284836681,
+      "R2_COD": 0.8533022132213259,
+      "MAE_p30": 6.11510118780514,
+      "RMSE_p30": 15.391776629219297,
+      "improvement_mae_pct": 21.067168346309412,
+      "improvement_rmse_pct": 14.432354930963436
+    }
+  },
+  "trackb": {
+    "median": {
+      "R2_COD": 0.8637933549556288,
+      "R2": 0.8663317992846364,
+      "MAE": 4.265476119132025,
+      "RMSE": 10.449173431113163,
+      "Bias": -0.12869846180024672,
+      "MedAE": 1.1450710892677307,
+      "P90AE": 11.288068294525146,
+      "P95AE": 18.45904569625854,
+      "Pearson_r": 0.9307694662292372,
+      "MAE_p30": 5.073266413567193,
+      "RMSE_p30": 11.583478566367816,
+      "R2_COD_p30": 0.8227141765181081
+    },
+    "pooled": {
+      "MAE": 4.792344230412995,
+      "RMSE": 13.431737707334381,
+      "Bias": -0.472085551887215,
+      "R2_COD": 0.8453588040323075,
+      "MAE_p30": 5.670320907518736,
+      "RMSE_p30": 14.921524986189372,
+      "improvement_mae_pct": 15.483721140748148,
+      "improvement_rmse_pct": 9.984148940767543
+    }
+  },
+  "eval_peak_mem_gb": 0.12522602081298828,
+  "wall_seconds": 43344.907313108444
+}

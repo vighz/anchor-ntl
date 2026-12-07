@@ -1,0 +1,202 @@
+{
+  "columbus": {
+    "num_train": 2176,
+    "paper_n_test": 171,
+    "n_scenes_scanned": 4686,
+    "x2_first_date": "2012-07-31",
+    "variants": {
+      "patch<=75 & x2 complete": {
+        "n_usable": 2347,
+        "n_after_train": 171,
+        "paper_total": 2347,
+        "implied_last_train_date": "2024-03-11",
+        "implied_first_test_date": "2024-03-12",
+        "n_2024plus_in_implied_train": 27
+      },
+      "patch<=75 & x2 present": {
+        "n_usable": 2347,
+        "n_after_train": 171,
+        "paper_total": 2347,
+        "implied_last_train_date": "2024-03-11",
+        "implied_first_test_date": "2024-03-12",
+        "n_2024plus_in_implied_train": 27
+      },
+      "patch<=75 (any x2)": {
+        "n_usable": 2454,
+        "n_after_train": 278,
+        "paper_total": 2347,
+        "implied_last_train_date": "2023-07-30",
+        "implied_first_test_date": "2023-07-31",
+        "n_2024plus_in_implied_train": 0
+      },
+      "pixel-missing<80 & x2 complete": {
+        "n_usable": 2566,
+        "n_after_train": 390,
+        "paper_total": 2347,
+        "implied_last_train_date": "2023-03-21",
+        "implied_first_test_date": "2023-03-26",
+        "n_2024plus_in_implied_train": 0
+      }
+    }
+  },
+  "phoenix": {
+    "num_train": 3072,
+    "paper_n_test": 283,
+    "n_scenes_scanned": 4689,
+    "x2_first_date": "2013-02-01",
+    "variants": {
+      "patch<=75 & x2 complete": {
+        "n_usable": 3355,
+        "n_after_train": 283,
+        "paper_total": 3355,
+        "implied_last_train_date": "2024-01-13",
+        "implied_first_test_date": "2024-01-15",
+        "n_2024plus_in_implied_train": 11
+      },
+      "patch<=75 & x2 present": {
+        "n_usable": 3355,
+        "n_after_train": 283,
+        "paper_total": 3355,
+        "implied_last_train_date": "2024-01-13",
+        "implied_first_test_date": "2024-01-15",
+        "n_2024plus_in_implied_train": 11
+      },
+      "patch<=75 (any x2)": {
+        "n_usable": 3650,
+        "n_after_train": 578,
+        "paper_total": 3355,
+        "implied_last_train_date": "2023-01-07",
+        "implied_first_test_date": "2023-01-08",
+        "n_2024plus_in_implied_train": 0
+      },
+      "pixel-missing<80 & x2 complete": {
+        "n_usable": 3501,
+        "n_after_train": 429,
+        "paper_total": 3355,
+        "implied_last_train_date": "2023-08-04",
+        "implied_first_test_date": "2023-08-05",
+        "n_2024plus_in_implied_train": 0
+      }
+    }
+  },
+  "xian": {
+    "num_train": 2144,
+    "paper_n_test": 205,
+    "n_scenes_scanned": 4685,
+    "x2_first_date": "2012-09-14",
+    "variants": {
+      "patch<=75 & x2 complete": {
+        "n_usable": 2349,
+        "n_after_train": 205,
+        "paper_total": 2349,
+        "implied_last_train_date": "2024-01-02",
+        "implied_first_test_date": "2024-01-03",
+        "n_2024plus_in_implied_train": 2
+      },
+      "patch<=75 & x2 present": {
+        "n_usable": 2349,
+        "n_after_train": 205,
+        "paper_total": 2349,
+        "implied_last_train_date": "2024-01-02",
+        "implied_first_test_date": "2024-01-03",
+        "n_2024plus_in_implied_train": 2
+      },
+      "patch<=75 (any x2)": {
+        "n_usable": 2451,
+        "n_after_train": 307,
+        "paper_total": 2349,
+        "implied_last_train_date": "2023-07-21",
+        "implied_first_test_date": "2023-07-22",
+        "n_2024plus_in_implied_train": 0
+      },
+      "pixel-missing<80 & x2 complete": {
+        "n_usable": 2503,
+        "n_after_train": 359,
+        "paper_total": 2349,
+        "implied_last_train_date": "2023-04-29",
+        "implied_first_test_date": "2023-04-30",
+        "n_2024plus_in_implied_train": 0
+      }
+    }
+  },
+  "paris": {
+    "num_train": 1792,
+    "paper_n_test": 135,
+    "n_scenes_scanned": 4702,
+    "x2_first_date": "2012-09-05",
+    "variants": {
+      "patch<=75 & x2 complete": {
+        "n_usable": 1927,
+        "n_after_train": 135,
+        "paper_total": 1927,
+        "implied_last_train_date": "2024-01-16",
+        "implied_first_test_date": "2024-01-19",
+        "n_2024plus_in_implied_train": 6
+      },
+      "patch<=75 & x2 present": {
+        "n_usable": 1927,
+        "n_after_train": 135,
+        "paper_total": 1927,
+        "implied_last_train_date": "2024-01-16",
+        "implied_first_test_date": "2024-01-19",
+        "n_2024plus_in_implied_train": 6
+      },
+      "patch<=75 (any x2)": {
+        "n_usable": 2021,
+        "n_after_train": 229,
+        "paper_total": 1927,
+        "implied_last_train_date": "2023-05-22",
+        "implied_first_test_date": "2023-05-27",
+        "n_2024plus_in_implied_train": 0
+      },
+      "pixel-missing<80 & x2 complete": {
+        "n_usable": 2143,
+        "n_after_train": 351,
+        "paper_total": 1927,
+        "implied_last_train_date": "2022-12-06",
+        "implied_first_test_date": "2022-12-07",
+        "n_2024plus_in_implied_train": 0
+      }
+    }
+  },
+  "dfw": {
+    "num_train": 2560,
+    "paper_n_test": null,
+    "n_scenes_scanned": 4686,
+    "x2_first_date": "2012-11-21",
+    "variants": {
+      "patch<=75 & x2 complete": {
+        "n_usable": 2721,
+        "n_after_train": 161,
+        "paper_total": null,
+        "implied_last_train_date": "2024-06-13",
+        "implied_first_test_date": "2024-06-14",
+        "n_2024plus_in_implied_train": 88
+      },
+      "patch<=75 & x2 present": {
+        "n_usable": 2808,
+        "n_after_train": 248,
+        "paper_total": null,
+        "implied_last_train_date": "2024-01-01",
+        "implied_first_test_date": "2024-01-02",
+        "n_2024plus_in_implied_train": 1
+      },
+      "patch<=75 (any x2)": {
+        "n_usable": 3017,
+        "n_after_train": 457,
+        "paper_total": null,
+        "implied_last_train_date": "2023-02-05",
+        "implied_first_test_date": "2023-02-06",
+        "n_2024plus_in_implied_train": 0
+      },
+      "pixel-missing<80 & x2 complete": {
+        "n_usable": 2914,
+        "n_after_train": 354,
+        "paper_total": null,
+        "implied_last_train_date": "2023-09-06",
+        "implied_first_test_date": "2023-09-07",
+        "n_2024plus_in_implied_train": 0
+      }
+    }
+  }
+}

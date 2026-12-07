@@ -1,0 +1,33 @@
+# Data sources (all resolved from the established framework or documented downloads).
+# Read-only inputs live outside ANCHOR_improved; derived caches go to ANCHOR_improved/cache/.
+city: columbus
+ntl:
+  product: VNP46A2 Collection 1 (VersionID 001), layer DNB_BRDF-Corrected_NTL   # verified, reports/repo_contract.md
+  fields: anchor-ntl/data_products/fields/columbus          # data.npy / mask.npy / frame_dates / split_idx
+  prior: anchor-ntl/data_products/priors/columbus__columbus # p_mean30_strict / p_std30_strict
+  qf: anchor-ntl/data_products/qf_columbus.npz              # finite / strict / snow bit-planes
+  qf_dates: anchor-ntl/data_products/qf_columbus_dates.csv  # per-date lunar_mean etc.
+  grid: {crs: "EPSG:4326", left: -83.46666666666667, top: 40.46666666666666, res_deg: 0.004166666666666667, height: 224, width: 224}
+  test_masks: anchor-ntl/frozen/track_a/masks_test_columbus.npz
+osm:
+  extract: cache/raw/osm/ohio-261101.osm.pbf
+  source: https://download.geofabrik.de/north-america/us/ohio-261101.osm.pbf
+  snapshot_date: 2026-11-01
+  license: ODbL 1.0, (c) OpenStreetMap contributors
+ghsl:
+  tiles: [cache/raw/ghsl/GHS_POP_E2020_GLOBE_R2023A_4326_3ss_V1_0_R5_C10.tif, cache/raw/ghsl/GHS_POP_E2020_GLOBE_R2023A_4326_3ss_V1_0_R6_C10.tif]
+  source: https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_4326_3ss/V1-0/tiles/
+  epoch: 2020
+  release: R2023A
+  license: CC BY 4.0, European Commission JRC (GHSL)
+weather:
+  source: Open-Meteo historical API; era5_land (t2m, d2m, snow depth) + era5 0.25 deg (precipitation, snowfall)
+  url: https://archive-api.open-meteo.com/v1/archive
+  points_per_side: 4
+  overpass_utc_hour: 7    # S-NPP 01:30 local solar time at -83 deg = ~07:00 UTC
+  license: ERA5-Land, Copernicus Climate Change Service (C3S); Open-Meteo data CC BY 4.0
+google:
+  source: exogenous-prior-senseiver-ntl/data/aef_raw_2023.npz   # read-only import, see data_manifests/
+  collection: GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL
+  year: 2023
+  license: CC BY 4.0, Google / Google DeepMind

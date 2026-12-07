@@ -1,0 +1,18 @@
+{
+ "model": "variants/k16",
+ "config": "configs/variants/k16.yaml",
+ "original_run": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr16lin_simple__attention_seed<k>",
+ "fp_standardiser_source": "dual-encoder-senseiver-ntl/data/prior_feat_std_strict.json",
+ "seeds": {
+  "0": {
+   "epoch": 195,
+   "source": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr16lin_simple__attention_seed0/version_0/checkpoints/best-epoch=195.ckpt",
+   "clean": "seed0.pt",
+   "clean_sha256": "ccb9c56f3b1e8a90c97daef96c6a9d8437d3792b416399de1afbb806c7831fa7",
+   "legacy": "legacy/seed0.ckpt",
+   "legacy_sha256": "fae4f1ae6c183e7166d21e7f4e030778c9e04cbbad84b4e23d62aefc8eed4e63",
+   "n_params": 306843,
+   "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+  }
+ }
+}

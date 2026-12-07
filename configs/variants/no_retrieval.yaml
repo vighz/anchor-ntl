@@ -1,0 +1,6 @@
+# configs/variants/no_retrieval.yaml — no local read of the nearest visible pixels.
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: closest: p30_ep200_lin__attention (helper stats and blanking on); result: 0.8460 +/- 0.0008 (closest arm). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+model:
+  retrieval_k: 0

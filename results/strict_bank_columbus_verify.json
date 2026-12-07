@@ -1,0 +1,14 @@
+{
+  "p_mean30_strict": {
+    "shape_equal": true,
+    "max_abs_diff": 0.0
+  },
+  "p_std30_strict": {
+    "shape_equal": true,
+    "max_abs_diff": 0.0
+  },
+  "fallback_tier30_strict": {
+    "shape_equal": true,
+    "max_abs_diff": 0.0
+  }
+}

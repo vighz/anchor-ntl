@@ -1,0 +1,6 @@
+{
+  "M0": 0.14437566003490676,
+  "S0": 0.12175695049749236,
+  "n_train_frames": 1984,
+  "definition": "mean over Columbus train nights of per-night mean/std of strict p30 (Columbus log1p+minmax space)"
+}

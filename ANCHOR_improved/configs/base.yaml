@@ -1,0 +1,136 @@
+# ANCHOR_improved base configuration. Every experiment config sets `base: ../base.yaml` and
+# overrides keys; a key that does not exist here is an error (anchor_improved/config.py), so a
+# typo cannot silently switch a component off. The resolved config is hashed per run.
+#
+# Default = the proposed reference model REF (= registry C03): E1 T7 target-present,
+# factorized temporal-then-spatial, patch 8, dim 64; E2 spatial pyramid over P30 only; no
+# separate query P30 MLP; no global fusion; residual retrieval K=32; P30 output anchor.
+
+experiment:
+  id: REF
+  variant: reference
+  phase: 0
+  description: proposed reference model
+  run_mode: pilot              # pilot | full
+  information_regime: causal   # causal | retrospective (static context from after a target date)
+  history_regime: target_present   # target_present | past_only
+
+data:
+  city: columbus
+  frames: 7                    # T: target night + (T-1) previous calendar nights
+  past_only: false             # true: T strictly previous nights, no target-night radiance
+  e1_residual_input: false     # add (y - P30) at observed pixels as an E1 input channel
+  e2_channels: [p30]           # E2 input channels (names from configs/schemas/features.yaml)
+  early_concat_channels: []    # static channels concatenated into E1 patches (C06 only)
+  time_features: []            # subset of [annual, weekly, trend, month, holiday]
+  weather_features: []         # subset of features in configs/schemas/features.yaml (weather group)
+  retrieval_kind: resid        # resid | raw | resid_rawy | t7 | none
+  prior: p30                   # output anchor (PR-series): p30 | aux_aef | aux_osmpop | aux_all | aux_all_wx | const | last30 (cache/priors)
+  feature_fit_nights: 48       # train nights (rng 0) that fit the E2 / early-concat standardisers; 0 = all train nights
+  radiance_norm: fixed         # fixed (store log1p min-max, Columbus constants) | city (CMViT-style: all radiance inputs z-scored with the city's radiance mean/sd)
+  prior2: none                 # second prior (PR2-series): none | p30. Adds y - prior2 to E1 and the retrieval tokens
+  retrieval_k: 32
+  retrieval_lambda_px_per_day: 2.0   # t7 ranking: space-time distance sqrt(dr^2 + (lambda*dt)^2)
+
+model:
+  arch: anchor                 # anchor | senseiver (Santos et al. 2023 baseline: target-night visible pixels only, no prior/history)
+  senseiver:                   # arch senseiver only; defaults = the paper's wiring (eqs 6-14) at Nc = 16 (official cylinder example widths)
+    space_bands: 32            # Nf frequencies per spatial dimension (official default); PE = 2 x 2 x Nf = 128 channels
+    preproc_ch: 16             # eq 7: Linear(E0) -> Nc
+    num_latents: 32            # N_Qin, rows of the latent array
+    latent_channels: 16        # Nc
+    num_layers: 3              # attention blocks; blocks 2..n share weights (eqs 8-10)
+    self_attn_layers_per_block: 3
+    cross_heads: 2
+    self_heads: 2
+    dec_preproc_ch: 16         # eq 12: Linear(D0) -> Nc before the decoder cross-attention
+    dec_cross_heads: 1
+  e1:
+    order: temporal_first      # temporal_first | spatial_first
+    patch_embed: masked        # masked (partial-conv normalised + coverage + missing token) | conv2ch
+    patch_size: 8
+    dim: 64
+    temporal_layers: 2
+    temporal_heads: 4
+    spatial_layers: 4
+    spatial_heads: 4
+    spatial_window: 7
+    time_query: false          # target-date embedding drives the temporal pooling query (T02)
+    frame_calendar: false      # frame keys carry their own calendar (annual/weekly) embedding
+    latent_count: 0            # 0 = no global latent; A07: 4 (dim 16) or 16 (dim 64)
+    latent_dim: 64
+    pos_embed: learned         # learned (3136 x d table at patch 4) | sincos (fixed 2D sin-cos, 0 params; S-series)
+  e2:
+    enabled: true
+    dim: 64
+    pyramid: [56, 28]          # [56, 28] | [28]
+    stem_channels: [32, 48]    # hidden widths of the 3-conv E2 stem (S-series E2: [8, 16])
+    swin_layers: 2             # per pyramid level
+    heads: 4
+    window: 7
+    global_latent: false       # C04: E2 latents + old-style h3 = h1 + MHA(h1, h2, h2)
+    global_latent_count: 4
+    global_latent_dim: 16
+    aef_projection: 0          # >0: trainable 1x1 projection of the raw 64 AlphaEarth bands to k channels (G02)
+    dense_fusion: none         # none | deform: every F1 token cross-attends the F2 pyramid (multi-scale deformable sampling, N8)
+    dense_fusion_heads: 4
+    dense_fusion_points: 4     # sampling points per head per pyramid level
+  query:
+    dim: 64
+    pos_bands: 16              # Fourier position code: 4 x bands channels
+    prior_scalar_mlp: false    # C02 / E2_SPATIAL_WITH_SCALAR: P30(x) -> Linear(1,32)-GELU-Linear(32,16)
+    prior_scalar_dropout: 0.3
+    global_read: false         # decoder cross-attention to h1 (or h3 when E2 global fusion)
+    time_mode: concat          # concat | film (T05: FiLM of the sampled E2 feature by e_time)
+    time_in_query: true        # with time_features: concatenate e_time into the query (T01/T03)
+    time_dim: 32
+    weather_dim: 32
+  retrieval:
+    dim: 64
+    heads: 4
+    gate_init: 0.0
+  head:
+    alpha_gate: true
+    dual_anchor: false         # PR2 dual: base = prior + m(x) (prior2 - prior), m = sigmoid(Linear(emb)), init 0.5
+    anchor: p30                # p30 (y = prior + alpha sigma r) | none (direct: y = direct_base + alpha sigma r, prior stays an input)
+    direct_base: 0.0           # anchor none: the constant base (S20E2s_DIR: train mean of normalised radiance)
+    sigma: 0.03793291002511978 # fixed residual scale, inherited from the established contract (verified, reports/repo_contract.md)
+
+train:
+  epochs: 40                   # pilot budget; full stage = 200 (established recipe)
+  lr: 0.0001                   # Adam, no weight decay, no schedule (established recipe)
+  lr_schedule: constant        # constant (established) | cosine_tail: lr cosine-decays to lr_min over epochs [lr_tail_start, epochs)
+  lr_tail_start: 0
+  lr_min: 0.0
+  batch_frames: 3
+  batch_pixels: 2048
+  mask_min: 0.65
+  mask_max: 0.85
+  val_masks: 2                 # per-epoch checkpoint-selection bank (established rule)
+  val_pixels: 4096
+  val_mask_seed: 20231
+  num_workers: 6
+  amp: false
+  grad_clip: 0.0
+  select_by: loss              # best.pt criterion: loss (established: min val loss) | val_r2 (max median per-case R2_COD, loss wave)
+  early_stop_patience: 0       # >0: stop when the selection criterion has not improved for this many epochs (Senseiver paper rule: 100)
+
+loss:                          # the established objective, imported read-only (anchor_ntl.model.loss)
+  kind: anchor                 # anchor (established objective) | mse (plain MSE in normalised log space, summed: the Senseiver loss)
+  lambda_anom: 1.0
+  lin_weight: 0.02
+  huber_delta: 1.0
+  # loss-wave extensions (training/losses.py); all at default = the established objective, bit-identical
+  recon_w: 1.0                 # weight of the log-space brightness-weighted MSE
+  lin_kind: huber              # huber (established, 2*Huber_delta) | mse (CMViT's published form)
+  lin_bweight: sigmoid         # linear-term weight: sigmoid(z_t) | none
+  tweedie_w: 0.0               # unit Tweedie deviance on Y = 1 + L, log link
+  tweedie_p: 1.5
+  boxcox_w: 0.0                # B-weighted MSE of Box-Cox(1 + L)
+  boxcox_lambda: 0.5
+  nse_w: 0.0                   # mean over nights of SSE / SST in linear radiance (= 1 - per-case R2)
+
+eval:
+  val_bank_masks: 5            # model-selection bank: val nights x 5 CMViT masks (ratio 0.75, seeds 33..37)
+  test_after_freeze_only: true
+  save_prediction_scenes: 4    # first N test nights: save full maps for figures

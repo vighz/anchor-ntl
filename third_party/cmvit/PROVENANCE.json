@@ -1,0 +1,119 @@
+[
+ {
+  "file": "LICENSE",
+  "source": "REU-2025-Orry-main/LICENSE",
+  "sha256": "ffe3b1e0b58c1f1250ce48f84d8c37328f9a1ff59bb77b63bc97480cf2778b64",
+  "bytes": 19337
+ },
+ {
+  "file": "models_CMViT_multi_input_v1.py",
+  "source": "REU-2025-Orry-main/models_CMViT_multi_input_v1.py",
+  "sha256": "43a69a2f4bde8e634dcacb1dd484a870acc0b066a7224658dccb72e69992f2de",
+  "bytes": 14553
+ },
+ {
+  "file": "models_CloudMask_ViT.py",
+  "source": "REU-2025-Orry-main/models_CloudMask_ViT.py",
+  "sha256": "c9f983bdbdc20edd51fb97235191fb1edca879dbd38b1b5ce2bb00bbaab435b5",
+  "bytes": 17694
+ },
+ {
+  "file": "util/pos_embed.py",
+  "source": "REU-2025-Orry-main/util/pos_embed.py",
+  "sha256": "a9e02a9a5e2587a42476bd827055b8f56ab3eaefef5e096d2fd8cadae5ddd099",
+  "bytes": 4047
+ },
+ {
+  "file": "publication/models_CMViT_final.py",
+  "source": "CMVIT-Publication-main/models_CMViT_final.py",
+  "sha256": "90e646a7d1d1a86bdd4b58808fc4ada3a8cecdd6a2c25653083f7fbdcf470327",
+  "bytes": 17481
+ },
+ {
+  "file": "publication/inference_CMViT.py",
+  "source": "CMVIT-Publication-main/inference_CMViT.py",
+  "sha256": "39e478054dc5e3c557c2361d2bad6d655bc7ec2d5b69d101a85ee129e2be53ff",
+  "bytes": 2543
+ },
+ {
+  "file": "publication/README.md",
+  "source": "CMVIT-Publication-main/README.md",
+  "sha256": "e44f64cd8484380bfb00fb0b4ef58b5e968ad39cf0d44a33d42075f2f916f079",
+  "bytes": 13044
+ },
+ {
+  "file": "checkpoints/CMViT_NTL_twoin_v1_0.75/checkpoint-924.pth",
+  "source": "REU-2025-Orry-main/models/models/CMViT_NTL_twoin_v1_0.75/checkpoint-924.pth",
+  "sha256": "4775e8a337473c5dc363d755b755c65d15721a13b5f71275b57bfac134e0e054",
+  "bytes": 2676723
+ },
+ {
+  "file": "checkpoints/CMViT_NTL_twoin_v1_0.75/checkpoint-4999.pth",
+  "source": "REU-2025-Orry-main/models/models/CMViT_NTL_twoin_v1_0.75/checkpoint-4999.pth",
+  "sha256": "45c2c65a5b00af37e94000c5382fe38bb54327be1a84779f7d1fbb3ab8866d2d",
+  "bytes": 2677371
+ },
+ {
+  "file": "checkpoints/CMViT_NTL_twoin_v1_0.75/losses.txt",
+  "source": "REU-2025-Orry-main/models/models/CMViT_NTL_twoin_v1_0.75/losses.txt",
+  "sha256": "ca3d308ab5f2091c486f14d216fbbe85ed5883b88f556a4e3dbb6ed93bd1be1d",
+  "bytes": 329565
+ },
+ {
+  "file": "checkpoints/CMViT_random_mask/checkpoint-1299.pth",
+  "source": "REU-2025-Orry-main/models/models/CMViT_random_mask/checkpoint-1299.pth",
+  "sha256": "d4634928a9a356a65f79ec139b5b30a5834072f1a81e80ecec7a0e25b7bd6051",
+  "bytes": 2677435
+ },
+ {
+  "file": "checkpoints/CMViT_random_mask/losses.txt",
+  "source": "REU-2025-Orry-main/models/models/CMViT_random_mask/losses.txt",
+  "sha256": "57ec92c45f1dd380083bb716ebeea84aeffae29b8d83cacb6d96b1f67b142a1f",
+  "bytes": 225113
+ },
+ {
+  "file": "checkpoints/Baseline_MAE_Trained/checkpoint-1849.pth",
+  "source": "REU-2025-Orry-main/models/models/Baseline_MAE_Trained/checkpoint-1849.pth",
+  "sha256": "ca10f323e408d672de31d1894274fc69da002f5f3f0b877fe0926901e9e168ab",
+  "bytes": 2669467
+ },
+ {
+  "file": "checkpoints/Baseline_MAE_Trained/losses.txt",
+  "source": "REU-2025-Orry-main/models/models/Baseline_MAE_Trained/losses.txt",
+  "sha256": "1d287bad756c2c3391b3f3943a6869957fb5ca50a1d92415bfd79159bbff4477",
+  "bytes": 330065
+ },
+ {
+  "file": "download/Download Template.R",
+  "source": "REU-2025-Orry-main/Download Template.R",
+  "sha256": "61839d4892f3af47888973ca3f4ae625f8336880663f766a402758ea0847dff0",
+  "bytes": 8526,
+  "modified": "2026-12-06: the plain-text NASA Earthdata username and password (original lines 14-17) were replaced by Sys.getenv('EARTHDATA_USER') / Sys.getenv('EARTHDATA_PASS') with a stop() if either is unset; no other line changed. The only file in third_party/ that is not byte-identical to its source.",
+  "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+ },
+ {
+  "file": "checkpoints/CMViT_NTL_twoin_v1_0.75_Phoenix/checkpoint-999.pth",
+  "source": "REU-2025-Orry-main/models/models/CMViT_NTL_twoin_v1_0.75_Phoenix/checkpoint-999.pth",
+  "sha256": "8f8d8cae2c07c932ce18d1e1fe77307ff618c5f55471d671bee5ae16f5623a20",
+  "bytes": 2677043
+ },
+ {
+  "file": "checkpoints/CMViT_NTL_twoin_v1_0.75_Paris/checkpoint-999.pth",
+  "source": "REU-2025-Orry-main/models/models/CMViT_NTL_twoin_v1_0.75_Paris/checkpoint-999.pth",
+  "sha256": "b06616650d087f712815b6c6a4d202f6a0f097c553ba73bf9989824e2c03f263",
+  "bytes": 2677043
+ },
+ {
+  "file": "checkpoints/CMViT_NTL_twoin_v1_0.75_Xi'an/checkpoint-999.pth",
+  "source": "REU-2025-Orry-main/models/models/CMViT_NTL_twoin_v1_0.75_Xi'an/checkpoint-999.pth",
+  "sha256": "e73263a74ab40b2df9d27b4681b138846967b799018f317e92e365ab05ddef79",
+  "bytes": 2677043
+ },
+ {
+  "file": "checkpoints/CMViT_NTL_twoin_v1_0.75_DFW/checkpoint-999.pth",
+  "source": "REU-2025-Orry-main/models/models/CMViT_NTL_twoin_v1_0.75_DFW/checkpoint-999.pth",
+  "sha256": "b09f28bc9f6ee901792e8c5d582fdad9951491b38fb6e71aaffdd6496663bfe9",
+  "bytes": 2676979,
+  "note": "not in CMViT's manuscript; its fine-tune diverged (CMVIT_CHECKPOINTS.md); registered but not a paper row"
+ }
+]

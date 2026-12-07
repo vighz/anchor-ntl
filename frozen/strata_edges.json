@@ -1,0 +1,50 @@
+{
+  "columbus": {
+    "lunar_tercile_edges": [
+      0.5,
+      26.5
+    ],
+    "n_dates": 4031,
+    "share_dates_with_snow": 0.20119077152071446
+  },
+  "phoenix": {
+    "lunar_tercile_edges": [
+      0.5,
+      27.699999999999996
+    ],
+    "n_dates": 3977,
+    "share_dates_with_snow": 0.01634397787276842
+  },
+  "dfw": {
+    "lunar_tercile_edges": [
+      0.5,
+      27.600000000000005
+    ],
+    "n_dates": 4032,
+    "share_dates_with_snow": 0.04563492063492063
+  },
+  "cairo": {
+    "lunar_tercile_edges": [
+      0.5,
+      27.699999999999996
+    ],
+    "n_dates": 4041,
+    "share_dates_with_snow": 0.013857955951497154
+  },
+  "paris": {
+    "lunar_tercile_edges": [
+      0.5,
+      26.526175860969364
+    ],
+    "n_dates": 3992,
+    "share_dates_with_snow": 0.06037074148296593
+  },
+  "xian": {
+    "lunar_tercile_edges": [
+      0.5,
+      26.699999999999996
+    ],
+    "n_dates": 3962,
+    "share_dates_with_snow": 0.0906108026249369
+  }
+}

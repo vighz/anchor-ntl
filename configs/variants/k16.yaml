@@ -1,0 +1,6 @@
+# configs/variants/k16.yaml — K = 16.
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: p30_ep200_retr16lin_simple__attention (seed 0); result: 0.8535 (seed 0). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+model:
+  retrieval_k: 16

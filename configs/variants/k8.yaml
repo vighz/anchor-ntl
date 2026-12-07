@@ -1,0 +1,6 @@
+# configs/variants/k8.yaml — K = 8 nearest visible pixels instead of 32.
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: p30_ep200_retr8lin_simple__attention (seed 0); result: R2_COD 0.8525 (seed 0; ANCHOR seed 0 0.8536). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+model:
+  retrieval_k: 8

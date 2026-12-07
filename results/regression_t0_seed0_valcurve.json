@@ -1,0 +1,9 @@
+{
+  "seed": 0,
+  "epochs_compared": 120,
+  "val_curve_max_abs_diff": 0.0,
+  "best_epoch_new": 98,
+  "best_epoch_banked": 98,
+  "best_val_r2_new": 0.860542,
+  "best_val_r2_banked": 0.860542
+}

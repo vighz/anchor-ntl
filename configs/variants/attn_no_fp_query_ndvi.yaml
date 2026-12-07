@@ -1,0 +1,7 @@
+# configs/variants/attn_no_fp_query_ndvi.yaml — attn_no_fp + the pixel's Sentinel-2 NDVI and its
+# 3x3 mean as the pixel-question features (no f_p). Paired control: attn_no_fp.
+# Only the keys below differ from configs/anchor.yaml.
+base: ../anchor.yaml
+model:
+  fusion_mlp: false
+  query_features: [ndvi, ndvi_mean3x3]

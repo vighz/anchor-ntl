@@ -1,0 +1,1085 @@
+{
+ "about": "Trained checkpoints behind the paper. ANCHOR = configuration S20E2s; 'ANCHOR, same input as CMViT (shipped Last_30)' = configuration ANCHOR_composite. Each folder: best.pt (state dict + feature_stats + config_hash), config_resolved.yaml, feature_stats.json, run.json (training record). Copied unchanged from the training runs.",
+ "runs": {
+  "ANCHOR_composite_FT_cairo_seed42_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on cairo",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_cairo.yaml",
+   "seed": 42,
+   "config_hash": "d8f2f8ca1fcb811c",
+   "params": 33843,
+   "best_epoch": 195,
+   "best_val_loss": 0.010464232552446865,
+   "src_hash_at_training": "f6285ebefe0049af",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "91e100d933108c3251074795d241c49bb475868e2714e108cc7fc7f44763d144"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2250,
+     "sha256": "4638a9834151fa03cd4bedd8d173f40084ff520e82a62c8900d24af44e8de291"
+    },
+    "feature_stats.json": {
+     "bytes": 268,
+     "sha256": "4c30402b3fcd9bea7daaeaabdf66ca35ace215681c144e3febfb438f2585c527"
+    },
+    "run.json": {
+     "bytes": 4198,
+     "sha256": "d4787ed75e45d96f1d68092b36ea989881ff4da1cb1b255a9596d72588ee178c",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_cairo_seed43_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on cairo",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_cairo.yaml",
+   "seed": 43,
+   "config_hash": "d8f2f8ca1fcb811c",
+   "params": 33843,
+   "best_epoch": 182,
+   "best_val_loss": 0.010480324882705283,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "edefab663db004465d4fa646a791062a1ab9693bc579f480d29b8a4c3aac6729"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2559,
+     "sha256": "6ad3892eeaf90aac6b027c0720d0ba326d11dc813d03f502f79adb7d10617914"
+    },
+    "feature_stats.json": {
+     "bytes": 268,
+     "sha256": "4c30402b3fcd9bea7daaeaabdf66ca35ace215681c144e3febfb438f2585c527"
+    },
+    "run.json": {
+     "bytes": 4204,
+     "sha256": "a7f4cd71d4e862f018850d8e4dc4ff2ae1bce9166683be7f9ce0577154cce08e",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_cairo_seed44_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on cairo",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_cairo.yaml",
+   "seed": 44,
+   "config_hash": "d8f2f8ca1fcb811c",
+   "params": 33843,
+   "best_epoch": 199,
+   "best_val_loss": 0.010490565674638696,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "6a1b57b415c650f758f747f0953ec75644d217bb541de856063ba9137dc04626"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2559,
+     "sha256": "6ad3892eeaf90aac6b027c0720d0ba326d11dc813d03f502f79adb7d10617914"
+    },
+    "feature_stats.json": {
+     "bytes": 268,
+     "sha256": "4c30402b3fcd9bea7daaeaabdf66ca35ace215681c144e3febfb438f2585c527"
+    },
+    "run.json": {
+     "bytes": 4201,
+     "sha256": "00989877922bef511f1d7b856002ebe4e18b97c9391a91307c1891526e50b473",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_dfw_seed42_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on dfw",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_dfw.yaml",
+   "seed": 42,
+   "config_hash": "eb9bc646b3d733c6",
+   "params": 33843,
+   "best_epoch": 195,
+   "best_val_loss": 0.014922438090267977,
+   "src_hash_at_training": "0b1268c95e861410",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "20f4d3b6de1c764a798edaa3b37ab1adf83b372ca8488c3ee75637a4e7b64947"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2528,
+     "sha256": "b66ca970daa6033d9e1dddafa39cb43c87901cf2218968d5481c84b961362818"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "e1a4a2e2b8230d5c4ec56d8fe6c41becc933d9fc04ad7d7f512720ae356e2c9f"
+    },
+    "run.json": {
+     "bytes": 4176,
+     "sha256": "4381c9750ebb8967acc0763a345f6d442f53d7707496cca63c08007a0aeecb63",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_dfw_seed43_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on dfw",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_dfw.yaml",
+   "seed": 43,
+   "config_hash": "eb9bc646b3d733c6",
+   "params": 33843,
+   "best_epoch": 189,
+   "best_val_loss": 0.014891049905718202,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "b9a4309c5b85e3721ee366f426110423fe7de28155cadfbec916ddbb337f5f76"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2551,
+     "sha256": "03c7cd47cdc0a72d9a41acea99f33f8cee71c4a60786177be68ffdd1a2261da0"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "e1a4a2e2b8230d5c4ec56d8fe6c41becc933d9fc04ad7d7f512720ae356e2c9f"
+    },
+    "run.json": {
+     "bytes": 4179,
+     "sha256": "078a34a7e9f8a87e6cfd2871354eba24cb38c8d080aa1c19f4fc7817049232ac",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_dfw_seed44_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on dfw",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_dfw.yaml",
+   "seed": 44,
+   "config_hash": "eb9bc646b3d733c6",
+   "params": 33843,
+   "best_epoch": 193,
+   "best_val_loss": 0.014898547606591431,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "61dc81090776ec9f85586d77b623463a0b536d61d8f56e74609de8517c30a501"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2551,
+     "sha256": "03c7cd47cdc0a72d9a41acea99f33f8cee71c4a60786177be68ffdd1a2261da0"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "e1a4a2e2b8230d5c4ec56d8fe6c41becc933d9fc04ad7d7f512720ae356e2c9f"
+    },
+    "run.json": {
+     "bytes": 4180,
+     "sha256": "3d722640048b6e98376214292db7f624c83e5aaafd6351f1cd4f8c657c0bbc68",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_paris_seed42_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on paris",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_paris.yaml",
+   "seed": 42,
+   "config_hash": "5ecff1e972444963",
+   "params": 33843,
+   "best_epoch": 192,
+   "best_val_loss": 0.006102173817312356,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "d710be1148cebf91f21d4079b0a8f1cf887a243c16429f3bf49197602288b9fe"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2559,
+     "sha256": "de2c5520a218ccddd795bd86d7f18b1d1bb24c2c5fa4a292c3deac9d4642c88c"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "09e7a7a80f193b349f3b11b77349d67fe5a6a9a093bed756176ef1ab3d7fed4d"
+    },
+    "run.json": {
+     "bytes": 4190,
+     "sha256": "5808588cf76808d92590857462cc2349cab26be4b9259e857a2d67a257b52057",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_paris_seed43_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on paris",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_paris.yaml",
+   "seed": 43,
+   "config_hash": "5ecff1e972444963",
+   "params": 33843,
+   "best_epoch": 198,
+   "best_val_loss": 0.00608855606906352,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "614beb0c9f874ce94a288938047f074f9515b4c74b995fa725dafd10c6acffaf"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2559,
+     "sha256": "de2c5520a218ccddd795bd86d7f18b1d1bb24c2c5fa4a292c3deac9d4642c88c"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "09e7a7a80f193b349f3b11b77349d67fe5a6a9a093bed756176ef1ab3d7fed4d"
+    },
+    "run.json": {
+     "bytes": 4189,
+     "sha256": "89251313477e90f63d91393bca88e3c80583b68a3f0d62dc07d62b82c413939c",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_paris_seed44_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on paris",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_paris.yaml",
+   "seed": 44,
+   "config_hash": "5ecff1e972444963",
+   "params": 33843,
+   "best_epoch": 178,
+   "best_val_loss": 0.006114301660753595,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "652d269b98f53b91bb3ed701be6d6c5cdf0efe1e4fb0f4546f929cfefc54a3e4"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2559,
+     "sha256": "de2c5520a218ccddd795bd86d7f18b1d1bb24c2c5fa4a292c3deac9d4642c88c"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "09e7a7a80f193b349f3b11b77349d67fe5a6a9a093bed756176ef1ab3d7fed4d"
+    },
+    "run.json": {
+     "bytes": 4196,
+     "sha256": "39f2be91355cec5f32a675179dc71b33f394d367b5b6a6564062aa7f7374124e",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_phoenix_seed42_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on phoenix",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_phoenix.yaml",
+   "seed": 42,
+   "config_hash": "a0123e218c9aa2da",
+   "params": 33843,
+   "best_epoch": 193,
+   "best_val_loss": 0.007832726228091166,
+   "src_hash_at_training": "f6285ebefe0049af",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "15a336c13d665af8f4b80ab3a2fcd9a031a16f9821729895a7fdda39bca7d988"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2258,
+     "sha256": "8cf4e9b540fd9092a0d88ebe897b12115b3f84a26f93131b9246d41326a7405f"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "1192701167c9794cad5e3e6ebd875ebdc8be0db4ec21e71ab4573c3930dc4b7d"
+    },
+    "run.json": {
+     "bytes": 4206,
+     "sha256": "14be80525f5d3b2f0bd5955a70b814ba232a261af81c885193d6b0838bf90118",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_phoenix_seed43_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on phoenix",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_phoenix.yaml",
+   "seed": 43,
+   "config_hash": "a0123e218c9aa2da",
+   "params": 33843,
+   "best_epoch": 184,
+   "best_val_loss": 0.007825576080036213,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "c231d4467208a3f5ef3cb94ec1b7ba531bb5c0d01f63682d9c8641cb7e167a3d"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2567,
+     "sha256": "720d82c90f9d5aa1af87d9777ef3be3c20b7171800ee3aae8ebbfa531919095f"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "1192701167c9794cad5e3e6ebd875ebdc8be0db4ec21e71ab4573c3930dc4b7d"
+    },
+    "run.json": {
+     "bytes": 4211,
+     "sha256": "2c93429e815b6cee0b199766611ccc7f0ec19b0b6d912de181832541baeddd52",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_phoenix_seed44_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on phoenix",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_phoenix.yaml",
+   "seed": 44,
+   "config_hash": "a0123e218c9aa2da",
+   "params": 33843,
+   "best_epoch": 194,
+   "best_val_loss": 0.00782161028325861,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "3659728e35389b5d3af617e7d0865e6d743e13c50162e39c9311a9734aff59b4"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2567,
+     "sha256": "720d82c90f9d5aa1af87d9777ef3be3c20b7171800ee3aae8ebbfa531919095f"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "1192701167c9794cad5e3e6ebd875ebdc8be0db4ec21e71ab4573c3930dc4b7d"
+    },
+    "run.json": {
+     "bytes": 4209,
+     "sha256": "442fdc647c0518c80801bc5307fd502d0077e802c9e50ad251d006f42d1ac71b",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_xian_seed42_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on xian",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_xian.yaml",
+   "seed": 42,
+   "config_hash": "8c01032477445dc5",
+   "params": 33843,
+   "best_epoch": 196,
+   "best_val_loss": 0.004727638812258765,
+   "src_hash_at_training": "0b1268c95e861410",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "0587700649d186bac41ea33ce687ca05398bb559e6c77fc712e3d4c53c184fd7"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2532,
+     "sha256": "9d6c6a236e95b0a80111400636746fcf0da686d6c9de9f6a8caa1ab3a13bc65b"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "bf9ca2d07da33f93fe3ba6d976cbba9ef2f8c365778b3c44bf9261f6e78042e8"
+    },
+    "run.json": {
+     "bytes": 4188,
+     "sha256": "b545bf67a4b6da4fd35f1e893f67579a562fac7ffb54682ee632f6667faff98d",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_xian_seed43_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on xian",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_xian.yaml",
+   "seed": 43,
+   "config_hash": "8c01032477445dc5",
+   "params": 33843,
+   "best_epoch": 182,
+   "best_val_loss": 0.004716340091741022,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "ddebbbc473091e599413716603fd9d3616c81e863d76476d2bd272092d593250"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2555,
+     "sha256": "58adfe6ec9d8e43e6aa9006315f3de65913cccfdd98fe8dccc307533f340fdd6"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "bf9ca2d07da33f93fe3ba6d976cbba9ef2f8c365778b3c44bf9261f6e78042e8"
+    },
+    "run.json": {
+     "bytes": 4192,
+     "sha256": "b680f666650998b0a8b01f77fbd72842d5675f74e4089202b5ec747803deb5a0",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_FT_xian_seed44_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), fine-tuned on xian",
+   "config": "ANCHOR_improved/configs/experiments/cities/ANCHOR_composite_FT_xian.yaml",
+   "seed": 44,
+   "config_hash": "8c01032477445dc5",
+   "params": 33843,
+   "best_epoch": 174,
+   "best_val_loss": 0.0047286204167212974,
+   "src_hash_at_training": "43ba95ab8a6f25bb",
+   "init_from": "ANCHOR_improved/runs/ANCHOR_composite_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "184a5fae3c1051f30fc81d14880343519cb65f3741eb1bf68ff38aa26d241091"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2555,
+     "sha256": "58adfe6ec9d8e43e6aa9006315f3de65913cccfdd98fe8dccc307533f340fdd6"
+    },
+    "feature_stats.json": {
+     "bytes": 270,
+     "sha256": "bf9ca2d07da33f93fe3ba6d976cbba9ef2f8c365778b3c44bf9261f6e78042e8"
+    },
+    "run.json": {
+     "bytes": 4192,
+     "sha256": "d86b64b6c89601bdbb1ef0d252ed7fa083e145325d4abbcd5746a78e724ba0d6",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_seed42_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), Columbus",
+   "config": "ANCHOR_improved/configs/experiments/small/ANCHOR_composite.yaml",
+   "seed": 42,
+   "config_hash": "738731947da874b0",
+   "params": 33843,
+   "best_epoch": 788,
+   "best_val_loss": 0.0052232591545500985,
+   "src_hash_at_training": "f7b50e869e6f3a4b",
+   "init_from": null,
+   "files": {
+    "best.pt": {
+     "bytes": 202353,
+     "sha256": "5e094932903845e79a57ec1cf0b928bc22e44b7164e2d777abcb2a8820a7b2ef"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2249,
+     "sha256": "e8c63c9896abf723ddd0327caec1da6f028acb9f3326c443dd7a3ecd97a264a2"
+    },
+    "feature_stats.json": {
+     "bytes": 271,
+     "sha256": "d5cc877fd47b540acd7062f2908b4ee265af7600b4662f58c7a270206df8f195"
+    },
+    "run.json": {
+     "bytes": 5962,
+     "sha256": "96206c441b2b2c30013dd634b5076fe85d26e9ee67afd8d8adf448b15c56a7af",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_seed43_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), Columbus",
+   "config": "ANCHOR_improved/configs/experiments/small/ANCHOR_composite.yaml",
+   "seed": 43,
+   "config_hash": "738731947da874b0",
+   "params": 33843,
+   "best_epoch": 793,
+   "best_val_loss": 0.005225813020842475,
+   "src_hash_at_training": "f7b50e869e6f3a4b",
+   "init_from": null,
+   "files": {
+    "best.pt": {
+     "bytes": 202353,
+     "sha256": "cd1bcb92ac0aaa8a5b9c406294af5f3df787ce68e1d3a5783a4dcf5e6e10d255"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2249,
+     "sha256": "e8c63c9896abf723ddd0327caec1da6f028acb9f3326c443dd7a3ecd97a264a2"
+    },
+    "feature_stats.json": {
+     "bytes": 271,
+     "sha256": "d5cc877fd47b540acd7062f2908b4ee265af7600b4662f58c7a270206df8f195"
+    },
+    "run.json": {
+     "bytes": 5957,
+     "sha256": "9a8ce70d681b7a277ff2b4ad00930e8658f07f751a5a0faec493be47bef2ee02",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "ANCHOR_composite_seed44_full": {
+   "paper_name": "ANCHOR, same input as CMViT (shipped Last_30), Columbus",
+   "config": "ANCHOR_improved/configs/experiments/small/ANCHOR_composite.yaml",
+   "seed": 44,
+   "config_hash": "738731947da874b0",
+   "params": 33843,
+   "best_epoch": 778,
+   "best_val_loss": 0.005240463518083795,
+   "src_hash_at_training": "f7b50e869e6f3a4b",
+   "init_from": null,
+   "files": {
+    "best.pt": {
+     "bytes": 202353,
+     "sha256": "298c28dcd1972fe6ec00baf3603f71c1ec269bfcb2ff1a44687451a981ad7ce2"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2249,
+     "sha256": "e8c63c9896abf723ddd0327caec1da6f028acb9f3326c443dd7a3ecd97a264a2"
+    },
+    "feature_stats.json": {
+     "bytes": 271,
+     "sha256": "d5cc877fd47b540acd7062f2908b4ee265af7600b4662f58c7a270206df8f195"
+    },
+    "run.json": {
+     "bytes": 5961,
+     "sha256": "0c90e15438104c2ba81faeec9b5836629a21591b627d0f6df749cac7734cac55",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_cairo_seed42_full": {
+   "paper_name": "ANCHOR, fine-tuned on cairo",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_cairo.yaml",
+   "seed": 42,
+   "config_hash": "9e3cf39ae876cb34",
+   "params": 33843,
+   "best_epoch": 195,
+   "best_val_loss": 0.010453828106017646,
+   "src_hash_at_training": "6e6744a084e100a1",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "1e0ff1167acc7928c9cb5de583fa92676ecba2168fb4d405e4484939aea1d4cb"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2130,
+     "sha256": "71aec0ce4b7d485efa8d66e084985545b119425ca063f55fa0b34f3ca4a7deec"
+    },
+    "feature_stats.json": {
+     "bytes": 260,
+     "sha256": "1de3d351fcf82476f79d82a690ec1239fdfa635f80aa2e6621442ff98b34cbe3"
+    },
+    "run.json": {
+     "bytes": 4127,
+     "sha256": "a94364f1facd1ff2750905e471f23408e58258e5bf7b1239334236868df6f39c",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_cairo_seed43_full": {
+   "paper_name": "ANCHOR, fine-tuned on cairo",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_cairo.yaml",
+   "seed": 43,
+   "config_hash": "9e3cf39ae876cb34",
+   "params": 33843,
+   "best_epoch": 186,
+   "best_val_loss": 0.010450558917110851,
+   "src_hash_at_training": "6e6744a084e100a1",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "59061537aea2c68fb957533bdaae114eec9ff9fd5eaa3a685e7ec9b11736bf7f"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2130,
+     "sha256": "71aec0ce4b7d485efa8d66e084985545b119425ca063f55fa0b34f3ca4a7deec"
+    },
+    "feature_stats.json": {
+     "bytes": 260,
+     "sha256": "1de3d351fcf82476f79d82a690ec1239fdfa635f80aa2e6621442ff98b34cbe3"
+    },
+    "run.json": {
+     "bytes": 4130,
+     "sha256": "2b17f6069137751d23e57241e1b71797596f7954f26d8bfbb2c6829d65794b6c",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_cairo_seed44_full": {
+   "paper_name": "ANCHOR, fine-tuned on cairo",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_cairo.yaml",
+   "seed": 44,
+   "config_hash": "9e3cf39ae876cb34",
+   "params": 33843,
+   "best_epoch": 192,
+   "best_val_loss": 0.010435541900633104,
+   "src_hash_at_training": "6e6744a084e100a1",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "4be909ad704de3c740e5faf228eaf5d2da16c6ab95e41662ed510ba68ad6eb9e"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2130,
+     "sha256": "71aec0ce4b7d485efa8d66e084985545b119425ca063f55fa0b34f3ca4a7deec"
+    },
+    "feature_stats.json": {
+     "bytes": 260,
+     "sha256": "1de3d351fcf82476f79d82a690ec1239fdfa635f80aa2e6621442ff98b34cbe3"
+    },
+    "run.json": {
+     "bytes": 4126,
+     "sha256": "28bd0f946010ab57d390bd1080db4ae65a651198988807b453820cdf90032e91",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_dfw_seed42_full": {
+   "paper_name": "ANCHOR, fine-tuned on dfw",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_dfw.yaml",
+   "seed": 42,
+   "config_hash": "1a93b19169e63913",
+   "params": 33843,
+   "best_epoch": 199,
+   "best_val_loss": 0.015031740734692562,
+   "src_hash_at_training": "6e6744a084e100a1",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "e32073c748ee6f3a90626f3f2b6f92ebf0d3963dc13fe12074401393dab9e2e6"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2122,
+     "sha256": "e5c07e4154b2aa1d445e0f92d1c9bfff14c6e98c5f0e346cc20be73d27ed893d"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "3a14a2ef73521d14d805ebbcf9a8c893bf629e5ca5b065ab7c2372b8673d474f"
+    },
+    "run.json": {
+     "bytes": 4107,
+     "sha256": "f2e0893f058ff170d41918e88c6719ae3bed7b8cd85065165d81561a8348fba1",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_dfw_seed43_full": {
+   "paper_name": "ANCHOR, fine-tuned on dfw",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_dfw.yaml",
+   "seed": 43,
+   "config_hash": "1a93b19169e63913",
+   "params": 33843,
+   "best_epoch": 193,
+   "best_val_loss": 0.01503558613514384,
+   "src_hash_at_training": "6e6744a084e100a1",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "4ee9d59fab19242e5996b8e1b47e0c1be47fbd6a536a33b77fa38c0c98f09709"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2122,
+     "sha256": "e5c07e4154b2aa1d445e0f92d1c9bfff14c6e98c5f0e346cc20be73d27ed893d"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "3a14a2ef73521d14d805ebbcf9a8c893bf629e5ca5b065ab7c2372b8673d474f"
+    },
+    "run.json": {
+     "bytes": 4109,
+     "sha256": "94d6a17c38cc1f32a3bc96cbb95c374c6ac5246918140dcf2be712473e8e4a06",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_dfw_seed44_full": {
+   "paper_name": "ANCHOR, fine-tuned on dfw",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_dfw.yaml",
+   "seed": 44,
+   "config_hash": "1a93b19169e63913",
+   "params": 33843,
+   "best_epoch": 185,
+   "best_val_loss": 0.014995251472176039,
+   "src_hash_at_training": "4dc9887d42e40a68",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "d48d6bd21fc912c6acfb1059b45cdc4c75e2cacafd48bc2edf2326a9645fedfb"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2122,
+     "sha256": "e5c07e4154b2aa1d445e0f92d1c9bfff14c6e98c5f0e346cc20be73d27ed893d"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "3a14a2ef73521d14d805ebbcf9a8c893bf629e5ca5b065ab7c2372b8673d474f"
+    },
+    "run.json": {
+     "bytes": 4111,
+     "sha256": "0a8f6921cd79361b55585dbce4f5b5c877479d18b13ec9bf7cf1b07f0774d931",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_paris_seed42_full": {
+   "paper_name": "ANCHOR, fine-tuned on paris",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_paris.yaml",
+   "seed": 42,
+   "config_hash": "9e1dff96bbd844f2",
+   "params": 33843,
+   "best_epoch": 161,
+   "best_val_loss": 0.00607556446453188,
+   "src_hash_at_training": "4dc9887d42e40a68",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "3fc86262ea03536636274f9595add15d5642f0f0f84b7c0b81ad266154284431"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2130,
+     "sha256": "85961a2e915b87939a26e4e1a006c7dacf142c2d47bb3af474fe43e889b251b4"
+    },
+    "feature_stats.json": {
+     "bytes": 264,
+     "sha256": "ce238a60bfeec213388b755843a6b25580c172164bd05f36a17906195987c30c"
+    },
+    "run.json": {
+     "bytes": 4123,
+     "sha256": "5b0e8c3568bc16e44c8ef64e524d2044879e07495dd0b6658843f8bfcc919be5",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_paris_seed43_full": {
+   "paper_name": "ANCHOR, fine-tuned on paris",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_paris.yaml",
+   "seed": 43,
+   "config_hash": "9e1dff96bbd844f2",
+   "params": 33843,
+   "best_epoch": 176,
+   "best_val_loss": 0.006065461064006588,
+   "src_hash_at_training": "4dc9887d42e40a68",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "ed71b7d59f2e832dc94bcf3e0938f1b3ba73a7ad313503fb07ffd087669d7480"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2130,
+     "sha256": "85961a2e915b87939a26e4e1a006c7dacf142c2d47bb3af474fe43e889b251b4"
+    },
+    "feature_stats.json": {
+     "bytes": 264,
+     "sha256": "ce238a60bfeec213388b755843a6b25580c172164bd05f36a17906195987c30c"
+    },
+    "run.json": {
+     "bytes": 4127,
+     "sha256": "2aef865a88dba661ae9d3269693b07a1e25b7202371af6c6c09d2572340c8d04",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_paris_seed44_full": {
+   "paper_name": "ANCHOR, fine-tuned on paris",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_paris.yaml",
+   "seed": 44,
+   "config_hash": "9e1dff96bbd844f2",
+   "params": 33843,
+   "best_epoch": 185,
+   "best_val_loss": 0.006064392165174392,
+   "src_hash_at_training": "4dc9887d42e40a68",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "e7e0e9bc5dd3a42c7e360d1301abd5a7670b24da9cdfa8c30145a5c263ba1265"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2130,
+     "sha256": "85961a2e915b87939a26e4e1a006c7dacf142c2d47bb3af474fe43e889b251b4"
+    },
+    "feature_stats.json": {
+     "bytes": 264,
+     "sha256": "ce238a60bfeec213388b755843a6b25580c172164bd05f36a17906195987c30c"
+    },
+    "run.json": {
+     "bytes": 4124,
+     "sha256": "35478c64a19744ef57e7b8e05c3f1e1bd108d7f0f2c5142bdb436827b92a5395",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_phoenix_seed42_full": {
+   "paper_name": "ANCHOR, fine-tuned on phoenix",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_phoenix.yaml",
+   "seed": 42,
+   "config_hash": "d0ae6c7e1bf1c922",
+   "params": 33843,
+   "best_epoch": 195,
+   "best_val_loss": 0.007835041053497242,
+   "src_hash_at_training": "6e6744a084e100a1",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "4e391b82a56183d8241361aaf235d2178cbcbbaf10a098a1cb1c77dfd24c92c4"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2138,
+     "sha256": "79bfff321129a58d58023ad5e72ba66530eaca94524b17533e26b4b9a9dec2f3"
+    },
+    "feature_stats.json": {
+     "bytes": 262,
+     "sha256": "dba5b3e65141a14285f956c460d84bbd6b9b595ef2e56124119e8be9f380cad2"
+    },
+    "run.json": {
+     "bytes": 4137,
+     "sha256": "39c084de46b7749a1fbd7f920af4e9d8f7fe1a0b6de3111b6fb588936740ca3c",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_phoenix_seed43_full": {
+   "paper_name": "ANCHOR, fine-tuned on phoenix",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_phoenix.yaml",
+   "seed": 43,
+   "config_hash": "d0ae6c7e1bf1c922",
+   "params": 33843,
+   "best_epoch": 198,
+   "best_val_loss": 0.007842633171263396,
+   "src_hash_at_training": "6e6744a084e100a1",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "cec615f74d6f7595cd2eecd0beb466e1a2655778bd23a3b71cf0e9460c7c6840"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2138,
+     "sha256": "79bfff321129a58d58023ad5e72ba66530eaca94524b17533e26b4b9a9dec2f3"
+    },
+    "feature_stats.json": {
+     "bytes": 262,
+     "sha256": "dba5b3e65141a14285f956c460d84bbd6b9b595ef2e56124119e8be9f380cad2"
+    },
+    "run.json": {
+     "bytes": 4146,
+     "sha256": "864e30d229d87fb768643fd878aab4da8cec861dd52c44917187f1b5e77d0185",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_phoenix_seed44_full": {
+   "paper_name": "ANCHOR, fine-tuned on phoenix",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_phoenix.yaml",
+   "seed": 44,
+   "config_hash": "d0ae6c7e1bf1c922",
+   "params": 33843,
+   "best_epoch": 194,
+   "best_val_loss": 0.007818657379415051,
+   "src_hash_at_training": "6e6744a084e100a1",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "337beddbbddd2bcd5b627d61a3a832e50eba3bedce3d3a133a310165e3f0328b"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2138,
+     "sha256": "79bfff321129a58d58023ad5e72ba66530eaca94524b17533e26b4b9a9dec2f3"
+    },
+    "feature_stats.json": {
+     "bytes": 262,
+     "sha256": "dba5b3e65141a14285f956c460d84bbd6b9b595ef2e56124119e8be9f380cad2"
+    },
+    "run.json": {
+     "bytes": 4143,
+     "sha256": "c458314f0e7b7203720cbd48f361d4e939afe3636e442c6efebe9989e5e6b08c",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_xian_seed42_full": {
+   "paper_name": "ANCHOR, fine-tuned on xian",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_xian.yaml",
+   "seed": 42,
+   "config_hash": "f00a88085f1fd876",
+   "params": 33843,
+   "best_epoch": 196,
+   "best_val_loss": 0.004698819920331861,
+   "src_hash_at_training": "4dc9887d42e40a68",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed42_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "bcdbc81db692bc16f75c2c3f49d6eb2fc32e04bf607ddb855d443dad41bd197a"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2126,
+     "sha256": "5afc22eba1125edffd3d217cc135fde9d75d4598a48c940ff01bf26ab2c3b94b"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "c2aba111d00c142645e60adba20114aa14bc26ae0b325a7ffcf186866122472d"
+    },
+    "run.json": {
+     "bytes": 4117,
+     "sha256": "f7a240b08a7c9d48c0e32c9615348fe07fa95fbedfaf09fde7817565d10e3a0e",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_xian_seed43_full": {
+   "paper_name": "ANCHOR, fine-tuned on xian",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_xian.yaml",
+   "seed": 43,
+   "config_hash": "f00a88085f1fd876",
+   "params": 33843,
+   "best_epoch": 192,
+   "best_val_loss": 0.004701182092829686,
+   "src_hash_at_training": "4dc9887d42e40a68",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed43_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "2ea8f0ac057bd4e218a917b45da0ae1a301e41622881bc9c127083e6296f5ad7"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2126,
+     "sha256": "5afc22eba1125edffd3d217cc135fde9d75d4598a48c940ff01bf26ab2c3b94b"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "c2aba111d00c142645e60adba20114aa14bc26ae0b325a7ffcf186866122472d"
+    },
+    "run.json": {
+     "bytes": 4116,
+     "sha256": "2afd8d9db4765b72c2eb5cfac92ec60f21fc1b3794d68ce2aae4f22959e9200e",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_FT_xian_seed44_full": {
+   "paper_name": "ANCHOR, fine-tuned on xian",
+   "config": "ANCHOR_improved/configs/experiments/cities/S20E2s_FT_xian.yaml",
+   "seed": 44,
+   "config_hash": "f00a88085f1fd876",
+   "params": 33843,
+   "best_epoch": 193,
+   "best_val_loss": 0.004696788978485121,
+   "src_hash_at_training": "4dc9887d42e40a68",
+   "init_from": "ANCHOR_improved/runs/S20E2s_seed44_full/best.pt",
+   "files": {
+    "best.pt": {
+     "bytes": 202020,
+     "sha256": "c1289d988e69f4364a32bdca9c656dee78e12265a5055f0750e32b8ec6635cd9"
+    },
+    "config_resolved.yaml": {
+     "bytes": 2126,
+     "sha256": "5afc22eba1125edffd3d217cc135fde9d75d4598a48c940ff01bf26ab2c3b94b"
+    },
+    "feature_stats.json": {
+     "bytes": 265,
+     "sha256": "c2aba111d00c142645e60adba20114aa14bc26ae0b325a7ffcf186866122472d"
+    },
+    "run.json": {
+     "bytes": 4116,
+     "sha256": "444c36bbf9ed35cfc2a2d86f2bd04ce26ce6212bbb884fdcb4ff1062ca88d8fa",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_seed42_full": {
+   "paper_name": "ANCHOR, Columbus",
+   "config": "ANCHOR_improved/configs/experiments/small/S20E2s.yaml",
+   "seed": 42,
+   "config_hash": "03eccf1f7353aba4",
+   "params": 33843,
+   "best_epoch": 719,
+   "best_val_loss": 0.005248903274082187,
+   "src_hash_at_training": "940b61fc7f367ba7",
+   "init_from": null,
+   "files": {
+    "best.pt": {
+     "bytes": 202289,
+     "sha256": "fa320df87ac1cee44dc366c4e4cbdc61f9d4ccaa6a776a39f45abf466ca2e77d"
+    },
+    "config_resolved.yaml": {
+     "bytes": 1957,
+     "sha256": "634ab0f8d6c4c764da601675f6ff9e5f25dd949225ca53a0423a1c9976508cdf"
+    },
+    "feature_stats.json": {
+     "bytes": 264,
+     "sha256": "39b3917e1efcfa4311e8852a80bab3f7a1f408f93039afdc989078f2ce0e2b69"
+    },
+    "run.json": {
+     "bytes": 5911,
+     "sha256": "eb9dff6e5f4386cc6113e8fd0d7ea98de6118b44afdee6aa41e4de8455b68c2b",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_seed43_full": {
+   "paper_name": "ANCHOR, Columbus",
+   "config": "ANCHOR_improved/configs/experiments/small/S20E2s.yaml",
+   "seed": 43,
+   "config_hash": "03eccf1f7353aba4",
+   "params": 33843,
+   "best_epoch": 783,
+   "best_val_loss": 0.005258027563207456,
+   "src_hash_at_training": "940b61fc7f367ba7",
+   "init_from": null,
+   "files": {
+    "best.pt": {
+     "bytes": 202289,
+     "sha256": "dc8ec217865bb005224e3f1681467479db4d40e4c4f88839e9e8fc1ead9da5a2"
+    },
+    "config_resolved.yaml": {
+     "bytes": 1957,
+     "sha256": "634ab0f8d6c4c764da601675f6ff9e5f25dd949225ca53a0423a1c9976508cdf"
+    },
+    "feature_stats.json": {
+     "bytes": 264,
+     "sha256": "39b3917e1efcfa4311e8852a80bab3f7a1f408f93039afdc989078f2ce0e2b69"
+    },
+    "run.json": {
+     "bytes": 5909,
+     "sha256": "0335c0b58f9aa6ad749cdbb757db5b07924b1f6ad79d4d6bc80db1ae05670f14",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  },
+  "S20E2s_seed44_full": {
+   "paper_name": "ANCHOR, Columbus",
+   "config": "ANCHOR_improved/configs/experiments/small/S20E2s.yaml",
+   "seed": 44,
+   "config_hash": "03eccf1f7353aba4",
+   "params": 33843,
+   "best_epoch": 793,
+   "best_val_loss": 0.0052305499300134214,
+   "src_hash_at_training": "940b61fc7f367ba7",
+   "init_from": null,
+   "files": {
+    "best.pt": {
+     "bytes": 202289,
+     "sha256": "542e077d9c7fe2ef45f1f986dfe7f78897d9aded22f1174361953d8a24a45799"
+    },
+    "config_resolved.yaml": {
+     "bytes": 1957,
+     "sha256": "634ab0f8d6c4c764da601675f6ff9e5f25dd949225ca53a0423a1c9976508cdf"
+    },
+    "feature_stats.json": {
+     "bytes": 264,
+     "sha256": "39b3917e1efcfa4311e8852a80bab3f7a1f408f93039afdc989078f2ce0e2b69"
+    },
+    "run.json": {
+     "bytes": 5908,
+     "sha256": "174bf22f1c1ce10718a36245a4f4609c86bc458c5b6ae9e0cf50df630791f07b",
+     "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+    }
+   }
+  }
+ }
+}

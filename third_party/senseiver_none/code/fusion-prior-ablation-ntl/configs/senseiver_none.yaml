@@ -1,0 +1,54 @@
+# senseiver_none — vanilla Senseiver baseline (no prior), the 'Senseiver (none)' row.
+# Copied verbatim from columbus_ntl/runs/yearsplit_none/version_0/hparams.yaml (nl32 config,
+# cloud-shaped training masks U(0.5, 0.85)); train_senseiver_none.py overrides the split with
+# the cmvit_pub protocol, sets the seed/device, and checkpoints on validation loss (120 epochs).
+accum_grads: 1
+aux_weight: 0.1
+batch_frames: 2
+batch_pixels: 2048
+consecutive_train: false
+data_name: columbus
+dec_num_cross_attention_heads: 1
+dec_num_latent_channels: 16
+dec_preproc_ch: null
+dropout: 0.0
+enc_num_latent_channels: 16
+enc_num_self_attention_heads: 2
+enc_preproc_ch: 64
+im_ch: 1
+image_size:
+- 224
+- 224
+latent_size: 1
+load_model_num: null
+lr: 0.0001
+max_sensors: null
+min_avail: 2048
+n_cov: 0
+n_prior: 0
+n_retrieval_latents: 4
+num_batches: 1084
+num_cross_attention_heads: 2
+num_latents: 32
+num_layers: 3
+num_self_attention_layers_per_block: 3
+num_sensors: 8
+prior_aniso: null
+prior_baseline: idw
+prior_k: 64
+prior_log1p: false
+prior_mode: none
+prior_power: 2.0
+retr_heads: 2
+sensor_frac_max: 0.8
+sensor_frac_min: 0.2
+space_bands: 32
+split_mode: paper_year
+temporal_agg: annual
+test: false
+total_frames: 4686
+train_mask_max: 0.85
+train_mask_min: 0.5
+train_mask_style: cloud
+training_frames: 3000
+use_covariates: false

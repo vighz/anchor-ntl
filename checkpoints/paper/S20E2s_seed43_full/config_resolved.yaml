@@ -1,0 +1,102 @@
+experiment:
+  id: S20E2s
+  variant: small:S20E2s
+  phase: 10
+  description: S20 plus a separate P30 encoder E2 at width 16 (stem 8/16, pyramid
+    56+28, 1 Swin per level); 15 % under CMViT size
+  run_mode: full
+  information_regime: causal
+  history_regime: target_present
+data:
+  city: columbus
+  frames: 7
+  past_only: false
+  e1_residual_input: true
+  e2_channels:
+  - p30
+  early_concat_channels:
+  - p30
+  time_features: []
+  weather_features: []
+  retrieval_kind: resid_rawy
+  prior: p30
+  prior2: none
+  retrieval_k: 32
+  retrieval_lambda_px_per_day: 2.0
+model:
+  e1:
+    order: temporal_first
+    patch_embed: masked
+    patch_size: 4
+    dim: 16
+    temporal_layers: 1
+    temporal_heads: 4
+    spatial_layers: 2
+    spatial_heads: 4
+    spatial_window: 7
+    time_query: false
+    frame_calendar: false
+    latent_count: 4
+    latent_dim: 16
+    pos_embed: sincos
+  e2:
+    enabled: true
+    dim: 16
+    pyramid:
+    - 56
+    - 28
+    stem_channels:
+    - 8
+    - 16
+    swin_layers: 1
+    heads: 4
+    window: 7
+    global_latent: false
+    global_latent_count: 4
+    global_latent_dim: 16
+    aef_projection: 0
+    dense_fusion: none
+    dense_fusion_heads: 4
+    dense_fusion_points: 4
+  query:
+    dim: 16
+    pos_bands: 8
+    prior_scalar_mlp: false
+    prior_scalar_dropout: 0.3
+    global_read: true
+    time_mode: concat
+    time_in_query: true
+    time_dim: 32
+    weather_dim: 32
+  retrieval:
+    dim: 16
+    heads: 4
+    gate_init: 0.0
+  head:
+    alpha_gate: true
+    dual_anchor: false
+    sigma: 0.03793291002511978
+train:
+  epochs: 800
+  lr: 0.0001
+  lr_schedule: constant
+  lr_tail_start: 0
+  lr_min: 0.0
+  batch_frames: 3
+  batch_pixels: 2048
+  mask_min: 0.65
+  mask_max: 0.85
+  val_masks: 2
+  val_pixels: 4096
+  val_mask_seed: 20231
+  num_workers: 6
+  amp: false
+  grad_clip: 0.0
+loss:
+  lambda_anom: 1.0
+  lin_weight: 0.02
+  huber_delta: 1.0
+eval:
+  val_bank_masks: 5
+  test_after_freeze_only: true
+  save_prediction_scenes: 4

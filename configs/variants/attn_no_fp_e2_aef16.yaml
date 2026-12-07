@@ -1,0 +1,7 @@
+# configs/variants/attn_no_fp_e2_aef16.yaml — attn_no_fp + AlphaEarth PCA-16 as 16 more encoder-2
+# channels next to p30. Paired control: attn_no_fp. Only the keys below differ from configs/anchor.yaml.
+base: ../anchor.yaml
+model:
+  fusion_mlp: false
+  n_prior_features: 0
+  prior_channels: [p30, aef_pca16]

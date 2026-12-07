@@ -1,0 +1,144 @@
+{
+  "n_masks": 50,
+  "seeds": [
+    33,
+    82
+  ],
+  "mask_ratio": 0.75,
+  "generator": "conditional-senseiver-ntl/cmvit_mask.py:cmvit_masked_patch (k=11, patch=2)",
+  "truth": "finite radiance in masked patches",
+  "summary": {
+    "columbus": {
+      "train": {
+        "n": 1984,
+        "first": "2012-07-31",
+        "last": "2023-03-09"
+      },
+      "val": {
+        "n": 192,
+        "first": "2023-03-15",
+        "last": "2024-03-11"
+      },
+      "test": {
+        "n": 171,
+        "first": "2024-03-12",
+        "last": "2025-01-30"
+      },
+      "n_test_instances": 8550
+    },
+    "phoenix": {
+      "train": {
+        "n": 2780,
+        "first": "2013-02-01",
+        "last": "2023-01-13"
+      },
+      "val": {
+        "n": 292,
+        "first": "2023-01-18",
+        "last": "2024-01-13"
+      },
+      "test": {
+        "n": 283,
+        "first": "2024-01-15",
+        "last": "2025-01-31"
+      },
+      "n_test_instances": 14150
+    },
+    "dfw": {
+      "train": {
+        "n": 2277,
+        "first": "2012-11-21",
+        "last": "2023-03-10"
+      },
+      "val": {
+        "n": 234,
+        "first": "2023-03-13",
+        "last": "2024-03-11"
+      },
+      "test": {
+        "n": 210,
+        "first": "2024-03-12",
+        "last": "2025-01-31"
+      },
+      "n_test_instances": 10500
+    },
+    "cairo_mu_scenes": 3778,
+    "cairo": {
+      "train": {
+        "n": 2467,
+        "first": "2013-08-06",
+        "last": "2023-03-11"
+      },
+      "val": {
+        "n": 330,
+        "first": "2023-03-12",
+        "last": "2024-03-11"
+      },
+      "test": {
+        "n": 268,
+        "first": "2024-03-12",
+        "last": "2025-01-31"
+      },
+      "n_test_instances": 13400
+    },
+    "paris": {
+      "train": {
+        "n": 1633,
+        "first": "2012-09-05",
+        "last": "2023-01-13"
+      },
+      "val": {
+        "n": 159,
+        "first": "2023-01-26",
+        "last": "2024-01-16"
+      },
+      "test": {
+        "n": 135,
+        "first": "2024-01-19",
+        "last": "2025-01-31"
+      },
+      "n_test_instances": 6750
+    },
+    "xian": {
+      "train": {
+        "n": 1935,
+        "first": "2012-09-14",
+        "last": "2023-01-02"
+      },
+      "val": {
+        "n": 209,
+        "first": "2023-01-03",
+        "last": "2024-01-02"
+      },
+      "test": {
+        "n": 205,
+        "first": "2024-01-03",
+        "last": "2025-01-29"
+      },
+      "n_test_instances": 10250
+    },
+    "columbus_matches_cmvit_pub": true,
+    "paper_city_mu": {
+      "columbus": 7.006749153137207,
+      "dfw": 24.203812,
+      "paris": 14.213233,
+      "phoenix": 13.362702,
+      "xian": 6.726979,
+      "cairo": 19.843022807994934
+    }
+  },
+  "sha256": {
+    "masks_test_cairo.npz": "4bd0ae4143acaaa8c44c43befa75a6192aeff210337149b57313f05f8b3d78f2",
+    "masks_test_columbus.npz": "43cb56009209d90b8407126f13d2b8c283a24cad7d201950805e985d3a125221",
+    "masks_test_dfw.npz": "6909c305277a606a3577fbd27aeef03ec6d4ceadbcaa807293a0e8e5a36403da",
+    "masks_test_paris.npz": "779e0dcf1901fb85e6649cb6a0a4b596daa25da939ba3da7484315fea49b792a",
+    "masks_test_phoenix.npz": "a6ba2b5c6c4ac821fdebc4a9e2e8e7d8674b1ee4c81d4860c6a235fbf76b3f2a",
+    "masks_test_xian.npz": "4083fe6c741c93b7f409daaf2dd56cc4fada2f3ba643ec6a2c2d896f324ce470",
+    "split_cairo.json": "9063d6da80163e75632462184b4414b43d3d14baf14aaef7ea92c0e4e75766d6",
+    "split_columbus.json": "76b50374d969e7eedbbbbff22fcc6fee559c38a4ba4c89aa21fce5fb4247bf34",
+    "split_dfw.json": "86951f26f68dae7de7e4017eabad3169d4495275217cbbf1368a6db9f280de5c",
+    "split_paris.json": "465aced637a50b2a31ccc5014bf545b6f90fe3ae13014a1a527d7726ed373bf7",
+    "split_phoenix.json": "b4a4a71fb4b18c5ed6413b319b52d59573036d07f47ab85e3928a85e7efa38aa",
+    "split_xian.json": "7b7c1a415a3110c54db86e9ffe504571e26dafe65c92bcce8ef8a5d3c0eb7834"
+  }
+}

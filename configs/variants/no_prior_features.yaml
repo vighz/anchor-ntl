@@ -1,0 +1,6 @@
+# configs/variants/no_prior_features.yaml — no local prior features f_p in the pixel question.
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: p30_ep200_retr32lin_simple_nofp__attention; result: 0.8476 +/- 0.0007 (3 seeds). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+model:
+  n_prior_features: 0

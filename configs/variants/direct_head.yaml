@@ -1,0 +1,8 @@
+# configs/variants/direct_head.yaml — predict the value directly instead of p30 + alpha * sigma * r.
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: closest: p30_ep200_retr32lin_direct__attention (helper stats and blanking on); result: 0.8495 +/- 0.0012 (closest arm). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+model:
+  residual_head: false
+loss:
+  lambda_anom: 0.0

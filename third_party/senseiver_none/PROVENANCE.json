@@ -1,0 +1,235 @@
+[
+ {
+  "file": "code/columbus_ntl/columbus_data.py",
+  "source": "columbus_ntl/columbus_data.py",
+  "sha256": "de413593560fc1430f1d08afb84f1ab4b21f2b70496c17128630c5809fec0801",
+  "bytes": 22480,
+  "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+ },
+ {
+  "file": "code/columbus_ntl/columbus_loader.py",
+  "source": "columbus_ntl/columbus_loader.py",
+  "sha256": "acd3df0546e724318b5f1f48cda9c9e05b80c830afd4e17a98448ccea4eda533",
+  "bytes": 21405
+ },
+ {
+  "file": "code/columbus_ntl/columbus_model.py",
+  "source": "columbus_ntl/columbus_model.py",
+  "sha256": "138c593c19be0b53a29a3bfe76ede0bb54900c93715853ac396b8a37f67a707b",
+  "bytes": 2853
+ },
+ {
+  "file": "code/columbus_ntl/report_columbus.py",
+  "source": "columbus_ntl/report_columbus.py",
+  "sha256": "3d632cbd27decf0d9f1b7e2ab639fd5f791b5a2d6abff2da3d1d6642adc3ff5a",
+  "bytes": 22284
+ },
+ {
+  "file": "code/columbus_ntl/scattered_knn_prior.py",
+  "source": "columbus_ntl/scattered_knn_prior.py",
+  "sha256": "764712ea73cb46034a3b80c2a3234fd36ed6d155b3f68bdbfd021d2f9476a889",
+  "bytes": 9844
+ },
+ {
+  "file": "code/conditional-senseiver-ntl/cmvit_mask.py",
+  "source": "conditional-senseiver-ntl/cmvit_mask.py",
+  "sha256": "55355c9c0e136bd9fc083870ef4c8bc08ee91bca373e479cc3088023a6ccb633",
+  "bytes": 6645
+ },
+ {
+  "file": "code/conditional-senseiver-ntl/priors.py",
+  "source": "conditional-senseiver-ntl/priors.py",
+  "sha256": "fc23044b057bb6e91f6bb879b5c552ea62695636e15250f7eac714c6899a89fe",
+  "bytes": 10287
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/de_loader.py",
+  "source": "dual-encoder-senseiver-ntl/de_loader.py",
+  "sha256": "14ab8e43774163376e86991103570556a6a6306468e0d31ee5d38730dba82da5",
+  "bytes": 13863
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/de_model.py",
+  "source": "dual-encoder-senseiver-ntl/de_model.py",
+  "sha256": "2616d457310904e79d9f24fa22c537441518d2a750f56f177f7475e163ea7aaf",
+  "bytes": 7184
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/paths.py",
+  "source": "dual-encoder-senseiver-ntl/paths.py",
+  "sha256": "16b5c8d43abbaa1aa6296f8463142df635d75f96aaa1a5a228ab9396c30493b5",
+  "bytes": 1541
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/retr_eval.py",
+  "source": "dual-encoder-senseiver-ntl/retr_eval.py",
+  "sha256": "13a0487866afafb40b8abe76ad61dda3a9da2bb6c562639af81eb0acbe4495bf",
+  "bytes": 4790
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/retr_loader.py",
+  "source": "dual-encoder-senseiver-ntl/retr_loader.py",
+  "sha256": "aead267603824a2cd1e5b57f94f5b9b86c1776838bb3ed5fc4f97d87924fb255",
+  "bytes": 9693
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/retr_model.py",
+  "source": "dual-encoder-senseiver-ntl/retr_model.py",
+  "sha256": "6cb507aacbb68983a9e89c92747c62240a70c881a8cd0801f70cc2c0f04b5a65",
+  "bytes": 7238
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/retr_split.py",
+  "source": "dual-encoder-senseiver-ntl/retr_split.py",
+  "sha256": "07966f4a7748b230f2f3654b909bd8be3a8378c987cfde5666aa7fa6b30fc12c",
+  "bytes": 3932
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/strict_priors.py",
+  "source": "dual-encoder-senseiver-ntl/strict_priors.py",
+  "sha256": "f75e696f27c011148e2a77fe986e149984a61244cc9617b941f35a512729185a",
+  "bytes": 8276
+ },
+ {
+  "file": "code/dual-encoder-senseiver-ntl/val_metric.py",
+  "source": "dual-encoder-senseiver-ntl/val_metric.py",
+  "sha256": "3a2690b30be7b21bd0432b3ce8717290dee9b5f1917125b7168711a3a5efde1f",
+  "bytes": 13562
+ },
+ {
+  "file": "code/exogenous-prior-senseiver-ntl/cov_loader.py",
+  "source": "exogenous-prior-senseiver-ntl/cov_loader.py",
+  "sha256": "94bc595f3cc54d376868eb17912916ac422c0315cd9f9c7fa784fa0b86b14361",
+  "bytes": 5678
+ },
+ {
+  "file": "code/exogenous-prior-senseiver-ntl/exo_loader.py",
+  "source": "exogenous-prior-senseiver-ntl/exo_loader.py",
+  "sha256": "eadddfefac5624a802a04f5fcc98583f4504ba91267e198bebfd78b3dfbcc674",
+  "bytes": 12839
+ },
+ {
+  "file": "code/fusion-prior-ablation-ntl/configs/senseiver_none.yaml",
+  "source": "fusion-prior-ablation-ntl/configs/senseiver_none.yaml",
+  "sha256": "4403f31416fccc747e43c47f8cc12ac8bb8dcec20211086d4de6c4997f0b1c66",
+  "bytes": 1304
+ },
+ {
+  "file": "code/fusion-prior-ablation-ntl/dyn_loader.py",
+  "source": "fusion-prior-ablation-ntl/dyn_loader.py",
+  "sha256": "3d06ae730410ad53199c79af3d4b3f450936bff891d27651addd300f5d53b82c",
+  "bytes": 13277,
+  "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+ },
+ {
+  "file": "code/fusion-prior-ablation-ntl/fp_scoring.py",
+  "source": "fusion-prior-ablation-ntl/fp_scoring.py",
+  "sha256": "d84a91def4b5ddcdae0faa1eafa35b6e71273281a4b9ab1eb5e7c8b95587eda1",
+  "bytes": 5635
+ },
+ {
+  "file": "code/fusion-prior-ablation-ntl/train_senseiver_none.py",
+  "source": "fusion-prior-ablation-ntl/train_senseiver_none.py",
+  "sha256": "98a21a5636ad51c30eaaa9826aed2e6b1a4eb646d2657b7df5cf958f09b68d5b",
+  "bytes": 7879
+ },
+ {
+  "file": "code/knn/film.py",
+  "source": "knn/film.py",
+  "sha256": "1f2dfaee7cd3b49afff7a32b961cf54e20a18eed0c5cdbfa17020e646321e5bf",
+  "bytes": 2028
+ },
+ {
+  "file": "code/knn/knn_decoders.py",
+  "source": "knn/knn_decoders.py",
+  "sha256": "1d16b99b91207311df523b7258009287f11a6dbf30b6c08ae97811b801964bc6",
+  "bytes": 10700
+ },
+ {
+  "file": "code/knn/knn_prior.py",
+  "source": "knn/knn_prior.py",
+  "sha256": "ca3ac5674d5a9229b48311694352fcea3f20da7cf6377f36aac4e798fc387e6b",
+  "bytes": 8375
+ },
+ {
+  "file": "code/knn/senseiver_knn.py",
+  "source": "knn/senseiver_knn.py",
+  "sha256": "05b9a37a81a53afd06f68a6cf46964da1a3fac45fe3463794c97e19fabf56063",
+  "bytes": 8975
+ },
+ {
+  "file": "code/senseiver/dataloaders.py",
+  "source": "senseiver/dataloaders.py",
+  "sha256": "fc6c90dadd0baba8f1701dfeaa083f654087988f1f088bac079d669cced7acc5",
+  "bytes": 6185
+ },
+ {
+  "file": "code/senseiver/datasets.py",
+  "source": "senseiver/datasets.py",
+  "sha256": "91dfea8ff43395795ad69e286b45acf90201401b6370573d5743e9f75f1b9763",
+  "bytes": 1090
+ },
+ {
+  "file": "code/senseiver/model.py",
+  "source": "senseiver/model.py",
+  "sha256": "97cd0a1a6575f5d302ae149f5af22971fe867cfbcadb7848ec0b10acc90fd8b5",
+  "bytes": 8895
+ },
+ {
+  "file": "code/senseiver/network_light.py",
+  "source": "senseiver/network_light.py",
+  "sha256": "52279918e50fbe3bfa9f3253e5fa5a081fbd5400c1f6e1529074da7ef9a6fce1",
+  "bytes": 6262
+ },
+ {
+  "file": "code/senseiver/positional.py",
+  "source": "senseiver/positional.py",
+  "sha256": "e69a5e2acabbe6a504ed61c52cc4b43fcfcc868b7e3d75b8c461bb5067d037cb",
+  "bytes": 1069
+ },
+ {
+  "file": "code/senseiver/sensor_loc.py",
+  "source": "senseiver/sensor_loc.py",
+  "sha256": "32e40dc7401ef75da266737bd29b90689a766b543980afa78e6e5fcb3dca52b7",
+  "bytes": 2446
+ },
+ {
+  "file": "checkpoints/seed0/best-epoch=118.ckpt",
+  "source": "fusion-prior-ablation-ntl/runs_osc/senseiver_none_seed0/version_0/checkpoints/best-epoch=118.ckpt",
+  "sha256": "bb609f26ad82b57e5a6b7fa2614579aad8825761cc4299ee73b7a0d14ac6cce7",
+  "bytes": 1537131,
+  "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+ },
+ {
+  "file": "checkpoints/seed0/metrics.csv",
+  "source": "fusion-prior-ablation-ntl/runs_osc/senseiver_none_seed0/version_0/metrics.csv",
+  "sha256": "04db878aec4f61bb08deea1bb5b88e30ebfc6342d120f1f62cc5a596a30dcc07",
+  "bytes": 16356
+ },
+ {
+  "file": "checkpoints/seed1/best-epoch=116.ckpt",
+  "source": "fusion-prior-ablation-ntl/runs_osc/senseiver_none_seed1/version_0/checkpoints/best-epoch=116.ckpt",
+  "sha256": "f32b10b0660747e45c2984b5beb3e005245cd912bfda50db844912e42e6dd30a",
+  "bytes": 1537131,
+  "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+ },
+ {
+  "file": "checkpoints/seed1/metrics.csv",
+  "source": "fusion-prior-ablation-ntl/runs_osc/senseiver_none_seed1/version_0/metrics.csv",
+  "sha256": "fcfaec290588ff2c6f57aa8565b49e25bb1302b4290a99bce8ad4ecc69315f29",
+  "bytes": 16353
+ },
+ {
+  "file": "checkpoints/seed2/best-epoch=119.ckpt",
+  "source": "fusion-prior-ablation-ntl/runs_osc/senseiver_none_seed2/version_0/checkpoints/best-epoch=119.ckpt",
+  "sha256": "9df2e95ed3b1b442a6b53f2f60d947c800543e4fa9c5c8791cbe9a9efdd10591",
+  "bytes": 1537131,
+  "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+ },
+ {
+  "file": "checkpoints/seed2/metrics.csv",
+  "source": "fusion-prior-ablation-ntl/runs_osc/senseiver_none_seed2/version_0/metrics.csv",
+  "sha256": "943e8207f533fade30acc36f5d278e119f5d8f181e5e25735edc543dfe867017",
+  "bytes": 16382
+ }
+]

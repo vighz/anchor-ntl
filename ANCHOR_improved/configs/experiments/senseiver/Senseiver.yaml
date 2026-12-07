@@ -1,0 +1,32 @@
+# Base Senseiver baseline (Santos et al. 2023, Nat. Mach. Intell.) under ANCHOR's training protocol (2026-11-29).
+# Official network (senseiver/model.py, unmodified) with the paper's wiring: sensor token = value + Fourier PE,
+# Linear -> Nc, shared-weight attention blocks, decoder query = PE + learned vector -> Linear -> cross-attention -> Linear.
+# Reads ONLY the target night's visible pixels (frames 1, no retrieval, no E2, no P30 input or anchor).
+# Protocol = S20E2s: 1,984 train / 192 val nights, CMViT masks hiding U(0.65, 0.85), 3 nights x 2,048 hidden
+# queries per batch, Adam 1e-4, 800-epoch cap; loss = MSE in the normalised log space; checkpoint = min val MSE;
+# early stop after 100 epochs without a val improvement (the paper's stopping rule, applied to val loss).
+base: ../../base.yaml
+experiment:
+  id: Senseiver
+  variant: baseline:senseiver
+  phase: 11
+  description: "Base Senseiver (Santos et al. 2023): target-night visible pixels only, MSE, min val loss"
+  information_regime: causal
+data:
+  frames: 1
+  retrieval_kind: none
+  e2_channels: []
+model:
+  arch: senseiver
+  senseiver:                   # official 'pipe' README example widths (user choice 2026-11-29): Nc 32, N_Qin 64
+    preproc_ch: 32
+    num_latents: 64
+    latent_channels: 32
+    dec_preproc_ch: 32
+  e2:
+    enabled: false
+train:
+  epochs: 800
+  early_stop_patience: 100
+loss:
+  kind: mse

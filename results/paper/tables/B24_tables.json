@@ -1,0 +1,5892 @@
+{
+ "made": "2026-12-01",
+ "made_by": "ANCHOR_improved/reports/baselines24/scripts/analyze_baselines24.py",
+ "sources": {
+  "track_A": {
+   "ANCHOR": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/metrics_test.csv"
+   ],
+   "Senseiver": [
+    "ANCHOR_improved/runs/Senseiver_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed44_full/metrics_test.csv"
+   ],
+   "NASA temporal": [
+    "fusion-prior-ablation-ntl/results/test/metrics_nasa30.csv"
+   ],
+   "CMViT": [
+    "fusion-prior-ablation-ntl/results/test/metrics_cmvit_ckpt924.csv"
+   ],
+   "CRYSTAL (published)": [
+    "fusion-prior-ablation-ntl/results/crystal/metrics_crystal_published.csv"
+   ],
+   "Hao et al. (published)": [
+    "baseline_models/Hao_method/results/metrics_hao_published_author_seed0.csv",
+    "baseline_models/Hao_method/results/metrics_hao_published_author_seed1.csv",
+    "baseline_models/Hao_method/results/metrics_hao_published_author_seed2.csv",
+    "baseline_models/Hao_method/results/metrics_hao_published_author_seed3.csv",
+    "baseline_models/Hao_method/results/metrics_hao_published_author_seed4.csv"
+   ]
+  },
+  "track_B": {
+   "ANCHOR": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/metrics_trackb.csv"
+   ],
+   "Senseiver": [
+    "ANCHOR_improved/runs/Senseiver_seed42_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/Senseiver_seed43_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/Senseiver_seed44_full/metrics_trackb.csv"
+   ],
+   "NASA temporal": [
+    "ANCHOR_improved/reports/composite/ref/cmvit_trackb.npz S_nasa30"
+   ],
+   "CMViT": [
+    "ANCHOR_improved/reports/composite/ref/cmvit_trackb_native.npz S_orig (CMViT's native 75 % patch rule, audit 20.4)"
+   ],
+   "CRYSTAL (published)": [
+    "ANCHOR_improved/runs/baselines/crystal_trackb_published/shard0of2.csv",
+    "ANCHOR_improved/runs/baselines/crystal_trackb_published/shard1of2.csv"
+   ],
+   "Hao et al. (published)": [
+    "baseline_models/Hao_method/results/extra/metrics_hao_published_trackb_author_seed0.csv",
+    "baseline_models/Hao_method/results/extra/metrics_hao_published_trackb_author_seed1.csv",
+    "baseline_models/Hao_method/results/extra/metrics_hao_published_trackb_author_seed2.csv",
+    "baseline_models/Hao_method/results/extra/metrics_hao_published_trackb_author_seed3.csv",
+    "baseline_models/Hao_method/results/extra/metrics_hao_published_trackb_author_seed4.csv"
+   ]
+  },
+  "cities": {
+   "phoenix NASA temporal": [
+    "anchor-ntl/results/track_a/phoenix/metrics_nasa30.csv"
+   ],
+   "phoenix CMViT (city norm)": [
+    "anchor-ntl/results/track_a/phoenix/metrics_cmvit924_citynorm.csv"
+   ],
+   "phoenix CMViT (Columbus norm)": [
+    "anchor-ntl/results/track_a/phoenix/metrics_cmvit924.csv"
+   ],
+   "phoenix Senseiver": [
+    "ANCHOR_improved/runs/Senseiver_seed42_full/geography/phoenix/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed43_full/geography/phoenix/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed44_full/geography/phoenix/metrics_test.csv"
+   ],
+   "phoenix ANCHOR (city norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography_citynorm/phoenix/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography_citynorm/phoenix/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography_citynorm/phoenix/metrics_test.csv"
+   ],
+   "phoenix ANCHOR (Columbus norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography/phoenix/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography/phoenix/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography/phoenix/metrics_test.csv"
+   ],
+   "phoenix CMViT-ft": [
+    "anchor-ntl/results/cmvit_test/phoenix/metrics_cmvit_ft.csv"
+   ],
+   "phoenix Senseiver-ft": [
+    "ANCHOR_improved/runs/Senseiver_FT_phoenix_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_phoenix_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_phoenix_seed44_full/metrics_test.csv"
+   ],
+   "phoenix ANCHOR-ft": [
+    "ANCHOR_improved/runs/S20E2s_FT_phoenix_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_phoenix_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_phoenix_seed44_full/metrics_test.csv"
+   ],
+   "dfw NASA temporal": [
+    "anchor-ntl/results/track_a/dfw/metrics_nasa30.csv"
+   ],
+   "dfw CMViT (city norm)": [
+    "anchor-ntl/results/track_a/dfw/metrics_cmvit924_citynorm.csv"
+   ],
+   "dfw CMViT (Columbus norm)": [
+    "anchor-ntl/results/track_a/dfw/metrics_cmvit924.csv"
+   ],
+   "dfw Senseiver": [
+    "ANCHOR_improved/runs/Senseiver_seed42_full/geography/dfw/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed43_full/geography/dfw/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed44_full/geography/dfw/metrics_test.csv"
+   ],
+   "dfw ANCHOR (city norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography_citynorm/dfw/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography_citynorm/dfw/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography_citynorm/dfw/metrics_test.csv"
+   ],
+   "dfw ANCHOR (Columbus norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography/dfw/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography/dfw/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography/dfw/metrics_test.csv"
+   ],
+   "dfw Senseiver-ft": [
+    "ANCHOR_improved/runs/Senseiver_FT_dfw_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_dfw_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_dfw_seed44_full/metrics_test.csv"
+   ],
+   "dfw ANCHOR-ft": [
+    "ANCHOR_improved/runs/S20E2s_FT_dfw_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_dfw_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_dfw_seed44_full/metrics_test.csv"
+   ],
+   "cairo NASA temporal": [
+    "anchor-ntl/results/track_a/cairo/metrics_nasa30.csv"
+   ],
+   "cairo CMViT (city norm)": [
+    "anchor-ntl/results/track_a/cairo/metrics_cmvit924_citynorm.csv"
+   ],
+   "cairo CMViT (Columbus norm)": [
+    "anchor-ntl/results/track_a/cairo/metrics_cmvit924.csv"
+   ],
+   "cairo Senseiver": [
+    "ANCHOR_improved/runs/Senseiver_seed42_full/geography/cairo/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed43_full/geography/cairo/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed44_full/geography/cairo/metrics_test.csv"
+   ],
+   "cairo ANCHOR (city norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography_citynorm/cairo/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography_citynorm/cairo/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography_citynorm/cairo/metrics_test.csv"
+   ],
+   "cairo ANCHOR (Columbus norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography/cairo/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography/cairo/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography/cairo/metrics_test.csv"
+   ],
+   "cairo Senseiver-ft": [
+    "ANCHOR_improved/runs/Senseiver_FT_cairo_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_cairo_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_cairo_seed44_full/metrics_test.csv"
+   ],
+   "cairo ANCHOR-ft": [
+    "ANCHOR_improved/runs/S20E2s_FT_cairo_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_cairo_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_cairo_seed44_full/metrics_test.csv"
+   ],
+   "paris NASA temporal": [
+    "anchor-ntl/results/track_a/paris/metrics_nasa30.csv"
+   ],
+   "paris CMViT (city norm)": [
+    "anchor-ntl/results/track_a/paris/metrics_cmvit924_citynorm.csv"
+   ],
+   "paris CMViT (Columbus norm)": [
+    "anchor-ntl/results/track_a/paris/metrics_cmvit924.csv"
+   ],
+   "paris Senseiver": [
+    "ANCHOR_improved/runs/Senseiver_seed42_full/geography/paris/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed43_full/geography/paris/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed44_full/geography/paris/metrics_test.csv"
+   ],
+   "paris ANCHOR (city norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography_citynorm/paris/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography_citynorm/paris/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography_citynorm/paris/metrics_test.csv"
+   ],
+   "paris ANCHOR (Columbus norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography/paris/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography/paris/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography/paris/metrics_test.csv"
+   ],
+   "paris CMViT-ft": [
+    "anchor-ntl/results/cmvit_test/paris/metrics_cmvit_ft.csv"
+   ],
+   "paris Senseiver-ft": [
+    "ANCHOR_improved/runs/Senseiver_FT_paris_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_paris_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_paris_seed44_full/metrics_test.csv"
+   ],
+   "paris ANCHOR-ft": [
+    "ANCHOR_improved/runs/S20E2s_FT_paris_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_paris_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_paris_seed44_full/metrics_test.csv"
+   ],
+   "xian NASA temporal": [
+    "anchor-ntl/results/track_a/xian/metrics_nasa30.csv"
+   ],
+   "xian CMViT (city norm)": [
+    "anchor-ntl/results/track_a/xian/metrics_cmvit924_citynorm.csv"
+   ],
+   "xian CMViT (Columbus norm)": [
+    "anchor-ntl/results/track_a/xian/metrics_cmvit924.csv"
+   ],
+   "xian Senseiver": [
+    "ANCHOR_improved/runs/Senseiver_seed42_full/geography/xian/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed43_full/geography/xian/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_seed44_full/geography/xian/metrics_test.csv"
+   ],
+   "xian ANCHOR (city norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography_citynorm/xian/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography_citynorm/xian/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography_citynorm/xian/metrics_test.csv"
+   ],
+   "xian ANCHOR (Columbus norm)": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/geography/xian/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/geography/xian/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/geography/xian/metrics_test.csv"
+   ],
+   "xian CMViT-ft": [
+    "anchor-ntl/results/cmvit_test/xian/metrics_cmvit_ft.csv"
+   ],
+   "xian Senseiver-ft": [
+    "ANCHOR_improved/runs/Senseiver_FT_xian_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_xian_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/Senseiver_FT_xian_seed44_full/metrics_test.csv"
+   ],
+   "xian ANCHOR-ft": [
+    "ANCHOR_improved/runs/S20E2s_FT_xian_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_xian_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_FT_xian_seed44_full/metrics_test.csv"
+   ]
+  },
+  "variants": {
+   "ANCHOR (S20E2s) A": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/metrics_test.csv"
+   ],
+   "ANCHOR (S20E2s) B": [
+    "ANCHOR_improved/runs/S20E2s_seed42_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20E2s_seed43_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20E2s_seed44_full/metrics_trackb.csv"
+   ],
+   "without E2 (S20) A": [
+    "ANCHOR_improved/runs/S20_L800_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20_L800_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20_L800_seed44_full/metrics_test.csv"
+   ],
+   "without E2 (S20) B": [
+    "ANCHOR_improved/runs/S20_L800_seed42_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20_L800_seed43_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20_L800_seed44_full/metrics_trackb.csv"
+   ],
+   "two-block E2 (S20E2) A": [
+    "ANCHOR_improved/runs/S20E2_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2_seed44_full/metrics_test.csv"
+   ],
+   "two-block E2 (S20E2) B": [
+    "ANCHOR_improved/runs/S20E2_seed42_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20E2_seed43_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20E2_seed44_full/metrics_trackb.csv"
+   ],
+   "wider (S40) A": [
+    "ANCHOR_improved/runs/S40_L800_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S40_L800_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S40_L800_seed44_full/metrics_test.csv"
+   ],
+   "wider (S40) B": [
+    "ANCHOR_improved/runs/S40_L800_seed42_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S40_L800_seed43_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S40_L800_seed44_full/metrics_trackb.csv"
+   ],
+   "direct head (S20E2s_DIR) A": [
+    "ANCHOR_improved/runs/S20E2s_DIR_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_DIR_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/S20E2s_DIR_seed44_full/metrics_test.csv"
+   ],
+   "direct head (S20E2s_DIR) B": [
+    "ANCHOR_improved/runs/S20E2s_DIR_seed42_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20E2s_DIR_seed43_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/S20E2s_DIR_seed44_full/metrics_trackb.csv"
+   ],
+   "NASA-trained ANCHOR (ANCHOR_composite) A": [
+    "ANCHOR_improved/runs/ANCHOR_composite_seed42_full/metrics_test.csv",
+    "ANCHOR_improved/runs/ANCHOR_composite_seed43_full/metrics_test.csv",
+    "ANCHOR_improved/runs/ANCHOR_composite_seed44_full/metrics_test.csv"
+   ],
+   "NASA-trained ANCHOR (ANCHOR_composite) B": [
+    "ANCHOR_improved/runs/ANCHOR_composite_seed42_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/ANCHOR_composite_seed43_full/metrics_trackb.csv",
+    "ANCHOR_improved/runs/ANCHOR_composite_seed44_full/metrics_trackb.csv"
+   ],
+   "inference: no target night in E1": {
+    "A": [
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p9of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p9of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p9of10.npz"
+    ],
+    "B": [
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s42_trackb.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s43_trackb.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s44_trackb.npz"
+    ]
+   },
+   "inference: no retrieval": {
+    "A": [
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p9of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p9of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p9of10.npz"
+    ],
+    "B": [
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s42_trackb.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s43_trackb.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s44_trackb.npz"
+    ]
+   },
+   "inference: no history nights": {
+    "A": [
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p9of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p9of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p9of10.npz"
+    ],
+    "B": [
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s42_trackb.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s43_trackb.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s44_trackb.npz"
+    ]
+   },
+   "inference: alpha = 1": {
+    "A": [
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s42_test_p9of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s43_test_p9of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p0of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p1of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p2of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p3of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p4of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p5of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p6of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p7of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p8of10.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run/v5_s44_test_p9of10.npz"
+    ],
+    "B": [
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s42_trackb.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s43_trackb.npz",
+     "ANCHOR_improved/reports/baselines24/source_data/v5_run_trackb/v5_s44_trackb.npz"
+    ]
+   }
+  }
+ },
+ "track_A": {
+  "NASA temporal": {
+   "runs": 1,
+   "R2": 0.812989,
+   "R2_sd": null,
+   "Q1": 0.746607,
+   "Q1_sd": null,
+   "Q3": 0.8425855,
+   "Q3_sd": null,
+   "MAE": 2.318989,
+   "MAE_sd": null,
+   "RMSE": 6.9897185,
+   "RMSE_sd": null,
+   "Bias": 0.1959665,
+   "Bias_sd": null,
+   "cov": 1.0,
+   "cov_sd": null,
+   "n_cases": 8550,
+   "n_scored": 8550,
+   "per_run_R2": [
+    0.812989
+   ]
+  },
+  "CRYSTAL (published)": {
+   "runs": 1,
+   "R2": 0.8229615,
+   "R2_sd": null,
+   "Q1": 0.75946,
+   "Q1_sd": null,
+   "Q3": 0.8432845,
+   "Q3_sd": null,
+   "MAE": 2.2429025,
+   "MAE_sd": null,
+   "RMSE": 6.964788,
+   "RMSE_sd": null,
+   "Bias": -0.12340000000000001,
+   "Bias_sd": null,
+   "cov": 0.9996300532892974,
+   "cov_sd": null,
+   "n_cases": 8550,
+   "n_scored": 8550,
+   "per_run_R2": [
+    0.8229615
+   ]
+  },
+  "Hao et al. (published)": {
+   "runs": 5,
+   "R2": 0.7835499,
+   "R2_sd": 2.2738733473959366e-05,
+   "Q1": 0.7190231499999999,
+   "Q1_sd": 2.0830116418294393e-05,
+   "Q3": 0.8156249000000001,
+   "Q3_sd": 5.340294935692112e-06,
+   "MAE": 2.4454091,
+   "MAE_sd": 0.00012042445764886071,
+   "RMSE": 7.540614,
+   "RMSE_sd": 0.0,
+   "Bias": -0.1055978,
+   "Bias_sd": 0.0011833244271965346,
+   "cov": 0.972902667959268,
+   "cov_sd": 1.2412670766236366e-16,
+   "n_cases": 8550,
+   "n_scored": 8550,
+   "per_run_R2": [
+    0.7835655,
+    0.783567,
+    0.783525,
+    0.783567,
+    0.783525
+   ]
+  },
+  "Senseiver": {
+   "runs": 3,
+   "R2": 0.7683893333333334,
+   "R2_sd": 0.00380291862696707,
+   "Q1": 0.7170595833333334,
+   "Q1_sd": 0.006326184485599016,
+   "Q3": 0.7981980833333333,
+   "Q3_sd": 0.004042347093067767,
+   "MAE": 2.417034666666667,
+   "MAE_sd": 0.032632593945062634,
+   "RMSE": 7.699553833333333,
+   "RMSE_sd": 0.07994136877164008,
+   "Bias": -0.5865973333333333,
+   "Bias_sd": 0.02377258982701155,
+   "cov": 1.0,
+   "cov_sd": 0.0,
+   "n_cases": 8550,
+   "n_scored": 8550,
+   "per_run_R2": [
+    0.7648870000000001,
+    0.7678465,
+    0.7724345
+   ]
+  },
+  "CMViT": {
+   "runs": 1,
+   "R2": 0.8447405,
+   "R2_sd": null,
+   "Q1": 0.80208575,
+   "Q1_sd": null,
+   "Q3": 0.86356175,
+   "Q3_sd": null,
+   "MAE": 2.267825,
+   "MAE_sd": null,
+   "RMSE": 6.420622,
+   "RMSE_sd": null,
+   "Bias": 0.0955715,
+   "Bias_sd": null,
+   "cov": 1.0,
+   "cov_sd": null,
+   "n_cases": 8550,
+   "n_scored": 8550,
+   "per_run_R2": [
+    0.8447405
+   ]
+  },
+  "ANCHOR": {
+   "runs": 3,
+   "R2": 0.8560133333333333,
+   "R2_sd": 0.0007401763866358794,
+   "Q1": 0.8195064166666667,
+   "Q1_sd": 0.0006543486424172563,
+   "Q3": 0.8715875,
+   "Q3_sd": 0.0005776066459970438,
+   "MAE": 1.9622085,
+   "MAE_sd": 0.0003347823920100167,
+   "RMSE": 6.179616666666667,
+   "RMSE_sd": 0.011027758490887201,
+   "Bias": -0.08943566666666665,
+   "Bias_sd": 0.0076498597590631216,
+   "cov": 1.0,
+   "cov_sd": 0.0,
+   "n_cases": 8550,
+   "n_scored": 8550,
+   "per_run_R2": [
+    0.8568575,
+    0.8554755,
+    0.855707
+   ]
+  }
+ },
+ "track_B_all": {
+  "NASA temporal": {
+   "runs": 1,
+   "R2": 0.8114587359292132,
+   "R2_sd": null,
+   "Q1": 0.742838268133132,
+   "Q1_sd": null,
+   "Q3": 0.842519984152875,
+   "Q3_sd": null,
+   "MAE": 2.165264837656999,
+   "MAE_sd": null,
+   "RMSE": 6.559730228931424,
+   "RMSE_sd": null,
+   "Bias": 0.09065022763148395,
+   "Bias_sd": null,
+   "cov": 1.0,
+   "cov_sd": null,
+   "n_cases": 2835,
+   "n_scored": 2835,
+   "per_run_R2": [
+    0.8114587359292132
+   ]
+  },
+  "CRYSTAL (published)": {
+   "runs": 1,
+   "R2": 0.815764,
+   "R2_sd": null,
+   "Q1": 0.7504895,
+   "Q1_sd": null,
+   "Q3": 0.843202,
+   "Q3_sd": null,
+   "MAE": 2.08669,
+   "MAE_sd": null,
+   "RMSE": 6.52316,
+   "RMSE_sd": null,
+   "Bias": -0.082701,
+   "Bias_sd": null,
+   "cov": 0.9996020496526294,
+   "cov_sd": null,
+   "n_cases": 2835,
+   "n_scored": 2835,
+   "per_run_R2": [
+    0.815764
+   ]
+  },
+  "Hao et al. (published)": {
+   "runs": 5,
+   "R2": 0.7844598,
+   "R2_sd": 1.3971399357272357e-05,
+   "Q1": 0.7158741,
+   "Q1_sd": 1.923018460650501e-05,
+   "Q3": 0.8221700000000001,
+   "Q3_sd": 0.0,
+   "MAE": 2.260034,
+   "MAE_sd": 0.00022182763578946447,
+   "RMSE": 6.9479714,
+   "RMSE_sd": 9.982634922696473e-05,
+   "Bias": -0.10315300000000001,
+   "Bias_sd": 0.0016818564147988398,
+   "cov": 0.9674969440612282,
+   "cov_sd": 1.2412670766236366e-16,
+   "n_cases": 2835,
+   "n_scored": 2835,
+   "per_run_R2": [
+    0.784467,
+    0.784467,
+    0.784435,
+    0.784467,
+    0.784463
+   ]
+  },
+  "Senseiver": {
+   "runs": 3,
+   "R2": 0.7314206666666667,
+   "R2_sd": 0.005888640703365503,
+   "Q1": 0.65705,
+   "Q1_sd": 0.009774357357391806,
+   "Q3": 0.7802683333333333,
+   "Q3_sd": 0.004591762225260884,
+   "MAE": 2.400891666666667,
+   "MAE_sd": 0.04433231336545983,
+   "RMSE": 7.810858,
+   "RMSE_sd": 0.11804550073170925,
+   "Bias": -0.5687453333333333,
+   "Bias_sd": 0.016161017057516304,
+   "cov": 1.0,
+   "cov_sd": 0.0,
+   "n_cases": 2835,
+   "n_scored": 2835,
+   "per_run_R2": [
+    0.72533,
+    0.731848,
+    0.737084
+   ]
+  },
+  "CMViT": {
+   "runs": 1,
+   "R2": 0.8143639462072694,
+   "R2_sd": null,
+   "Q1": 0.7489127455961402,
+   "Q1_sd": null,
+   "Q3": 0.8503151845771755,
+   "Q3_sd": null,
+   "MAE": 2.4245825495046556,
+   "MAE_sd": null,
+   "RMSE": 6.571936728989369,
+   "RMSE_sd": null,
+   "Bias": 0.34373498091391613,
+   "Bias_sd": null,
+   "cov": 1.0,
+   "cov_sd": null,
+   "n_cases": 2835,
+   "n_scored": 2835,
+   "per_run_R2": [
+    0.8143639462072694
+   ]
+  },
+  "ANCHOR": {
+   "runs": 3,
+   "R2": 0.8387296666666667,
+   "R2_sd": 0.0011067381503017447,
+   "Q1": 0.7866304999999999,
+   "Q1_sd": 0.0016452212617152774,
+   "Q3": 0.8658881666666667,
+   "Q3_sd": 0.0008598218323195398,
+   "MAE": 1.889213,
+   "MAE_sd": 0.008607042930066072,
+   "RMSE": 6.079649666666666,
+   "RMSE_sd": 0.011653534413787314,
+   "Bias": -0.11344033333333332,
+   "Bias_sd": 0.023143750265100366,
+   "cov": 1.0,
+   "cov_sd": 0.0,
+   "n_cases": 2835,
+   "n_scored": 2835,
+   "per_run_R2": [
+    0.839859,
+    0.837647,
+    0.838683
+   ]
+  }
+ },
+ "track_B_80": {
+  "NASA temporal": {
+   "runs": 1,
+   "R2": 0.8204294543893508,
+   "R2_sd": null,
+   "Q1": 0.7566939823418746,
+   "Q1_sd": null,
+   "Q3": 0.8485892684854157,
+   "Q3_sd": null,
+   "MAE": 2.3458874188060284,
+   "MAE_sd": null,
+   "RMSE": 7.382899170809891,
+   "RMSE_sd": null,
+   "Bias": 0.07923021016425899,
+   "Bias_sd": null,
+   "cov": 1.0,
+   "cov_sd": null,
+   "n_cases": 567,
+   "n_scored": 567,
+   "per_run_R2": [
+    0.8204294543893508
+   ]
+  },
+  "CRYSTAL (published)": {
+   "runs": 1,
+   "R2": 0.823484,
+   "R2_sd": null,
+   "Q1": 0.7861009999999999,
+   "Q1_sd": null,
+   "Q3": 0.8454805,
+   "Q3_sd": null,
+   "MAE": 2.276271,
+   "MAE_sd": null,
+   "RMSE": 7.370352,
+   "RMSE_sd": null,
+   "Bias": -0.074096,
+   "Bias_sd": null,
+   "cov": 0.9998958565576249,
+   "cov_sd": null,
+   "n_cases": 567,
+   "n_scored": 567,
+   "per_run_R2": [
+    0.823484
+   ]
+  },
+  "Hao et al. (published)": {
+   "runs": 5,
+   "R2": 0.799999,
+   "R2_sd": 0.0,
+   "Q1": 0.7409337,
+   "Q1_sd": 2.6385602134511498e-05,
+   "Q3": 0.828646,
+   "Q3_sd": 0.0,
+   "MAE": 2.528421,
+   "MAE_sd": 0.0,
+   "RMSE": 7.810058,
+   "RMSE_sd": 0.0,
+   "Bias": -0.034723199999999996,
+   "Bias_sd": 0.009186980036987126,
+   "cov": 0.9581442167563397,
+   "cov_sd": 0.0,
+   "n_cases": 567,
+   "n_scored": 567,
+   "per_run_R2": [
+    0.799999,
+    0.799999,
+    0.799999,
+    0.799999,
+    0.799999
+   ]
+  },
+  "Senseiver": {
+   "runs": 3,
+   "R2": 0.7068293333333333,
+   "R2_sd": 0.012008797663935105,
+   "Q1": 0.5917933333333333,
+   "Q1_sd": 0.05119924036871383,
+   "Q3": 0.7669343333333334,
+   "Q3_sd": 0.008323317102173478,
+   "MAE": 2.80454,
+   "MAE_sd": 0.08344952704479515,
+   "RMSE": 9.476580666666665,
+   "RMSE_sd": 0.21049891239940707,
+   "Bias": -0.7797876666666667,
+   "Bias_sd": 0.03633070495233109,
+   "cov": 1.0,
+   "cov_sd": 0.0,
+   "n_cases": 567,
+   "n_scored": 567,
+   "per_run_R2": [
+    0.6944,
+    0.70772,
+    0.718368
+   ]
+  },
+  "CMViT": {
+   "runs": 1,
+   "R2": 0.7558770704563443,
+   "R2_sd": null,
+   "Q1": 0.6858048601026379,
+   "Q1_sd": null,
+   "Q3": 0.8080140567177596,
+   "Q3_sd": null,
+   "MAE": 4.992196811712214,
+   "MAE_sd": null,
+   "RMSE": 8.375219150791189,
+   "RMSE_sd": null,
+   "Bias": 3.3672650251929324,
+   "Bias_sd": null,
+   "cov": 1.0,
+   "cov_sd": null,
+   "n_cases": 567,
+   "n_scored": 567,
+   "per_run_R2": [
+    0.7558770704563443
+   ]
+  },
+  "ANCHOR": {
+   "runs": 3,
+   "R2": 0.8398423333333334,
+   "R2_sd": 0.004271986228130116,
+   "Q1": 0.7885999999999999,
+   "Q1_sd": 0.009112499259259237,
+   "Q3": 0.8637223333333334,
+   "Q3_sd": 0.0020004565312282127,
+   "MAE": 2.133729333333333,
+   "MAE_sd": 0.010757205275225211,
+   "RMSE": 7.095119333333333,
+   "RMSE_sd": 0.07448723336474078,
+   "Bias": -0.26880433333333337,
+   "Bias_sd": 0.0063836325343281895,
+   "cov": 1.0,
+   "cov_sd": 0.0,
+   "n_cases": 567,
+   "n_scored": 567,
+   "per_run_R2": [
+    0.844465,
+    0.839022,
+    0.83604
+   ]
+  }
+ },
+ "track_B_missing_band": {
+  "0-20 %": {
+   "cases": 572,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.7858200533254459,
+     "R2_sd": null,
+     "Q1": 0.7020104864308225,
+     "Q1_sd": null,
+     "Q3": 0.8289373984831323,
+     "Q3_sd": null,
+     "MAE": 1.695071391956573,
+     "MAE_sd": null,
+     "RMSE": 5.3607088447099756,
+     "RMSE_sd": null,
+     "Bias": 0.062130936866982664,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 572,
+     "n_scored": 572,
+     "per_run_R2": [
+      0.7858200533254459
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.786584,
+     "R2_sd": null,
+     "Q1": 0.708757,
+     "Q1_sd": null,
+     "Q3": 0.83708525,
+     "Q3_sd": null,
+     "MAE": 1.578814,
+     "MAE_sd": null,
+     "RMSE": 5.274986,
+     "RMSE_sd": null,
+     "Bias": -0.0836215,
+     "Bias_sd": null,
+     "cov": 0.9988477216229164,
+     "cov_sd": null,
+     "n_cases": 572,
+     "n_scored": 572,
+     "per_run_R2": [
+      0.786584
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.7657009,
+     "R2_sd": 0.00010420076775150752,
+     "Q1": 0.68930505,
+     "Q1_sd": 4.1079191806467537e-07,
+     "Q3": 0.8168682500000001,
+     "Q3_sd": 0.0,
+     "MAE": 1.6095295,
+     "MAE_sd": 2.482534153247273e-16,
+     "RMSE": 5.5208767000000005,
+     "RMSE_sd": 0.0063004525789820695,
+     "Bias": -0.1461343,
+     "Bias_sd": 0.001340277098215144,
+     "cov": 0.9885644266165615,
+     "cov_sd": 0.0,
+     "n_cases": 572,
+     "n_scored": 572,
+     "per_run_R2": [
+      0.7657475,
+      0.7657475,
+      0.7657475,
+      0.7657475,
+      0.7655145
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.6989553333333333,
+     "R2_sd": 0.008298759249630817,
+     "Q1": 0.5883103333333333,
+     "Q1_sd": 0.006194750783593593,
+     "Q3": 0.7745043333333334,
+     "Q3_sd": 0.003686446708326751,
+     "MAE": 1.7477844999999999,
+     "MAE_sd": 0.026341080900373095,
+     "RMSE": 6.4651716666666665,
+     "RMSE_sd": 0.06144538018706835,
+     "Bias": -0.521728,
+     "Bias_sd": 0.01139400092153765,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 572,
+     "n_scored": 572,
+     "per_run_R2": [
+      0.689833,
+      0.7009755,
+      0.7060575
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.8023151127778394,
+     "R2_sd": null,
+     "Q1": 0.7240615724548473,
+     "Q1_sd": null,
+     "Q3": 0.8457268585673481,
+     "Q3_sd": null,
+     "MAE": 1.6858423395229611,
+     "MAE_sd": null,
+     "RMSE": 5.1164559574394355,
+     "RMSE_sd": null,
+     "Bias": 0.19123976312455426,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 572,
+     "n_scored": 572,
+     "per_run_R2": [
+      0.8023151127778394
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8170338333333333,
+     "R2_sd": 0.0010669256456441612,
+     "Q1": 0.7509993333333335,
+     "Q1_sd": 0.0005714806062617658,
+     "Q3": 0.8621980833333334,
+     "Q3_sd": 0.0007620174429324925,
+     "MAE": 1.4234868333333335,
+     "MAE_sd": 0.003025690430849244,
+     "RMSE": 4.950669666666667,
+     "RMSE_sd": 0.01521299050428056,
+     "Bias": -0.08275666666666666,
+     "Bias_sd": 0.02184866143687831,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 572,
+     "n_scored": 572,
+     "per_run_R2": [
+      0.8170975,
+      0.8159365000000001,
+      0.8180675
+     ]
+    }
+   }
+  },
+  "20-40 %": {
+   "cases": 620,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.8084146357146678,
+     "R2_sd": null,
+     "Q1": 0.7514564120836364,
+     "Q1_sd": null,
+     "Q3": 0.8418402053223428,
+     "Q3_sd": null,
+     "MAE": 1.9481464488955544,
+     "MAE_sd": null,
+     "RMSE": 6.134158386636525,
+     "RMSE_sd": null,
+     "Bias": 0.1110189841422897,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 620,
+     "n_scored": 620,
+     "per_run_R2": [
+      0.8084146357146678
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.8138755,
+     "R2_sd": null,
+     "Q1": 0.7637404999999999,
+     "Q1_sd": null,
+     "Q3": 0.8440030000000001,
+     "Q3_sd": null,
+     "MAE": 1.902837,
+     "MAE_sd": null,
+     "RMSE": 6.0970995,
+     "RMSE_sd": null,
+     "Bias": -0.0687445,
+     "Bias_sd": null,
+     "cov": 0.9991812392555267,
+     "cov_sd": null,
+     "n_cases": 620,
+     "n_scored": 620,
+     "per_run_R2": [
+      0.8138755
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.7803118,
+     "R2_sd": 5.179285665043704e-06,
+     "Q1": 0.7199575,
+     "Q1_sd": 0.0,
+     "Q3": 0.8214935000000001,
+     "Q3_sd": 1.2412670766236366e-16,
+     "MAE": 1.9952146999999996,
+     "MAE_sd": 0.0015366356350807525,
+     "RMSE": 6.583806,
+     "RMSE_sd": 0.0,
+     "Bias": -0.1173171,
+     "Bias_sd": 0.0011969438374460225,
+     "cov": 0.973643869808075,
+     "cov_sd": 0.0,
+     "n_cases": 620,
+     "n_scored": 620,
+     "per_run_R2": [
+      0.7803074999999999,
+      0.780305,
+      0.780316,
+      0.7803145,
+      0.780316
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.7420406666666667,
+     "R2_sd": 0.004656975314872684,
+     "Q1": 0.6821859166666667,
+     "Q1_sd": 0.006252768588460079,
+     "Q3": 0.7849636666666666,
+     "Q3_sd": 0.005346470484893165,
+     "MAE": 2.097665833333333,
+     "MAE_sd": 0.03464100061463763,
+     "RMSE": 7.261669333333333,
+     "RMSE_sd": 0.07758557797093044,
+     "Bias": -0.5268745,
+     "Bias_sd": 0.028398115153122367,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 620,
+     "n_scored": 620,
+     "per_run_R2": [
+      0.7366775,
+      0.7443835000000001,
+      0.745061
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.8315318994550469,
+     "R2_sd": null,
+     "Q1": 0.7908067523261989,
+     "Q1_sd": null,
+     "Q3": 0.8563745605619776,
+     "Q3_sd": null,
+     "MAE": 1.9300937788205363,
+     "MAE_sd": null,
+     "RMSE": 5.871609890987756,
+     "RMSE_sd": null,
+     "Bias": 0.2237495074448195,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 620,
+     "n_scored": 620,
+     "per_run_R2": [
+      0.8315318994550469
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8410526666666667,
+     "R2_sd": 0.0008565696605258786,
+     "Q1": 0.7991870833333334,
+     "Q1_sd": 0.0008282449944510974,
+     "Q3": 0.8692129999999999,
+     "Q3_sd": 0.0005387346865572548,
+     "MAE": 1.6865831666666669,
+     "MAE_sd": 0.003579486497157643,
+     "RMSE": 5.637821833333334,
+     "RMSE_sd": 0.015925750550078815,
+     "Bias": -0.08276333333333334,
+     "Bias_sd": 0.02443823732562014,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 620,
+     "n_scored": 620,
+     "per_run_R2": [
+      0.8406345,
+      0.8404855,
+      0.8420380000000001
+     ]
+    }
+   }
+  },
+  "40-60 %": {
+   "cases": 525,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.8191776070200021,
+     "R2_sd": null,
+     "Q1": 0.7531583299241861,
+     "Q1_sd": null,
+     "Q3": 0.8459246534978309,
+     "Q3_sd": null,
+     "MAE": 2.141989691324539,
+     "MAE_sd": null,
+     "RMSE": 6.215335099950416,
+     "RMSE_sd": null,
+     "Bias": 0.20695019569304596,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 525,
+     "n_scored": 525,
+     "per_run_R2": [
+      0.8191776070200021
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.817572,
+     "R2_sd": null,
+     "Q1": 0.759092,
+     "Q1_sd": null,
+     "Q3": 0.843234,
+     "Q3_sd": null,
+     "MAE": 2.070853,
+     "MAE_sd": null,
+     "RMSE": 6.143943,
+     "RMSE_sd": null,
+     "Bias": -0.096507,
+     "Bias_sd": null,
+     "cov": 0.9994198077852494,
+     "cov_sd": null,
+     "n_cases": 525,
+     "n_scored": 525,
+     "per_run_R2": [
+      0.817572
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.784869,
+     "R2_sd": 0.0,
+     "Q1": 0.727642,
+     "Q1_sd": 0.0,
+     "Q3": 0.816888,
+     "Q3_sd": 0.0,
+     "MAE": 2.261208,
+     "MAE_sd": 0.0,
+     "RMSE": 6.722533999999999,
+     "RMSE_sd": 9.930136612989092e-16,
+     "Bias": -0.0465936,
+     "Bias_sd": 0.0021539474923962286,
+     "cov": 0.96682061505334,
+     "cov_sd": 0.0,
+     "n_cases": 525,
+     "n_scored": 525,
+     "per_run_R2": [
+      0.784869,
+      0.784869,
+      0.784869,
+      0.784869,
+      0.784869
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.747491,
+     "R2_sd": 0.004908518310040163,
+     "Q1": 0.6896733333333334,
+     "Q1_sd": 0.009044533450285493,
+     "Q3": 0.7850526666666666,
+     "Q3_sd": 0.0031785047323125877,
+     "MAE": 2.3049613333333334,
+     "MAE_sd": 0.02525367175943586,
+     "RMSE": 7.204629999999999,
+     "RMSE_sd": 0.058361536708692,
+     "Bias": -0.5249393333333333,
+     "Bias_sd": 0.02253549392255103,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 525,
+     "n_scored": 525,
+     "per_run_R2": [
+      0.741847,
+      0.749863,
+      0.750763
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.833289809205525,
+     "R2_sd": null,
+     "Q1": 0.7940473662268211,
+     "Q1_sd": null,
+     "Q3": 0.859920137917251,
+     "Q3_sd": null,
+     "MAE": 2.1399192051356133,
+     "MAE_sd": null,
+     "RMSE": 5.85523209365435,
+     "RMSE_sd": null,
+     "Bias": 0.20492997966307372,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 525,
+     "n_scored": 525,
+     "per_run_R2": [
+      0.833289809205525
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8449079999999999,
+     "R2_sd": 0.0005474595875495907,
+     "Q1": 0.8031056666666666,
+     "Q1_sd": 0.001657160623878518,
+     "Q3": 0.867305,
+     "Q3_sd": 0.001096541380888109,
+     "MAE": 1.8659246666666667,
+     "MAE_sd": 0.0033979578180626637,
+     "RMSE": 5.760423666666667,
+     "RMSE_sd": 0.010384461099803765,
+     "Bias": -0.08528200000000001,
+     "Bias_sd": 0.019460681077495722,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 525,
+     "n_scored": 525,
+     "per_run_R2": [
+      0.844604,
+      0.84458,
+      0.84554
+     ]
+    }
+   }
+  },
+  "60-80 %": {
+   "cases": 551,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.8148749986113408,
+     "R2_sd": null,
+     "Q1": 0.7404757048946665,
+     "Q1_sd": null,
+     "Q3": 0.8466762101359548,
+     "Q3_sd": null,
+     "MAE": 2.3734991742086247,
+     "MAE_sd": null,
+     "RMSE": 7.3833032097652564,
+     "RMSE_sd": null,
+     "Bias": 0.0581885694745345,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 551,
+     "n_scored": 551,
+     "per_run_R2": [
+      0.8148749986113408
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.820235,
+     "R2_sd": null,
+     "Q1": 0.7415404999999999,
+     "Q1_sd": null,
+     "Q3": 0.842301,
+     "Q3_sd": null,
+     "MAE": 2.280435,
+     "MAE_sd": null,
+     "RMSE": 7.363313,
+     "RMSE_sd": null,
+     "Bias": -0.093215,
+     "Bias_sd": null,
+     "cov": 0.9996568132192186,
+     "cov_sd": null,
+     "n_cases": 551,
+     "n_scored": 551,
+     "per_run_R2": [
+      0.820235
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.790232,
+     "R2_sd": 0.0,
+     "Q1": 0.7109859999999999,
+     "Q1_sd": 0.0,
+     "Q3": 0.8238004999999999,
+     "Q3_sd": 0.0,
+     "MAE": 2.516557,
+     "MAE_sd": 0.0,
+     "RMSE": 7.7284109999999995,
+     "RMSE_sd": 9.930136612989092e-16,
+     "Bias": -0.0975074,
+     "Bias_sd": 2.9577018105278146e-05,
+     "cov": 0.9735651987584237,
+     "cov_sd": 0.0,
+     "n_cases": 551,
+     "n_scored": 551,
+     "per_run_R2": [
+      0.790232,
+      0.790232,
+      0.790232,
+      0.790232,
+      0.790232
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.7423069999999999,
+     "R2_sd": 0.003301625205864511,
+     "Q1": 0.6807111666666668,
+     "Q1_sd": 0.01098957199272713,
+     "Q3": 0.7840753333333333,
+     "Q3_sd": 0.0050780531784664655,
+     "MAE": 2.5751683333333335,
+     "MAE_sd": 0.0302287530396696,
+     "RMSE": 8.486735333333334,
+     "RMSE_sd": 0.10016776270004812,
+     "Bias": -0.615968,
+     "Bias_sd": 0.03926041407066414,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 551,
+     "n_scored": 551,
+     "per_run_R2": [
+      0.740752,
+      0.74007,
+      0.746099
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.8296898915667281,
+     "R2_sd": null,
+     "Q1": 0.7681795684358299,
+     "Q1_sd": null,
+     "Q3": 0.8590706834863159,
+     "Q3_sd": null,
+     "MAE": 2.5487419126803235,
+     "MAE_sd": null,
+     "RMSE": 7.1072792914243,
+     "RMSE_sd": null,
+     "Bias": 0.4810864920263363,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 551,
+     "n_scored": 551,
+     "per_run_R2": [
+      0.8296898915667281
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8450123333333334,
+     "R2_sd": 0.002084400473357547,
+     "Q1": 0.7889778333333334,
+     "Q1_sd": 0.003199939621826255,
+     "Q3": 0.8658718333333333,
+     "Q3_sd": 0.0006484553441319377,
+     "MAE": 2.09671,
+     "MAE_sd": 0.004884188673669339,
+     "RMSE": 6.827874,
+     "RMSE_sd": 0.026533026457605694,
+     "Bias": -0.14799833333333334,
+     "Bias_sd": 0.03380848499021116,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 551,
+     "n_scored": 551,
+     "per_run_R2": [
+      0.847231,
+      0.843095,
+      0.844711
+     ]
+    }
+   }
+  },
+  "80-100 %": {
+   "cases": 567,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.8204294543893508,
+     "R2_sd": null,
+     "Q1": 0.7566939823418746,
+     "Q1_sd": null,
+     "Q3": 0.8485892684854157,
+     "Q3_sd": null,
+     "MAE": 2.3458874188060284,
+     "MAE_sd": null,
+     "RMSE": 7.382899170809891,
+     "RMSE_sd": null,
+     "Bias": 0.07923021016425899,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 567,
+     "n_scored": 567,
+     "per_run_R2": [
+      0.8204294543893508
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.823484,
+     "R2_sd": null,
+     "Q1": 0.7861009999999999,
+     "Q1_sd": null,
+     "Q3": 0.8454805,
+     "Q3_sd": null,
+     "MAE": 2.276271,
+     "MAE_sd": null,
+     "RMSE": 7.370352,
+     "RMSE_sd": null,
+     "Bias": -0.074096,
+     "Bias_sd": null,
+     "cov": 0.9998958565576249,
+     "cov_sd": null,
+     "n_cases": 567,
+     "n_scored": 567,
+     "per_run_R2": [
+      0.823484
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.799999,
+     "R2_sd": 0.0,
+     "Q1": 0.7409337,
+     "Q1_sd": 2.6385602134511498e-05,
+     "Q3": 0.828646,
+     "Q3_sd": 0.0,
+     "MAE": 2.528421,
+     "MAE_sd": 0.0,
+     "RMSE": 7.810058,
+     "RMSE_sd": 0.0,
+     "Bias": -0.034723199999999996,
+     "Bias_sd": 0.009186980036987126,
+     "cov": 0.9581442167563397,
+     "cov_sd": 0.0,
+     "n_cases": 567,
+     "n_scored": 567,
+     "per_run_R2": [
+      0.799999,
+      0.799999,
+      0.799999,
+      0.799999,
+      0.799999
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.7068293333333333,
+     "R2_sd": 0.012008797663935105,
+     "Q1": 0.5917933333333333,
+     "Q1_sd": 0.05119924036871383,
+     "Q3": 0.7669343333333334,
+     "Q3_sd": 0.008323317102173478,
+     "MAE": 2.80454,
+     "MAE_sd": 0.08344952704479515,
+     "RMSE": 9.476580666666665,
+     "RMSE_sd": 0.21049891239940707,
+     "Bias": -0.7797876666666667,
+     "Bias_sd": 0.03633070495233109,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 567,
+     "n_scored": 567,
+     "per_run_R2": [
+      0.6944,
+      0.70772,
+      0.718368
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.7558770704563443,
+     "R2_sd": null,
+     "Q1": 0.6858048601026379,
+     "Q1_sd": null,
+     "Q3": 0.8080140567177596,
+     "Q3_sd": null,
+     "MAE": 4.992196811712214,
+     "MAE_sd": null,
+     "RMSE": 8.375219150791189,
+     "RMSE_sd": null,
+     "Bias": 3.3672650251929324,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 567,
+     "n_scored": 567,
+     "per_run_R2": [
+      0.7558770704563443
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8398423333333334,
+     "R2_sd": 0.004271986228130116,
+     "Q1": 0.7885999999999999,
+     "Q1_sd": 0.009112499259259237,
+     "Q3": 0.8637223333333334,
+     "Q3_sd": 0.0020004565312282127,
+     "MAE": 2.133729333333333,
+     "MAE_sd": 0.010757205275225211,
+     "RMSE": 7.095119333333333,
+     "RMSE_sd": 0.07448723336474078,
+     "Bias": -0.26880433333333337,
+     "Bias_sd": 0.0063836325343281895,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 567,
+     "n_scored": 567,
+     "per_run_R2": [
+      0.844465,
+      0.839022,
+      0.83604
+     ]
+    }
+   }
+  }
+ },
+ "track_B_mask_kind": {
+  "real_curve": {
+   "cases": 810,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.8053201317481922,
+     "R2_sd": null,
+     "Q1": 0.7349046297035398,
+     "Q1_sd": null,
+     "Q3": 0.839557566776783,
+     "Q3_sd": null,
+     "MAE": 2.1155042963579778,
+     "MAE_sd": null,
+     "RMSE": 6.516882681205553,
+     "RMSE_sd": null,
+     "Bias": 0.06612288771742096,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.8053201317481922
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.811987,
+     "R2_sd": null,
+     "Q1": 0.738804,
+     "Q1_sd": null,
+     "Q3": 0.83941525,
+     "Q3_sd": null,
+     "MAE": 2.0278905,
+     "MAE_sd": null,
+     "RMSE": 6.426902,
+     "RMSE_sd": null,
+     "Bias": -0.0740675,
+     "Bias_sd": null,
+     "cov": 0.9996480595544449,
+     "cov_sd": null,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.811987
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.78081,
+     "R2_sd": 0.0004659938304312259,
+     "Q1": 0.70509675,
+     "Q1_sd": 0.0,
+     "Q3": 0.8190027499999999,
+     "Q3_sd": 1.2412670766236366e-16,
+     "MAE": 2.1651125,
+     "MAE_sd": 0.0,
+     "RMSE": 6.908414500000001,
+     "RMSE_sd": 9.930136612989092e-16,
+     "Bias": -0.0892584,
+     "Bias_sd": 0.0025027335155785213,
+     "cov": 0.967285095505219,
+     "cov_sd": 0.0,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.781048,
+      0.7811935,
+      0.7803875,
+      0.7811935,
+      0.7802275000000001
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.7219398333333333,
+     "R2_sd": 0.0057960592287633695,
+     "Q1": 0.6294173333333334,
+     "Q1_sd": 0.01240464562757974,
+     "Q3": 0.7754381666666665,
+     "Q3_sd": 0.005038178802487374,
+     "MAE": 2.325552333333333,
+     "MAE_sd": 0.039164817803525376,
+     "RMSE": 7.706768333333333,
+     "RMSE_sd": 0.09924277461902847,
+     "Bias": -0.5547333333333334,
+     "Bias_sd": 0.006235646364518508,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.7162005,
+      0.721828,
+      0.727791
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.8126097696421423,
+     "R2_sd": null,
+     "Q1": 0.7387028331030935,
+     "Q1_sd": null,
+     "Q3": 0.8480262285983418,
+     "Q3_sd": null,
+     "MAE": 2.3444599760225735,
+     "MAE_sd": null,
+     "RMSE": 6.418726881424158,
+     "RMSE_sd": null,
+     "Bias": 0.305541451314595,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.8126097696421423
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.834612,
+     "R2_sd": 0.0005215237290862979,
+     "Q1": 0.7762957500000001,
+     "Q1_sd": 0.0007717337218885515,
+     "Q3": 0.8633775,
+     "Q3_sd": 0.0011601841718020835,
+     "MAE": 1.8324735,
+     "MAE_sd": 0.005488609318397502,
+     "RMSE": 6.066721666666666,
+     "RMSE_sd": 0.021506431813142036,
+     "Bias": -0.116506,
+     "Bias_sd": 0.025518852594699475,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.8351550000000001,
+      0.8341149999999999,
+      0.834566
+     ]
+    }
+   }
+  },
+  "real_natural": {
+   "cases": 810,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.7951012523373187,
+     "R2_sd": null,
+     "Q1": 0.7238511038972045,
+     "Q1_sd": null,
+     "Q3": 0.8343307093648842,
+     "Q3_sd": null,
+     "MAE": 2.0795600090123685,
+     "MAE_sd": null,
+     "RMSE": 6.340961341126343,
+     "RMSE_sd": null,
+     "Bias": 0.10652328527356796,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.7951012523373187
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.8039879999999999,
+     "R2_sd": null,
+     "Q1": 0.7182495,
+     "Q1_sd": null,
+     "Q3": 0.8380227499999999,
+     "Q3_sd": null,
+     "MAE": 1.9810314999999998,
+     "MAE_sd": null,
+     "RMSE": 6.3299075,
+     "RMSE_sd": null,
+     "Bias": -0.0926825,
+     "Bias_sd": null,
+     "cov": 0.9996614664578505,
+     "cov_sd": null,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.8039879999999999
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.7670745,
+     "R2_sd": 0.0,
+     "Q1": 0.68893185,
+     "Q1_sd": 1.3693063939543141e-07,
+     "Q3": 0.8166527,
+     "Q3_sd": 4.327961413871122e-06,
+     "MAE": 2.0841105,
+     "MAE_sd": 0.00032315630892797593,
+     "RMSE": 6.5385235999999995,
+     "RMSE_sd": 0.004021874025252152,
+     "Bias": -0.107603,
+     "Bias_sd": 0.0018561323363381155,
+     "cov": 0.9663177565942757,
+     "cov_sd": 1.2412670766236366e-16,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.7670745,
+      0.7670745,
+      0.7670745,
+      0.7670745,
+      0.7670745
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.7035735000000001,
+     "R2_sd": 0.008889266547359229,
+     "Q1": 0.6026009999999999,
+     "Q1_sd": 0.01454817917945408,
+     "Q3": 0.7651450833333334,
+     "Q3_sd": 0.005617093556353933,
+     "MAE": 2.291783833333333,
+     "MAE_sd": 0.050802249783679136,
+     "RMSE": 7.55619,
+     "RMSE_sd": 0.1327302589314134,
+     "Bias": -0.5561225,
+     "Bias_sd": 0.02172156677705361,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.693671,
+      0.7061850000000001,
+      0.7108645
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.7910891993749394,
+     "R2_sd": null,
+     "Q1": 0.7055300952652582,
+     "Q1_sd": null,
+     "Q3": 0.838910825350314,
+     "Q3_sd": null,
+     "MAE": 2.386729867497547,
+     "MAE_sd": null,
+     "RMSE": 6.487988200310229,
+     "RMSE_sd": null,
+     "Bias": 0.34142772802309,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.7910891993749394
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8232938333333334,
+     "R2_sd": 0.001079066765002699,
+     "Q1": 0.7592979999999999,
+     "Q1_sd": 0.0017620887463461968,
+     "Q3": 0.8578844166666667,
+     "Q3_sd": 0.0012251593348758384,
+     "MAE": 1.7794648333333332,
+     "MAE_sd": 0.009476638780882738,
+     "RMSE": 5.863470333333333,
+     "RMSE_sd": 0.008662956399713458,
+     "Bias": -0.12027350000000002,
+     "Bias_sd": 0.01977143398314852,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 810,
+     "n_scored": 810,
+     "per_run_R2": [
+      0.824486,
+      0.822384,
+      0.8230115
+     ]
+    }
+   }
+  },
+  "real_xcity": {
+   "cases": 405,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.8191776070200021,
+     "R2_sd": null,
+     "Q1": 0.7724210808815462,
+     "Q1_sd": null,
+     "Q3": 0.8478958414186766,
+     "Q3_sd": null,
+     "MAE": 1.9925420057421797,
+     "MAE_sd": null,
+     "RMSE": 6.088072596422254,
+     "RMSE_sd": null,
+     "Bias": 0.10472831363385021,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.8191776070200021
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.823061,
+     "R2_sd": null,
+     "Q1": 0.787054,
+     "Q1_sd": null,
+     "Q3": 0.848635,
+     "Q3_sd": null,
+     "MAE": 1.891276,
+     "MAE_sd": null,
+     "RMSE": 5.939827,
+     "RMSE_sd": null,
+     "Bias": -0.065052,
+     "Bias_sd": null,
+     "cov": 0.9996660740476315,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.823061
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.792977,
+     "R2_sd": 0.0,
+     "Q1": 0.757746,
+     "Q1_sd": 0.0,
+     "Q3": 0.8279539999999999,
+     "Q3_sd": 1.2412670766236366e-16,
+     "MAE": 2.086023,
+     "MAE_sd": 0.0,
+     "RMSE": 6.437518,
+     "RMSE_sd": 0.0,
+     "Bias": -0.086891,
+     "Bias_sd": 0.0003012474066278386,
+     "cov": 0.9696292949133036,
+     "cov_sd": 1.2412670766236366e-16,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.792977,
+      0.792977,
+      0.792977,
+      0.792977,
+      0.792977
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.7427493333333333,
+     "R2_sd": 0.006378384617858414,
+     "Q1": 0.6904766666666667,
+     "Q1_sd": 0.007734234954624333,
+     "Q3": 0.7844763333333334,
+     "Q3_sd": 0.007125367171825855,
+     "MAE": 2.169448333333333,
+     "MAE_sd": 0.037076294344679794,
+     "RMSE": 7.180846666666667,
+     "RMSE_sd": 0.08403732165135508,
+     "Bias": -0.49712533333333336,
+     "Bias_sd": 0.016492650615754056,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.736673,
+      0.742183,
+      0.749392
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.8217305215328627,
+     "R2_sd": null,
+     "Q1": 0.7730099309926309,
+     "Q1_sd": null,
+     "Q3": 0.8530224641403016,
+     "Q3_sd": null,
+     "MAE": 2.309697692725574,
+     "MAE_sd": null,
+     "RMSE": 6.01580339141266,
+     "RMSE_sd": null,
+     "Bias": 0.35140653404781835,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.8217305215328627
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8475963333333333,
+     "R2_sd": 0.0012529925511882906,
+     "Q1": 0.8173330000000001,
+     "Q1_sd": 0.0018657848214625541,
+     "Q3": 0.8687173333333335,
+     "Q3_sd": 0.001025337180313498,
+     "MAE": 1.7004113333333333,
+     "MAE_sd": 0.01833087412900247,
+     "RMSE": 5.574927333333332,
+     "RMSE_sd": 0.010564676347779547,
+     "Bias": -0.08862633333333332,
+     "Bias_sd": 0.02569039622764377,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.848376,
+      0.846151,
+      0.848262
+     ]
+    }
+   }
+  },
+  "synth_box": {
+   "cases": 405,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.8145673015506915,
+     "R2_sd": null,
+     "Q1": 0.750183994926595,
+     "Q1_sd": null,
+     "Q3": 0.8435245139603136,
+     "Q3_sd": null,
+     "MAE": 2.616258753683029,
+     "MAE_sd": null,
+     "RMSE": 7.652069779956989,
+     "RMSE_sd": null,
+     "Bias": 0.11656401099536003,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.8145673015506915
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.818719,
+     "R2_sd": null,
+     "Q1": 0.763322,
+     "Q1_sd": null,
+     "Q3": 0.84262,
+     "Q3_sd": null,
+     "MAE": 2.572692,
+     "MAE_sd": null,
+     "RMSE": 7.683514,
+     "RMSE_sd": null,
+     "Bias": -0.120659,
+     "Bias_sd": null,
+     "cov": 0.9995094056925214,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.818719
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.784834,
+     "R2_sd": 0.0,
+     "Q1": 0.722247,
+     "Q1_sd": 0.0,
+     "Q3": 0.821326,
+     "Q3_sd": 0.0,
+     "MAE": 2.764531,
+     "MAE_sd": 0.0,
+     "RMSE": 8.07417,
+     "RMSE_sd": 0.0,
+     "Bias": -0.0870468,
+     "Bias_sd": 0.0038579111835292416,
+     "cov": 0.9599159043414224,
+     "cov_sd": 0.0,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.784834,
+      0.784834,
+      0.784834,
+      0.784834,
+      0.784834
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.7307223333333334,
+     "R2_sd": 0.007255088444211643,
+     "Q1": 0.6688256666666667,
+     "Q1_sd": 0.0156434125859204,
+     "Q3": 0.7795723333333333,
+     "Q3_sd": 0.0046442883559629725,
+     "MAE": 3.0012753333333335,
+     "MAE_sd": 0.07475892716146561,
+     "RMSE": 9.160033666666665,
+     "RMSE_sd": 0.21144250110688076,
+     "Bias": -0.7131896666666666,
+     "Bias_sd": 0.035344646982723306,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.725799,
+      0.727314,
+      0.739054
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.8197325789337889,
+     "R2_sd": null,
+     "Q1": 0.7672620722048811,
+     "Q1_sd": null,
+     "Q3": 0.8537110551688326,
+     "Q3_sd": null,
+     "MAE": 2.92771067421975,
+     "MAE_sd": null,
+     "RMSE": 7.527883065933112,
+     "RMSE_sd": null,
+     "Bias": 0.49715223864188746,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.8197325789337889
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8392243333333332,
+     "R2_sd": 0.0005725035662189094,
+     "Q1": 0.7925406666666667,
+     "Q1_sd": 0.003016831505625291,
+     "Q3": 0.8646980000000001,
+     "Q3_sd": 0.00019669519567082314,
+     "MAE": 2.328248,
+     "MAE_sd": 0.015925020156973013,
+     "RMSE": 7.202864333333333,
+     "RMSE_sd": 0.023510970488972428,
+     "Bias": -0.17164866666666667,
+     "Bias_sd": 0.05456786180833306,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.839798,
+      0.839222,
+      0.838653
+     ]
+    }
+   }
+  },
+  "synth_noise": {
+   "cases": 405,
+   "rows": {
+    "NASA temporal": {
+     "runs": 1,
+     "R2": 0.8260312719931563,
+     "R2_sd": null,
+     "Q1": 0.7715982827925576,
+     "Q1_sd": null,
+     "Q3": 0.852905785203214,
+     "Q3_sd": null,
+     "MAE": 2.151696325238673,
+     "MAE_sd": null,
+     "RMSE": 6.650774325917451,
+     "RMSE_sd": null,
+     "Bias": 0.09281846784237609,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.8260312719931563
+     ]
+    },
+    "CRYSTAL (published)": {
+     "runs": 1,
+     "R2": 0.830579,
+     "R2_sd": null,
+     "Q1": 0.788849,
+     "Q1_sd": null,
+     "Q3": 0.854597,
+     "Q3_sd": null,
+     "MAE": 2.059803,
+     "MAE_sd": null,
+     "RMSE": 6.501778,
+     "RMSE_sd": null,
+     "Bias": -0.070956,
+     "Bias_sd": null,
+     "cov": 0.9994093912400148,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.830579
+     ]
+    },
+    "Hao et al. (published)": {
+     "runs": 5,
+     "R2": 0.7966561999999999,
+     "R2_sd": 0.00022953039014478123,
+     "Q1": 0.741061,
+     "Q1_sd": 1.632482771728578e-05,
+     "Q3": 0.830762,
+     "Q3_sd": 0.0,
+     "MAE": 2.248518,
+     "MAE_sd": 0.0,
+     "RMSE": 7.065828999999999,
+     "RMSE_sd": 9.930136612989092e-16,
+     "Bias": -0.1433202,
+     "Bias_sd": 0.0010779179931701655,
+     "cov": 0.9761511166011296,
+     "cov_sd": 1.2412670766236366e-16,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.796717,
+      0.796868,
+      0.796414,
+      0.796868,
+      0.796414
+     ]
+    },
+    "Senseiver": {
+     "runs": 3,
+     "R2": 0.7673123333333334,
+     "R2_sd": 0.0026760034255085526,
+     "Q1": 0.7182536666666667,
+     "Q1_sd": 0.007823285839935407,
+     "Q3": 0.801011,
+     "Q3_sd": 0.004239126443030425,
+     "MAE": 2.316278,
+     "MAE_sd": 0.032454762300777894,
+     "RMSE": 7.643887,
+     "RMSE_sd": 0.06797435661335817,
+     "Bias": -0.5873043333333333,
+     "Bias_sd": 0.02101844279040041,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.76428,
+      0.769343,
+      0.768314
+     ]
+    },
+    "CMViT": {
+     "runs": 1,
+     "R2": 0.8374949038004706,
+     "R2_sd": null,
+     "Q1": 0.7978658281260012,
+     "Q1_sd": null,
+     "Q3": 0.8652650803335926,
+     "Q3_sd": null,
+     "MAE": 2.231905393754906,
+     "MAE_sd": null,
+     "RMSE": 6.339461597356531,
+     "RMSE_sd": null,
+     "Bias": 0.3029172350668409,
+     "Bias_sd": null,
+     "cov": 1.0,
+     "cov_sd": null,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.8374949038004706
+     ]
+    },
+    "ANCHOR": {
+     "runs": 3,
+     "R2": 0.8564733333333333,
+     "R2_sd": 0.0014106471328200392,
+     "Q1": 0.8206686666666666,
+     "Q1_sd": 0.0008010520166214959,
+     "Q3": 0.8777356666666667,
+     "Q3_sd": 0.00045026695785203554,
+     "MAE": 1.8641856666666667,
+     "MAE_sd": 0.0038197780476531477,
+     "RMSE": 6.035204666666668,
+     "RMSE_sd": 0.021939146230729498,
+     "Bias": -0.08295466666666666,
+     "Bias_sd": 0.010594376920486327,
+     "cov": 1.0,
+     "cov_sd": 0.0,
+     "n_cases": 405,
+     "n_scored": 405,
+     "per_run_R2": [
+      0.857908,
+      0.855088,
+      0.856424
+     ]
+    }
+   }
+  }
+ },
+ "cities_zero_shot": {
+  "phoenix": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.8590225,
+    "R2_sd": null,
+    "Q1": 0.82775725,
+    "Q1_sd": null,
+    "Q3": 0.8721835,
+    "Q3_sd": null,
+    "MAE": 4.010238,
+    "MAE_sd": null,
+    "RMSE": 9.8076135,
+    "RMSE_sd": null,
+    "Bias": 0.102997,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.8590225
+    ]
+   },
+   "CMViT (city norm)": {
+    "runs": 1,
+    "R2": 0.8586815,
+    "R2_sd": null,
+    "Q1": 0.84195175,
+    "Q1_sd": null,
+    "Q3": 0.86896375,
+    "Q3_sd": null,
+    "MAE": 4.3280975,
+    "MAE_sd": null,
+    "RMSE": 9.909983,
+    "RMSE_sd": null,
+    "Bias": 0.6388134999999999,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.8586815
+    ]
+   },
+   "CMViT (Columbus norm)": {
+    "runs": 1,
+    "R2": 0.835785,
+    "R2_sd": null,
+    "Q1": 0.817212,
+    "Q1_sd": null,
+    "Q3": 0.84916,
+    "Q3_sd": null,
+    "MAE": 4.898935,
+    "MAE_sd": null,
+    "RMSE": 10.6696905,
+    "RMSE_sd": null,
+    "Bias": 1.4894705,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.835785
+    ]
+   },
+   "Senseiver": {
+    "runs": 3,
+    "R2": -0.13281233333333334,
+    "R2_sd": 0.10655162884411168,
+    "Q1": -0.26649825,
+    "Q1_sd": 0.1028253312415647,
+    "Q3": -0.03339641666666667,
+    "Q3_sd": 0.10510962712607887,
+    "MAE": 13.475707833333333,
+    "MAE_sd": 0.574713356925941,
+    "RMSE": 28.200517166666668,
+    "RMSE_sd": 1.3517203930099915,
+    "Bias": -3.8899635000000004,
+    "Bias_sd": 0.7985120163868858,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     -0.162783,
+     -0.014485,
+     -0.221169
+    ]
+   },
+   "ANCHOR (city norm)": {
+    "runs": 3,
+    "R2": 0.8513358333333333,
+    "R2_sd": 0.0026425030432023016,
+    "Q1": 0.83330275,
+    "Q1_sd": 0.003415398119180201,
+    "Q3": 0.8609779166666667,
+    "Q3_sd": 0.0026689290025838776,
+    "MAE": 4.0971305,
+    "MAE_sd": 0.08084027624272426,
+    "RMSE": 10.161926166666666,
+    "RMSE_sd": 0.10049001423317333,
+    "Bias": 1.1172203333333333,
+    "Bias_sd": 0.23031956976141502,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.8536675,
+     0.8518745,
+     0.8484655
+    ]
+   },
+   "ANCHOR (Columbus norm)": {
+    "runs": 3,
+    "R2": 0.8657028333333333,
+    "R2_sd": 0.0010650671731554113,
+    "Q1": 0.8511452500000001,
+    "Q1_sd": 0.0012724660358924731,
+    "Q3": 0.8755321666666666,
+    "Q3_sd": 0.0009716276400109816,
+    "MAE": 3.7855073333333333,
+    "MAE_sd": 0.020715338914276314,
+    "RMSE": 9.697183333333333,
+    "RMSE_sd": 0.033020135646046916,
+    "Bias": -0.12060900000000001,
+    "Bias_sd": 0.09230726366733011,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.865202,
+     0.8649805,
+     0.866926
+    ]
+   }
+  },
+  "dfw": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.8123305000000001,
+    "R2_sd": null,
+    "Q1": 0.75929175,
+    "Q1_sd": null,
+    "Q3": 0.829589,
+    "Q3_sd": null,
+    "MAE": 8.288688,
+    "MAE_sd": null,
+    "RMSE": 15.950292000000001,
+    "RMSE_sd": null,
+    "Bias": 0.093447,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     0.8123305000000001
+    ]
+   },
+   "CMViT (city norm)": {
+    "runs": 1,
+    "R2": 0.8130539999999999,
+    "R2_sd": null,
+    "Q1": 0.78462275,
+    "Q1_sd": null,
+    "Q3": 0.8251615,
+    "Q3_sd": null,
+    "MAE": 8.900558,
+    "MAE_sd": null,
+    "RMSE": 15.91665,
+    "RMSE_sd": null,
+    "Bias": 2.3601205,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     0.8130539999999999
+    ]
+   },
+   "CMViT (Columbus norm)": {
+    "runs": 1,
+    "R2": 0.580524,
+    "R2_sd": null,
+    "Q1": 0.5172565,
+    "Q1_sd": null,
+    "Q3": 0.63845025,
+    "Q3_sd": null,
+    "MAE": 13.7474055,
+    "MAE_sd": null,
+    "RMSE": 23.377096,
+    "RMSE_sd": null,
+    "Bias": 10.228575,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     0.580524
+    ]
+   },
+   "Senseiver": {
+    "runs": 3,
+    "R2": -0.27308099999999996,
+    "R2_sd": 0.02936314333905686,
+    "Q1": -0.4109611666666666,
+    "Q1_sd": 0.01956659962527555,
+    "Q3": -0.17985566666666664,
+    "Q3_sd": 0.04147792575148657,
+    "MAE": 24.1797845,
+    "MAE_sd": 0.303866680320909,
+    "RMSE": 42.05993616666667,
+    "RMSE_sd": 0.26857021537501435,
+    "Bias": -8.212790666666665,
+    "Bias_sd": 0.6587292813782322,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     -0.2766365,
+     -0.24210199999999998,
+     -0.30050449999999995
+    ]
+   },
+   "ANCHOR (city norm)": {
+    "runs": 3,
+    "R2": 0.7871136666666666,
+    "R2_sd": 0.014419351219223948,
+    "Q1": 0.75902175,
+    "Q1_sd": 0.015986143157825778,
+    "Q3": 0.799632,
+    "Q3_sd": 0.012951892349672279,
+    "MAE": 8.874176166666667,
+    "MAE_sd": 0.33793766509422063,
+    "RMSE": 17.03999616666667,
+    "RMSE_sd": 0.5625842718654099,
+    "Bias": 3.0431606666666666,
+    "Bias_sd": 1.0053291076324624,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     0.7860294999999999,
+     0.8020445,
+     0.7732669999999999
+    ]
+   },
+   "ANCHOR (Columbus norm)": {
+    "runs": 3,
+    "R2": 0.8248496666666666,
+    "R2_sd": 0.0009942879780693746,
+    "Q1": 0.8084578333333333,
+    "Q1_sd": 0.0014448195028560762,
+    "Q3": 0.8341054166666666,
+    "Q3_sd": 0.0012189501972325754,
+    "MAE": 7.8179345,
+    "MAE_sd": 0.04893900377255314,
+    "RMSE": 15.532341666666667,
+    "RMSE_sd": 0.036508308072729756,
+    "Bias": -0.43716916666666666,
+    "Bias_sd": 0.3868490456406521,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     0.8254805000000001,
+     0.8237035,
+     0.8253649999999999
+    ]
+   }
+  },
+  "cairo": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.8357289999999999,
+    "R2_sd": null,
+    "Q1": 0.7808425,
+    "Q1_sd": null,
+    "Q3": 0.8654900000000001,
+    "Q3_sd": null,
+    "MAE": 6.080337999999999,
+    "MAE_sd": null,
+    "RMSE": 13.403835,
+    "RMSE_sd": null,
+    "Bias": 0.196312,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     0.8357289999999999
+    ]
+   },
+   "CMViT (city norm)": {
+    "runs": 1,
+    "R2": 0.8495845,
+    "R2_sd": null,
+    "Q1": 0.8120737499999999,
+    "Q1_sd": null,
+    "Q3": 0.871607,
+    "Q3_sd": null,
+    "MAE": 5.887034,
+    "MAE_sd": null,
+    "RMSE": 12.91692,
+    "RMSE_sd": null,
+    "Bias": 0.638285,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     0.8495845
+    ]
+   },
+   "CMViT (Columbus norm)": {
+    "runs": 1,
+    "R2": 0.7695,
+    "R2_sd": null,
+    "Q1": 0.7195867499999999,
+    "Q1_sd": null,
+    "Q3": 0.8017765,
+    "Q3_sd": null,
+    "MAE": 7.7171815,
+    "MAE_sd": null,
+    "RMSE": 16.207881,
+    "RMSE_sd": null,
+    "Bias": 4.490939,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     0.7695
+    ]
+   },
+   "Senseiver": {
+    "runs": 3,
+    "R2": -0.17432466666666668,
+    "R2_sd": 0.025495784795399667,
+    "Q1": -0.3243008333333333,
+    "Q1_sd": 0.013028956165818995,
+    "Q3": -0.07575849999999999,
+    "Q3_sd": 0.0311843962373412,
+    "MAE": 17.685058666666666,
+    "MAE_sd": 0.1190540600886138,
+    "RMSE": 36.62977083333333,
+    "RMSE_sd": 0.46555123695795564,
+    "Bias": -4.449882666666666,
+    "Bias_sd": 0.0584829615878282,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     -0.200598,
+     -0.149685,
+     -0.172691
+    ]
+   },
+   "ANCHOR (city norm)": {
+    "runs": 3,
+    "R2": 0.8338876666666666,
+    "R2_sd": 0.012718100578833868,
+    "Q1": 0.8008903333333334,
+    "Q1_sd": 0.01477057761297213,
+    "Q3": 0.8533401666666666,
+    "Q3_sd": 0.011216632653489798,
+    "MAE": 5.723718000000001,
+    "MAE_sd": 0.25446816016350654,
+    "RMSE": 13.584028666666667,
+    "RMSE_sd": 0.47227848017359836,
+    "Bias": 2.1408215,
+    "Bias_sd": 0.6091742558014497,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     0.8302039999999999,
+     0.848041,
+     0.823418
+    ]
+   },
+   "ANCHOR (Columbus norm)": {
+    "runs": 3,
+    "R2": 0.8663608333333332,
+    "R2_sd": 0.0010881395054556597,
+    "Q1": 0.8355078333333333,
+    "Q1_sd": 0.0022067240189551254,
+    "Q3": 0.8850355833333333,
+    "Q3_sd": 0.0011400639327833239,
+    "MAE": 5.002217333333333,
+    "MAE_sd": 0.03657792680474555,
+    "RMSE": 12.295461833333334,
+    "RMSE_sd": 0.055292364539178636,
+    "Bias": -0.3299705,
+    "Bias_sd": 0.20862203873033164,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     0.865209,
+     0.866502,
+     0.8673715
+    ]
+   }
+  },
+  "paris": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.802846,
+    "R2_sd": null,
+    "Q1": 0.704434,
+    "Q1_sd": null,
+    "Q3": 0.845407,
+    "Q3_sd": null,
+    "MAE": 3.124837,
+    "MAE_sd": null,
+    "RMSE": 7.6350525000000005,
+    "RMSE_sd": null,
+    "Bias": -0.09780349999999999,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.802846
+    ]
+   },
+   "CMViT (city norm)": {
+    "runs": 1,
+    "R2": 0.826028,
+    "R2_sd": null,
+    "Q1": 0.775694,
+    "Q1_sd": null,
+    "Q3": 0.853897,
+    "Q3_sd": null,
+    "MAE": 3.311715,
+    "MAE_sd": null,
+    "RMSE": 7.050589,
+    "RMSE_sd": null,
+    "Bias": 0.5234375,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.826028
+    ]
+   },
+   "CMViT (Columbus norm)": {
+    "runs": 1,
+    "R2": 0.8286975,
+    "R2_sd": null,
+    "Q1": 0.7869695,
+    "Q1_sd": null,
+    "Q3": 0.8537445,
+    "Q3_sd": null,
+    "MAE": 3.13439,
+    "MAE_sd": null,
+    "RMSE": 7.1255109999999995,
+    "RMSE_sd": null,
+    "Bias": 0.1123565,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.8286975
+    ]
+   },
+   "Senseiver": {
+    "runs": 3,
+    "R2": 0.031904999999999996,
+    "R2_sd": 0.022489526901426804,
+    "Q1": -0.09021333333333333,
+    "Q1_sd": 0.033914941447625024,
+    "Q3": 0.13007391666666665,
+    "Q3_sd": 0.009648148738661388,
+    "MAE": 7.638081333333333,
+    "MAE_sd": 0.09425326560699829,
+    "RMSE": 17.527911333333332,
+    "RMSE_sd": 0.19875979388531465,
+    "Bias": -0.5617835,
+    "Bias_sd": 0.2603430690665684,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.016373,
+     0.057694499999999996,
+     0.0216475
+    ]
+   },
+   "ANCHOR (city norm)": {
+    "runs": 3,
+    "R2": 0.8354485,
+    "R2_sd": 0.0068521948490976245,
+    "Q1": 0.7935086666666665,
+    "Q1_sd": 0.012490336355392194,
+    "Q3": 0.8585025833333333,
+    "Q3_sd": 0.005674176109430633,
+    "MAE": 2.8482063333333336,
+    "MAE_sd": 0.08238450641554738,
+    "RMSE": 7.076220833333333,
+    "RMSE_sd": 0.15048310705302864,
+    "Bias": 0.7286239999999999,
+    "Bias_sd": 0.19730400780204643,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.835637,
+     0.8422045,
+     0.828504
+    ]
+   },
+   "ANCHOR (Columbus norm)": {
+    "runs": 3,
+    "R2": 0.8576785,
+    "R2_sd": 0.001357504419882303,
+    "Q1": 0.8228533333333333,
+    "Q1_sd": 0.0012212486011591692,
+    "Q3": 0.8774364166666667,
+    "Q3_sd": 0.0010072507549430756,
+    "MAE": 2.5871406666666665,
+    "MAE_sd": 0.007362121982372786,
+    "RMSE": 6.626817166666666,
+    "RMSE_sd": 0.011849581915971897,
+    "Bias": -0.045858166666666665,
+    "Bias_sd": 0.03638435396682664,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.858645,
+     0.858264,
+     0.8561265
+    ]
+   }
+  },
+  "xian": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.850372,
+    "R2_sd": null,
+    "Q1": 0.7820834999999999,
+    "Q1_sd": null,
+    "Q3": 0.8826547499999999,
+    "Q3_sd": null,
+    "MAE": 2.5633705,
+    "MAE_sd": null,
+    "RMSE": 7.0541540000000005,
+    "RMSE_sd": null,
+    "Bias": -0.113118,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.850372
+    ]
+   },
+   "CMViT (city norm)": {
+    "runs": 1,
+    "R2": 0.858579,
+    "R2_sd": null,
+    "Q1": 0.81851175,
+    "Q1_sd": null,
+    "Q3": 0.8815660000000001,
+    "Q3_sd": null,
+    "MAE": 2.7269255,
+    "MAE_sd": null,
+    "RMSE": 7.03088,
+    "RMSE_sd": null,
+    "Bias": 0.082051,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.858579
+    ]
+   },
+   "CMViT (Columbus norm)": {
+    "runs": 1,
+    "R2": 0.858985,
+    "R2_sd": null,
+    "Q1": 0.8189415,
+    "Q1_sd": null,
+    "Q3": 0.8819027500000001,
+    "Q3_sd": null,
+    "MAE": 2.7254104999999997,
+    "MAE_sd": null,
+    "RMSE": 7.019068,
+    "RMSE_sd": null,
+    "Bias": 0.156928,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.858985
+    ]
+   },
+   "Senseiver": {
+    "runs": 3,
+    "R2": 0.05452733333333334,
+    "R2_sd": 0.03300834252250987,
+    "Q1": -0.07120691666666666,
+    "Q1_sd": 0.058042875922854086,
+    "Q3": 0.13299691666666666,
+    "Q3_sd": 0.027194556679983457,
+    "MAE": 8.045519333333333,
+    "MAE_sd": 0.15769806402135528,
+    "RMSE": 18.56828416666667,
+    "RMSE_sd": 0.27460115405817653,
+    "Bias": -0.9337844999999999,
+    "Bias_sd": 0.5648522555960983,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.039477,
+     0.0923785,
+     0.0317265
+    ]
+   },
+   "ANCHOR (city norm)": {
+    "runs": 3,
+    "R2": 0.8791423333333334,
+    "R2_sd": 0.0007007525121848297,
+    "Q1": 0.8453065000000001,
+    "Q1_sd": 0.0011834047278932289,
+    "Q3": 0.8982980833333333,
+    "Q3_sd": 0.0006379133137294774,
+    "MAE": 2.2125611666666667,
+    "MAE_sd": 0.003149485407702887,
+    "RMSE": 6.568119333333333,
+    "RMSE_sd": 0.02675206585636604,
+    "Bias": -0.17561916666666666,
+    "Bias_sd": 0.018529632621380628,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.8783775,
+     0.879296,
+     0.8797535000000001
+    ]
+   },
+   "ANCHOR (Columbus norm)": {
+    "runs": 3,
+    "R2": 0.879381,
+    "R2_sd": 0.000619741680057085,
+    "Q1": 0.8458859166666667,
+    "Q1_sd": 0.0008314885873138972,
+    "Q3": 0.8984629166666668,
+    "Q3_sd": 0.0005143037364567189,
+    "MAE": 2.2185515,
+    "MAE_sd": 0.0020159900173363026,
+    "RMSE": 6.551364166666666,
+    "RMSE_sd": 0.02193346224569549,
+    "Bias": -0.07880483333333334,
+    "Bias_sd": 0.005741501248221879,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.8787795,
+     0.879346,
+     0.8800175
+    ]
+   }
+  }
+ },
+ "cities_fine_tuned": {
+  "phoenix": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.8590225,
+    "R2_sd": null,
+    "Q1": 0.82775725,
+    "Q1_sd": null,
+    "Q3": 0.8721835,
+    "Q3_sd": null,
+    "MAE": 4.010238,
+    "MAE_sd": null,
+    "RMSE": 9.8076135,
+    "RMSE_sd": null,
+    "Bias": 0.102997,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.8590225
+    ]
+   },
+   "CMViT-ft": {
+    "runs": 1,
+    "R2": 0.8672245000000001,
+    "R2_sd": null,
+    "Q1": 0.8505785,
+    "Q1_sd": null,
+    "Q3": 0.877377,
+    "Q3_sd": null,
+    "MAE": 4.0186195,
+    "MAE_sd": null,
+    "RMSE": 9.6105595,
+    "RMSE_sd": null,
+    "Bias": 0.5263260000000001,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.8672245000000001
+    ]
+   },
+   "Senseiver-ft": {
+    "runs": 3,
+    "R2": 0.7326163333333332,
+    "R2_sd": 0.007105474022423305,
+    "Q1": 0.7057310833333333,
+    "Q1_sd": 0.007224183765888932,
+    "Q3": 0.7529319166666667,
+    "Q3_sd": 0.0070685505114792225,
+    "MAE": 5.245547666666666,
+    "MAE_sd": 0.04858845262079569,
+    "RMSE": 13.594000833333332,
+    "RMSE_sd": 0.18541120204853737,
+    "Bias": -1.5142668333333333,
+    "Bias_sd": 0.08564198453202343,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.7254,
+     0.7396054999999999,
+     0.7328435
+    ]
+   },
+   "ANCHOR-ft": {
+    "runs": 3,
+    "R2": 0.8708626666666667,
+    "R2_sd": 0.0002823350550911434,
+    "Q1": 0.8567813333333333,
+    "Q1_sd": 0.000487486687852475,
+    "Q3": 0.8806185833333333,
+    "Q3_sd": 0.0002872723373966482,
+    "MAE": 3.7015774999999995,
+    "MAE_sd": 0.0029692129007533458,
+    "RMSE": 9.504204666666666,
+    "RMSE_sd": 0.010158465550137538,
+    "Bias": -0.19298516666666665,
+    "Bias_sd": 0.008065216431276563,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 14150,
+    "n_scored": 14150,
+    "per_run_R2": [
+     0.870831,
+     0.8705975,
+     0.8711595
+    ]
+   }
+  },
+  "dfw": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.8123305000000001,
+    "R2_sd": null,
+    "Q1": 0.75929175,
+    "Q1_sd": null,
+    "Q3": 0.829589,
+    "Q3_sd": null,
+    "MAE": 8.288688,
+    "MAE_sd": null,
+    "RMSE": 15.950292000000001,
+    "RMSE_sd": null,
+    "Bias": 0.093447,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     0.8123305000000001
+    ]
+   },
+   "CMViT-ft": null,
+   "Senseiver-ft": {
+    "runs": 3,
+    "R2": 0.6576643333333333,
+    "R2_sd": 0.004037933175937119,
+    "Q1": 0.6344256666666667,
+    "Q1_sd": 0.0034754692608816736,
+    "Q3": 0.678858,
+    "Q3_sd": 0.004889358591625218,
+    "MAE": 11.104496000000003,
+    "MAE_sd": 0.05893468776323495,
+    "RMSE": 21.46311183333333,
+    "RMSE_sd": 0.1331030167429867,
+    "Bias": -3.017916833333333,
+    "Bias_sd": 0.06295184933807241,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     0.6535059999999999,
+     0.657917,
+     0.66157
+    ]
+   },
+   "ANCHOR-ft": {
+    "runs": 3,
+    "R2": 0.8322878333333333,
+    "R2_sd": 0.0002775600535619723,
+    "Q1": 0.8183248333333334,
+    "Q1_sd": 0.00023814731960141995,
+    "Q3": 0.8416726666666667,
+    "Q3_sd": 0.00023565100431213298,
+    "MAE": 7.661046999999999,
+    "MAE_sd": 0.008481074990825314,
+    "RMSE": 15.156702333333333,
+    "RMSE_sd": 0.011859463798305861,
+    "Bias": -0.4999281666666666,
+    "Bias_sd": 0.03436398696794847,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10500,
+    "n_scored": 10500,
+    "per_run_R2": [
+     0.8322944999999999,
+     0.832007,
+     0.832562
+    ]
+   }
+  },
+  "cairo": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.8357289999999999,
+    "R2_sd": null,
+    "Q1": 0.7808425,
+    "Q1_sd": null,
+    "Q3": 0.8654900000000001,
+    "Q3_sd": null,
+    "MAE": 6.080337999999999,
+    "MAE_sd": null,
+    "RMSE": 13.403835,
+    "RMSE_sd": null,
+    "Bias": 0.196312,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     0.8357289999999999
+    ]
+   },
+   "CMViT-ft": null,
+   "Senseiver-ft": {
+    "runs": 3,
+    "R2": 0.6615461666666665,
+    "R2_sd": 0.009488648590991954,
+    "Q1": 0.6121081666666667,
+    "Q1_sd": 0.011660239390588563,
+    "Q3": 0.7062695,
+    "Q3_sd": 0.007456106318816892,
+    "MAE": 7.755013333333333,
+    "MAE_sd": 0.0922465982656455,
+    "RMSE": 19.166480666666665,
+    "RMSE_sd": 0.2870605654571602,
+    "Bias": -1.6801873333333333,
+    "Bias_sd": 0.27816133062052917,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     0.6631119999999999,
+     0.651372,
+     0.6701545
+    ]
+   },
+   "ANCHOR-ft": {
+    "runs": 3,
+    "R2": 0.8771453333333333,
+    "R2_sd": 0.0003642695888121132,
+    "Q1": 0.85339975,
+    "Q1_sd": 0.000652829370892594,
+    "Q3": 0.8932331666666666,
+    "Q3_sd": 0.00011116832207661926,
+    "MAE": 4.7660626666666674,
+    "MAE_sd": 0.003139255697348382,
+    "RMSE": 11.7142325,
+    "RMSE_sd": 0.006925130991541163,
+    "Bias": -0.2580883333333333,
+    "Bias_sd": 0.037587436279737575,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 13400,
+    "n_scored": 13400,
+    "per_run_R2": [
+     0.8773420000000001,
+     0.877369,
+     0.876725
+    ]
+   }
+  },
+  "paris": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.802846,
+    "R2_sd": null,
+    "Q1": 0.704434,
+    "Q1_sd": null,
+    "Q3": 0.845407,
+    "Q3_sd": null,
+    "MAE": 3.124837,
+    "MAE_sd": null,
+    "RMSE": 7.6350525000000005,
+    "RMSE_sd": null,
+    "Bias": -0.09780349999999999,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.802846
+    ]
+   },
+   "CMViT-ft": {
+    "runs": 1,
+    "R2": 0.845078,
+    "R2_sd": null,
+    "Q1": 0.809337,
+    "Q1_sd": null,
+    "Q3": 0.86940075,
+    "Q3_sd": null,
+    "MAE": 2.9122,
+    "MAE_sd": null,
+    "RMSE": 6.746817,
+    "RMSE_sd": null,
+    "Bias": 0.35373699999999997,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.845078
+    ]
+   },
+   "Senseiver-ft": {
+    "runs": 3,
+    "R2": 0.7057805,
+    "R2_sd": 0.011516151440477016,
+    "Q1": 0.6652330833333333,
+    "Q1_sd": 0.012183278792912585,
+    "Q3": 0.7464825833333334,
+    "Q3_sd": 0.00912990668535736,
+    "MAE": 3.856269166666667,
+    "MAE_sd": 0.04123516852861553,
+    "RMSE": 9.377186666666667,
+    "RMSE_sd": 0.1560070169610434,
+    "Bias": -0.766003,
+    "Bias_sd": 0.02863230074147029,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.6925285,
+     0.7114525,
+     0.7133605000000001
+    ]
+   },
+   "ANCHOR-ft": {
+    "runs": 3,
+    "R2": 0.867436,
+    "R2_sd": 0.0005040731593727077,
+    "Q1": 0.8343588333333334,
+    "Q1_sd": 0.0006699548647732545,
+    "Q3": 0.88541575,
+    "Q3_sd": 0.0002961999957799374,
+    "MAE": 2.5136368333333334,
+    "MAE_sd": 0.003494634792554689,
+    "RMSE": 6.394419333333334,
+    "RMSE_sd": 0.01226762503842218,
+    "Bias": -0.11732533333333332,
+    "Bias_sd": 0.017917459099530082,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 6750,
+    "n_scored": 6750,
+    "per_run_R2": [
+     0.8670370000000001,
+     0.8672685,
+     0.8680025
+    ]
+   }
+  },
+  "xian": {
+   "NASA temporal": {
+    "runs": 1,
+    "R2": 0.850372,
+    "R2_sd": null,
+    "Q1": 0.7820834999999999,
+    "Q1_sd": null,
+    "Q3": 0.8826547499999999,
+    "Q3_sd": null,
+    "MAE": 2.5633705,
+    "MAE_sd": null,
+    "RMSE": 7.0541540000000005,
+    "RMSE_sd": null,
+    "Bias": -0.113118,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.850372
+    ]
+   },
+   "CMViT-ft": {
+    "runs": 1,
+    "R2": 0.8734835,
+    "R2_sd": null,
+    "Q1": 0.83363525,
+    "Q1_sd": null,
+    "Q3": 0.89552325,
+    "Q3_sd": null,
+    "MAE": 2.4297095,
+    "MAE_sd": null,
+    "RMSE": 6.581155,
+    "RMSE_sd": null,
+    "Bias": 0.2800045,
+    "Bias_sd": null,
+    "cov": 1.0,
+    "cov_sd": null,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.8734835
+    ]
+   },
+   "Senseiver-ft": {
+    "runs": 3,
+    "R2": 0.71172,
+    "R2_sd": 0.008578658811259523,
+    "Q1": 0.6536473333333334,
+    "Q1_sd": 0.010875658802841892,
+    "Q3": 0.7561076666666665,
+    "Q3_sd": 0.006516863707592267,
+    "MAE": 3.3851533333333337,
+    "MAE_sd": 0.03215557590190759,
+    "RMSE": 9.740721666666667,
+    "RMSE_sd": 0.081109954913582,
+    "Bias": -0.8183400000000001,
+    "Bias_sd": 0.08689851801239189,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.704499,
+     0.7094579999999999,
+     0.721203
+    ]
+   },
+   "ANCHOR-ft": {
+    "runs": 3,
+    "R2": 0.8848706666666667,
+    "R2_sd": 7.836187423308667e-05,
+    "Q1": 0.8519183333333333,
+    "Q1_sd": 0.00026521056885679494,
+    "Q3": 0.9034964166666667,
+    "Q3_sd": 6.634254542401317e-05,
+    "MAE": 2.1759470000000003,
+    "MAE_sd": 0.0009121706254860962,
+    "RMSE": 6.412657833333334,
+    "RMSE_sd": 0.0014674045397683945,
+    "Bias": -0.10461783333333334,
+    "Bias_sd": 0.00025323128427059223,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 10250,
+    "n_scored": 10250,
+    "per_run_R2": [
+     0.8848065,
+     0.8849579999999999,
+     0.8848475
+    ]
+   }
+  }
+ },
+ "anchor_variants": {
+  "ANCHOR (S20E2s)": {
+   "A": {
+    "runs": 3,
+    "R2": 0.8560133333333333,
+    "R2_sd": 0.0007401763866358794,
+    "Q1": 0.8195064166666667,
+    "Q1_sd": 0.0006543486424172563,
+    "Q3": 0.8715875,
+    "Q3_sd": 0.0005776066459970438,
+    "MAE": 1.9622085,
+    "MAE_sd": 0.0003347823920100167,
+    "RMSE": 6.179616666666667,
+    "RMSE_sd": 0.011027758490887201,
+    "Bias": -0.08943566666666665,
+    "Bias_sd": 0.0076498597590631216,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.8568575,
+     0.8554755,
+     0.855707
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.8387296666666667,
+    "R2_sd": 0.0011067381503017447,
+    "Q1": 0.7866304999999999,
+    "Q1_sd": 0.0016452212617152774,
+    "Q3": 0.8658881666666667,
+    "Q3_sd": 0.0008598218323195398,
+    "MAE": 1.889213,
+    "MAE_sd": 0.008607042930066072,
+    "RMSE": 6.079649666666666,
+    "RMSE_sd": 0.011653534413787314,
+    "Bias": -0.11344033333333332,
+    "Bias_sd": 0.023143750265100366,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.839859,
+     0.837647,
+     0.838683
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.8398423333333334,
+    "R2_sd": 0.004271986228130116,
+    "Q1": 0.7885999999999999,
+    "Q1_sd": 0.009112499259259237,
+    "Q3": 0.8637223333333334,
+    "Q3_sd": 0.0020004565312282127,
+    "MAE": 2.133729333333333,
+    "MAE_sd": 0.010757205275225211,
+    "RMSE": 7.095119333333333,
+    "RMSE_sd": 0.07448723336474078,
+    "Bias": -0.26880433333333337,
+    "Bias_sd": 0.0063836325343281895,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.844465,
+     0.839022,
+     0.83604
+    ]
+   }
+  },
+  "without E2 (S20)": {
+   "A": {
+    "runs": 3,
+    "R2": 0.8557263333333333,
+    "R2_sd": 0.00025376432636079957,
+    "Q1": 0.8184187499999999,
+    "Q1_sd": 0.0016448657240030206,
+    "Q3": 0.8714617499999999,
+    "Q3_sd": 0.0001520493340991619,
+    "MAE": 1.9637825,
+    "MAE_sd": 0.0017204296701695875,
+    "RMSE": 6.2051818333333335,
+    "RMSE_sd": 0.0077352565783783255,
+    "Bias": -0.131618,
+    "Bias_sd": 0.014478698810666655,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.856012,
+     0.85564,
+     0.8555269999999999
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.838482,
+    "R2_sd": 0.001062251853375666,
+    "Q1": 0.7848638333333334,
+    "Q1_sd": 0.0005799082542379819,
+    "Q3": 0.8662504999999999,
+    "Q3_sd": 0.0006495261734525631,
+    "MAE": 1.8879370000000002,
+    "MAE_sd": 0.007157421882214243,
+    "RMSE": 6.092701999999999,
+    "RMSE_sd": 0.019112929314995242,
+    "Bias": -0.139717,
+    "Bias_sd": 0.014217633980378026,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.839592,
+     0.838379,
+     0.837475
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.8401719999999999,
+    "R2_sd": 0.0017291214532241174,
+    "Q1": 0.7927705,
+    "Q1_sd": 0.0025632263360850787,
+    "Q3": 0.8646058333333334,
+    "Q3_sd": 0.002313355049129578,
+    "MAE": 2.1411113333333334,
+    "MAE_sd": 0.017306068020591255,
+    "RMSE": 7.092778333333334,
+    "RMSE_sd": 0.04943549585402528,
+    "Bias": -0.25928666666666667,
+    "Bias_sd": 0.04572046703975512,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.841213,
+     0.841127,
+     0.838176
+    ]
+   }
+  },
+  "two-block E2 (S20E2)": {
+   "A": {
+    "runs": 3,
+    "R2": 0.8557248333333334,
+    "R2_sd": 0.0018830057310940773,
+    "Q1": 0.8210759166666666,
+    "Q1_sd": 0.0011599534024405056,
+    "Q3": 0.8718616666666668,
+    "Q3_sd": 0.0014058468607331743,
+    "MAE": 1.9596721666666665,
+    "MAE_sd": 0.009448099932437972,
+    "RMSE": 6.171769,
+    "RMSE_sd": 0.016937599365021924,
+    "Bias": -0.08495766666666667,
+    "Bias_sd": 0.04554121083242444,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.8570415,
+     0.8535680000000001,
+     0.856565
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.8363573333333333,
+    "R2_sd": 0.002637944338558555,
+    "Q1": 0.7852565,
+    "Q1_sd": 0.0017924921199268576,
+    "Q3": 0.8648345000000001,
+    "Q3_sd": 0.000720265749567455,
+    "MAE": 1.9075769999999999,
+    "MAE_sd": 0.023989787598059264,
+    "RMSE": 6.097508,
+    "RMSE_sd": 0.026037774693702095,
+    "Bias": -0.094818,
+    "Bias_sd": 0.053778512502671544,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.839397,
+     0.835008,
+     0.834667
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.8327976666666667,
+    "R2_sd": 0.007632145984802274,
+    "Q1": 0.7801301666666666,
+    "Q1_sd": 0.009308309115157924,
+    "Q3": 0.8584078333333333,
+    "Q3_sd": 0.003735973311378658,
+    "MAE": 2.200146333333333,
+    "MAE_sd": 0.022390778153814375,
+    "RMSE": 7.1978843333333336,
+    "RMSE_sd": 0.1253465946977954,
+    "Bias": -0.23359866666666665,
+    "Bias_sd": 0.14392700238778455,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.841534,
+     0.827426,
+     0.829433
+    ]
+   }
+  },
+  "wider (S40)": {
+   "A": {
+    "runs": 3,
+    "R2": 0.8574501666666666,
+    "R2_sd": 0.0007797570668697893,
+    "Q1": 0.8222666666666667,
+    "Q1_sd": 0.00041681540678497133,
+    "Q3": 0.8729962499999999,
+    "Q3_sd": 0.000936091341696955,
+    "MAE": 1.9577806666666666,
+    "MAE_sd": 0.0024125464935071186,
+    "RMSE": 6.160295333333333,
+    "RMSE_sd": 0.010987733357400895,
+    "Bias": -0.07267183333333334,
+    "Bias_sd": 0.01853998156237846,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.858249,
+     0.856691,
+     0.8574105000000001
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.8392116666666668,
+    "R2_sd": 0.0023336894252092627,
+    "Q1": 0.7885759999999999,
+    "Q1_sd": 0.001925448584096699,
+    "Q3": 0.8672704999999999,
+    "Q3_sd": 0.001030049877433101,
+    "MAE": 1.8830386666666665,
+    "MAE_sd": 0.001371326851386468,
+    "RMSE": 6.053451333333332,
+    "RMSE_sd": 0.024849140957653712,
+    "Bias": -0.09261566666666667,
+    "Bias_sd": 0.018245546780881444,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.841528,
+     0.836861,
+     0.839246
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.8361373333333333,
+    "R2_sd": 0.00871443436680396,
+    "Q1": 0.7869998333333333,
+    "Q1_sd": 0.011380415439839331,
+    "Q3": 0.8634919999999999,
+    "Q3_sd": 0.003701171537500016,
+    "MAE": 2.1515873333333335,
+    "MAE_sd": 0.017942874193766643,
+    "RMSE": 7.1726600000000005,
+    "RMSE_sd": 0.1339193725791755,
+    "Bias": -0.24026499999999998,
+    "Bias_sd": 0.07176650507722944,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.843573,
+     0.826548,
+     0.838291
+    ]
+   }
+  },
+  "direct head (S20E2s_DIR)": {
+   "A": {
+    "runs": 3,
+    "R2": 0.8326151666666667,
+    "R2_sd": 0.0006779288925347003,
+    "Q1": 0.79035725,
+    "Q1_sd": 0.0013308098802984546,
+    "Q3": 0.8527015833333333,
+    "Q3_sd": 0.0005506953180600765,
+    "MAE": 2.1642861666666664,
+    "MAE_sd": 0.006073629090859501,
+    "RMSE": 6.6153043333333335,
+    "RMSE_sd": 0.028455329243102415,
+    "Bias": -0.13465866666666668,
+    "Bias_sd": 0.01958974104176299,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.8318405,
+     0.832905,
+     0.8331
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.81045,
+    "R2_sd": 0.0017545942550914653,
+    "Q1": 0.7508076666666668,
+    "Q1_sd": 0.002745827759225437,
+    "Q3": 0.8419558333333335,
+    "Q3_sd": 0.0014525241248713528,
+    "MAE": 2.0918596666666667,
+    "MAE_sd": 0.006458897454932333,
+    "RMSE": 6.550359333333333,
+    "RMSE_sd": 0.03579247114035766,
+    "Bias": -0.15585000000000002,
+    "Bias_sd": 0.02955707899979293,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.808706,
+     0.810429,
+     0.812215
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.8106733333333334,
+    "R2_sd": 0.0051007589958096625,
+    "Q1": 0.7531266666666667,
+    "Q1_sd": 0.008797765985369984,
+    "Q3": 0.8389935,
+    "Q3_sd": 0.003397056961547748,
+    "MAE": 2.370894,
+    "MAE_sd": 0.010448934108319376,
+    "RMSE": 7.645441666666667,
+    "RMSE_sd": 0.08195370637947592,
+    "Bias": -0.38728066666666666,
+    "Bias_sd": 0.11886192324009122,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.80886,
+     0.806727,
+     0.816433
+    ]
+   }
+  },
+  "NASA-trained ANCHOR (ANCHOR_composite)": {
+   "A": {
+    "runs": 3,
+    "R2": 0.8572903333333333,
+    "R2_sd": 0.0005412895097204522,
+    "Q1": 0.8201849166666667,
+    "Q1_sd": 0.0018089642466984548,
+    "Q3": 0.8730639166666667,
+    "Q3_sd": 0.0005714849261646099,
+    "MAE": 1.9602604999999997,
+    "MAE_sd": 0.004500680198592125,
+    "RMSE": 6.124282666666667,
+    "RMSE_sd": 0.007197426837650476,
+    "Bias": -0.06461616666666667,
+    "Bias_sd": 0.032279342412498635,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.8576280000000001,
+     0.857577,
+     0.8566659999999999
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.8416243333333333,
+    "R2_sd": 0.001148345041062716,
+    "Q1": 0.7910636666666667,
+    "Q1_sd": 0.003073290269944169,
+    "Q3": 0.8684511666666666,
+    "Q3_sd": 0.0006305650904809933,
+    "MAE": 1.8794336666666667,
+    "MAE_sd": 0.0060429989519552915,
+    "RMSE": 6.0121649999999995,
+    "RMSE_sd": 0.014824989038781817,
+    "Bias": -0.07389866666666667,
+    "Bias_sd": 0.03195457083631907,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.841094,
+     0.842942,
+     0.840837
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.8406733333333333,
+    "R2_sd": 0.00303341166565521,
+    "Q1": 0.7887705,
+    "Q1_sd": 0.00830698656252681,
+    "Q3": 0.866013,
+    "Q3_sd": 0.0013542632683492559,
+    "MAE": 2.127283666666667,
+    "MAE_sd": 0.018009048124021824,
+    "RMSE": 7.063659666666666,
+    "RMSE_sd": 0.038422586616902066,
+    "Bias": -0.21654266666666666,
+    "Bias_sd": 0.012961339141205026,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.842741,
+     0.842088,
+     0.837191
+    ]
+   }
+  },
+  "inference: no target night in E1": {
+   "A": {
+    "runs": 3,
+    "R2": 0.7722198628830701,
+    "R2_sd": 0.03601436660561872,
+    "Q1": 0.7233542324489536,
+    "Q1_sd": 0.034176815346181035,
+    "Q3": 0.8080370338833843,
+    "Q3_sd": 0.030293650241560097,
+    "MAE": 2.368587179132333,
+    "MAE_sd": 0.13541081067443017,
+    "RMSE": 7.664716338202094,
+    "RMSE_sd": 0.5824148689272849,
+    "Bias": -0.819986957906688,
+    "Bias_sd": 1.1167714740672643,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.7869506126221573,
+     0.7311752902633248,
+     0.7985336857637283
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.7456277006039347,
+    "R2_sd": 0.0641949140280124,
+    "Q1": 0.6831916945591612,
+    "Q1_sd": 0.07993014849674342,
+    "Q3": 0.7902364858929327,
+    "Q3_sd": 0.05048619393269581,
+    "MAE": 2.329906707300766,
+    "MAE_sd": 0.2188600587118637,
+    "RMSE": 7.531540658646118,
+    "RMSE_sd": 0.8756735900867688,
+    "Bias": -0.8890881694209952,
+    "Bias_sd": 1.0356286559569916,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.7625126363101873,
+     0.6746779436021764,
+     0.7996925218994404
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.7276467558879686,
+    "R2_sd": 0.09334224349871093,
+    "Q1": 0.6687863773079977,
+    "Q1_sd": 0.1094912667356365,
+    "Q3": 0.7776711299383997,
+    "Q3_sd": 0.061518416833938536,
+    "MAE": 2.673015241270342,
+    "MAE_sd": 0.3830209598386008,
+    "RMSE": 8.903011317743712,
+    "RMSE_sd": 1.3771804857909609,
+    "Bias": -1.0520860063063686,
+    "Bias_sd": 1.4402194341122834,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.7641457764592513,
+     0.6215699119050354,
+     0.7972245792996191
+    ]
+   }
+  },
+  "inference: no retrieval": {
+   "A": {
+    "runs": 3,
+    "R2": 0.8144685771826233,
+    "R2_sd": 0.017867885713738218,
+    "Q1": 0.7579653190565141,
+    "Q1_sd": 0.02066019203788688,
+    "Q3": 0.8429569860369194,
+    "Q3_sd": 0.010560799871610639,
+    "MAE": 2.8676891899596044,
+    "MAE_sd": 0.6445937363053272,
+    "RMSE": 6.933794529098112,
+    "RMSE_sd": 0.27826082177065153,
+    "Bias": 0.8680605747092462,
+    "Bias_sd": 1.286961156519871,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.8118560795935847,
+     0.7980507609202867,
+     0.8334988910339985
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.7904334751178763,
+    "R2_sd": 0.015091874967843298,
+    "Q1": 0.7207214887503636,
+    "Q1_sd": 0.019976592317841605,
+    "Q3": 0.8299684031447109,
+    "Q3_sd": 0.010782640135571224,
+    "MAE": 2.81394407893849,
+    "MAE_sd": 0.5812026888227312,
+    "RMSE": 6.801932905516941,
+    "RMSE_sd": 0.1869544403387358,
+    "Bias": 0.8098416355115915,
+    "Bias_sd": 1.1470586304691397,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.784466905696574,
+     0.7792370303864471,
+     0.8075964892706078
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.8030272933469206,
+    "R2_sd": 0.011526993410025775,
+    "Q1": 0.738326026986737,
+    "Q1_sd": 0.015475090332755542,
+    "Q3": 0.8343281950532715,
+    "Q3_sd": 0.007892216469155375,
+    "MAE": 3.012496077782874,
+    "MAE_sd": 0.43888896571637787,
+    "RMSE": 7.744541272997513,
+    "RMSE_sd": 0.18536147089925326,
+    "Bias": 0.513586944926916,
+    "Bias_sd": 1.011360368290542,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.7923957737034846,
+     0.8014076606326528,
+     0.815278445704624
+    ]
+   }
+  },
+  "inference: no history nights": {
+   "A": {
+    "runs": 3,
+    "R2": 0.8542814990544856,
+    "R2_sd": 0.0005838278676083567,
+    "Q1": 0.8172081605760053,
+    "Q1_sd": 0.0011515602516460363,
+    "Q3": 0.8700409254828868,
+    "Q3_sd": 0.00038243207395297595,
+    "MAE": 1.9718218685167137,
+    "MAE_sd": 0.0029459282153966896,
+    "RMSE": 6.211032128776819,
+    "RMSE_sd": 0.007471486447820697,
+    "Bias": -0.08198826401457736,
+    "Bias_sd": 0.01098492882489316,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.8543788345296748,
+     0.8536551208937996,
+     0.8548105417399823
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.8348194199134215,
+    "R2_sd": 0.0029517702633206464,
+    "Q1": 0.778366360726101,
+    "Q1_sd": 0.007585838640723888,
+    "Q3": 0.8628043087551792,
+    "Q3_sd": 0.001135442397869447,
+    "MAE": 1.9197416065176391,
+    "MAE_sd": 0.024074353069032245,
+    "RMSE": 6.161945544143939,
+    "RMSE_sd": 0.0399329421424143,
+    "Bias": -0.09785829366525478,
+    "Bias_sd": 0.02930944566018481,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.8382065661019562,
+     0.8327966383585319,
+     0.8334550552797765
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.8259563387069736,
+    "R2_sd": 0.014460831561900004,
+    "Q1": 0.7512451299144279,
+    "Q1_sd": 0.040680349358397885,
+    "Q3": 0.8551965600462633,
+    "Q3_sd": 0.005590532370566332,
+    "MAE": 2.2152699975036914,
+    "MAE_sd": 0.05955304564469563,
+    "RMSE": 7.339084863629484,
+    "RMSE_sd": 0.2236232002698115,
+    "Bias": -0.2736759124334484,
+    "Bias_sd": 0.026663845762877857,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.8424202808566681,
+     0.8201367536149817,
+     0.8153119816492709
+    ]
+   }
+  },
+  "inference: alpha = 1": {
+   "A": {
+    "runs": 3,
+    "R2": 0.856014443887168,
+    "R2_sd": 0.000735570392402403,
+    "Q1": 0.8195234636020143,
+    "Q1_sd": 0.0006119461658318617,
+    "Q3": 0.8716000244494393,
+    "Q3_sd": 0.000564080581781239,
+    "MAE": 1.96224569838673,
+    "MAE_sd": 0.0002915657219681466,
+    "RMSE": 6.179533778921662,
+    "RMSE_sd": 0.011121134002456632,
+    "Bias": -0.08944953910585669,
+    "Bias_sd": 0.007920091878288783,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 8550,
+    "n_scored": 8550,
+    "per_run_R2": [
+     0.8568524679908696,
+     0.8554756382487176,
+     0.8557152254219167
+    ]
+   },
+   "B_all": {
+    "runs": 3,
+    "R2": 0.8387270671628371,
+    "R2_sd": 0.001104227478830617,
+    "Q1": 0.7866026039551738,
+    "Q1_sd": 0.001704644408616461,
+    "Q3": 0.8658922620174755,
+    "Q3_sd": 0.0008648514891952174,
+    "MAE": 1.8892527203145184,
+    "MAE_sd": 0.00840398010510821,
+    "RMSE": 6.079920736132806,
+    "RMSE_sd": 0.011323087700043564,
+    "Bias": -0.11317716192838782,
+    "Bias_sd": 0.023170092716985412,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 2835,
+    "n_scored": 2835,
+    "per_run_R2": [
+     0.8398538978604875,
+     0.8376469238787024,
+     0.8386803797493214
+    ]
+   },
+   "B_80": {
+    "runs": 3,
+    "R2": 0.839836879669272,
+    "R2_sd": 0.004267413808104964,
+    "Q1": 0.7886767243523397,
+    "Q1_sd": 0.009086755301466572,
+    "Q3": 0.8637183896815523,
+    "Q3_sd": 0.002004514615793648,
+    "MAE": 2.133946176098953,
+    "MAE_sd": 0.010945203495772575,
+    "RMSE": 7.095167460261151,
+    "RMSE_sd": 0.0744689014156607,
+    "Bias": -0.26807159388884644,
+    "Bias_sd": 0.005446703673210524,
+    "cov": 1.0,
+    "cov_sd": 0.0,
+    "n_cases": 567,
+    "n_scored": 567,
+    "per_run_R2": [
+     0.84445685095186,
+     0.8390110502261764,
+     0.8360427378297793
+    ]
+   }
+  }
+ },
+ "pixel_1710": {
+  "methods": [
+   "NASA temporal",
+   "CRYSTAL (published)",
+   "Hao et al. (published)",
+   "Senseiver",
+   "CMViT",
+   "ANCHOR",
+   "ANCHOR, retrieval disabled"
+  ],
+  "missing_methods": [],
+  "sources": {
+   "NASA temporal": [
+    "anchor-ntl FieldStore('columbus').nasa30_test() (shipped Last_30)"
+   ],
+   "CMViT": [
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__cmvit924.npy"
+   ],
+   "ANCHOR": [
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__S20E2s_seed42_full.npy",
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__S20E2s_seed43_full.npy",
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__S20E2s_seed44_full.npy"
+   ],
+   "ANCHOR, retrieval disabled": [
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__S20E2s_seed42_full_noretr.npy",
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__S20E2s_seed43_full_noretr.npy",
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__S20E2s_seed44_full_noretr.npy"
+   ],
+   "Senseiver": [
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__Senseiver_seed42_full.npy",
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__Senseiver_seed43_full.npy",
+    "ANCHOR_improved/diagnostics/bright_fix/dumps/test__Senseiver_seed44_full.npy"
+   ],
+   "CRYSTAL (published)": [
+    "ANCHOR_improved/runs/baselines/crystal_sub1710_published/shard0of2_pred.npz",
+    "ANCHOR_improved/runs/baselines/crystal_sub1710_published/shard1of2_pred.npz"
+   ],
+   "Hao et al. (published)": [
+    "baseline_models/Hao_method/results/extra/pred_hao_published_sub1710_author_seed3.npz (Bi-LSTM seed 3, the author's single model)"
+   ]
+  },
+  "n_pixels_total": 49284080,
+  "n_cases": 1710,
+  "fill_share_per_method": {
+   "NASA temporal": 1.0,
+   "CRYSTAL (published)": 0.999688682430513,
+   "Hao et al. (published)": 0.9728700018342638,
+   "Senseiver": 1.0,
+   "CMViT": 1.0,
+   "ANCHOR": 1.0,
+   "ANCHOR, retrieval disabled": 1.0
+  },
+  "identical_pixel_share_kept": 0.9725618090060726,
+  "truth_threshold_brightest_tenth_nW": 21.700000762939453,
+  "groups": {
+   "distance_km": {
+    "labels": [
+     "0-0.5",
+     "0.5-1",
+     "1-2",
+     "2-3",
+     "3-5",
+     "5-inf"
+    ],
+    "n_pixels": [
+     7286824,
+     5146708,
+     10623497,
+     7866287,
+     10133304,
+     6875194
+    ],
+    "sum_truth": [
+     58043551.344632566,
+     39781751.2062591,
+     81250347.93154214,
+     57282680.91104139,
+     69448347.35534349,
+     40422480.306854494
+    ],
+    "MAE": {
+     "NASA temporal": [
+      2.9545029813703985,
+      2.8309137330194747,
+      2.788761282610644,
+      2.6226523274662727,
+      2.432303266959323,
+      2.070091275276413
+     ],
+     "CRYSTAL (published)": [
+      2.622380917196806,
+      2.5454135852939794,
+      2.5327450641348856,
+      2.4077962334793885,
+      2.2651881400676865,
+      1.9655239326920166
+     ],
+     "Hao et al. (published)": [
+      2.529195885095682,
+      2.576585127482804,
+      2.6454909816209518,
+      2.6968560191518365,
+      2.7149555621995183,
+      2.153753910702545
+     ],
+     "Senseiver": [
+      2.7668645956835047,
+      2.689000611765227,
+      2.660757274055532,
+      2.547572845537738,
+      2.4204386511512492,
+      2.0911084884379147
+     ],
+     "CMViT": [
+      2.5603925632744735,
+      2.484074986227943,
+      2.472831884202977,
+      2.3608220038464154,
+      2.2350093531102573,
+      1.9822977065095704
+     ],
+     "ANCHOR": [
+      2.107467617473215,
+      2.152992524703281,
+      2.1559128001223007,
+      2.064095632335004,
+      1.9530012402489116,
+      1.7048327933723029
+     ],
+     "ANCHOR, retrieval disabled": [
+      3.363202812558774,
+      3.206163186972011,
+      3.1299405967976206,
+      2.9882460537256947,
+      2.84098355270064,
+      2.5458278394429787
+     ]
+    },
+    "rel_bias_pct": {
+     "NASA temporal": [
+      -8.356967925982609,
+      -8.079567981596048,
+      -7.469073505934931,
+      -6.580430751126503,
+      -5.31073925529992,
+      -3.8785633834217874
+     ],
+     "CRYSTAL (published)": [
+      -5.406636485302177,
+      -5.642398039716466,
+      -5.530794046930726,
+      -4.866570789154246,
+      -4.225107370980728,
+      -3.578011373762568
+     ],
+     "Hao et al. (published)": [
+      -2.623119816358703,
+      -2.7996292885310634,
+      -2.800020617578105,
+      -1.753546590415069,
+      -0.8048850790480185,
+      -1.3529657306232934
+     ],
+     "Senseiver": [
+      -7.418264009065935,
+      -7.397722858391148,
+      -7.372296654718931,
+      -6.94903118872078,
+      -7.682551237548934,
+      -6.629830194222527
+     ],
+     "CMViT": [
+      1.9227406406478933,
+      1.8533377556774457,
+      1.8271756906427927,
+      1.8355996999290347,
+      1.5788885080254946,
+      1.0579923490218894
+     ],
+     "ANCHOR": [
+      -2.0124165961997362,
+      -2.051248885833094,
+      -1.8659664311572979,
+      -1.720778666840765,
+      -1.6478790089561597,
+      -1.7319255344487703
+     ],
+     "ANCHOR, retrieval disabled": [
+      6.627780503969284,
+      5.907026657971515,
+      5.365312323223546,
+      6.409330269822479,
+      7.6713522883493885,
+      10.383945434059475
+     ]
+    },
+    "MAE_per_run": {
+     "NASA temporal": [
+      [
+       2.9545029813703985,
+       2.8309137330194747,
+       2.788761282610644,
+       2.6226523274662727,
+       2.432303266959323,
+       2.070091275276413
+      ]
+     ],
+     "CRYSTAL (published)": [
+      [
+       2.622380917196806,
+       2.5454135852939794,
+       2.5327450641348856,
+       2.4077962334793885,
+       2.2651881400676865,
+       1.9655239326920166
+      ]
+     ],
+     "Hao et al. (published)": [
+      [
+       2.529195885095682,
+       2.576585127482804,
+       2.6454909816209518,
+       2.6968560191518365,
+       2.7149555621995183,
+       2.153753910702545
+      ]
+     ],
+     "Senseiver": [
+      [
+       2.7883289132072693,
+       2.718314466879081,
+       2.6820852241616606,
+       2.5733355940325846,
+       2.4495574383314196,
+       2.1223278331467235
+      ],
+      [
+       2.7763356285346656,
+       2.692064640657161,
+       2.6600201779455195,
+       2.547792343502864,
+       2.414195846097144,
+       2.0801635253101525
+      ],
+      [
+       2.7359292453085793,
+       2.6566227277594394,
+       2.6401664200594155,
+       2.521590599077766,
+       2.397562669025185,
+       2.0708341068568683
+      ]
+     ],
+     "CMViT": [
+      [
+       2.5603925632744735,
+       2.484074986227943,
+       2.472831884202977,
+       2.3608220038464154,
+       2.2350093531102573,
+       1.9822977065095704
+      ]
+     ],
+     "ANCHOR": [
+      [
+       2.109542866799329,
+       2.150777122506178,
+       2.154731930339509,
+       2.0635405105629747,
+       1.952271003729625,
+       1.7036002074851715
+      ],
+      [
+       2.1091674782507654,
+       2.1560607206962277,
+       2.1576987056279417,
+       2.065976654386583,
+       1.9546842649837597,
+       1.7049134041309781
+      ],
+      [
+       2.10369250736955,
+       2.152139730907438,
+       2.155307764399452,
+       2.0627697320554534,
+       1.9520484520333496,
+       1.7059847685007592
+      ]
+     ],
+     "ANCHOR, retrieval disabled": [
+      [
+       2.9501162786417314,
+       2.8398969240494134,
+       2.784673459108512,
+       2.645170334524805,
+       2.5029010859381584,
+       2.2197598129475113
+      ],
+      [
+       4.25504254270425,
+       3.978214795787312,
+       3.8234499621472247,
+       3.6537464455667505,
+       3.4891254401276597,
+       3.1637434280139054
+      ],
+      [
+       2.8844496163303397,
+       2.8003778410793077,
+       2.781698369137125,
+       2.6658213810855296,
+       2.5309241320361027,
+       2.253980277367519
+      ]
+     ]
+    }
+   },
+   "season": {
+    "labels": [
+     "DJF",
+     "MAM",
+     "JJA",
+     "SON"
+    ],
+    "n_pixels": [
+     5301317,
+     8649948,
+     15321374,
+     18659175
+    ],
+    "sum_truth": [
+     70461906.11417532,
+     58702833.7064515,
+     93334540.82246459,
+     123729878.41204278
+    ],
+    "MAE": {
+     "NASA temporal": [
+      6.13748135511206,
+      2.2866992190569766,
+      2.054737472087605,
+      2.2207490574848294
+     ],
+     "CRYSTAL (published)": [
+      4.9091052896177505,
+      2.1236824848080316,
+      1.9521075380587307,
+      2.1555142062724992
+     ],
+     "Hao et al. (published)": [
+      5.038096197861192,
+      2.4650206769989467,
+      2.10388533820351,
+      2.307874368623387
+     ],
+     "Senseiver": [
+      4.749585636859204,
+      2.352942301574153,
+      2.093814805079211,
+      2.336622719071475
+     ],
+     "CMViT": [
+      4.3556046621704825,
+      2.2899599507376833,
+      1.9447609034814268,
+      2.1364711977624316
+     ],
+     "ANCHOR": [
+      3.726637068638056,
+      1.949949579813209,
+      1.6865714901822635,
+      1.8556792167392304
+     ],
+     "ANCHOR, retrieval disabled": [
+      5.343065471682196,
+      2.98256994847038,
+      2.5800795272401156,
+      2.701215699060715
+     ]
+    },
+    "rel_bias_pct": {
+     "NASA temporal": [
+      -33.990430917804105,
+      10.078762874634567,
+      7.125085476953372,
+      -9.517007517215578
+     ],
+     "CRYSTAL (published)": [
+      -13.24616266746995,
+      -3.993111447718583,
+      -2.1788066889463975,
+      -2.6944024616599735
+     ],
+     "Hao et al. (published)": [
+      -3.1606024865885205,
+      -0.6639771262749767,
+      -1.7861263407299537,
+      -2.2127340709125525
+     ],
+     "Senseiver": [
+      -7.541623342573822,
+      -8.603783227740207,
+      -6.201202905124,
+      -7.340362764313066
+     ],
+     "CMViT": [
+      2.847646862038857,
+      0.9753462558349949,
+      1.1663759720198628,
+      1.815139105632317
+     ],
+     "ANCHOR": [
+      -3.108668894979479,
+      -1.252577557792766,
+      -0.6271997118580854,
+      -2.278597006245286
+     ],
+     "ANCHOR, retrieval disabled": [
+      -13.686653232375699,
+      16.696389503925754,
+      15.72136950617776,
+      7.210804462312473
+     ]
+    },
+    "MAE_per_run": {
+     "NASA temporal": [
+      [
+       6.13748135511206,
+       2.2866992190569766,
+       2.054737472087605,
+       2.2207490574848294
+      ]
+     ],
+     "CRYSTAL (published)": [
+      [
+       4.9091052896177505,
+       2.1236824848080316,
+       1.9521075380587307,
+       2.1555142062724992
+      ]
+     ],
+     "Hao et al. (published)": [
+      [
+       5.038096197861192,
+       2.4650206769989467,
+       2.10388533820351,
+       2.307874368623387
+      ]
+     ],
+     "Senseiver": [
+      [
+       4.723633253644099,
+       2.390383805283707,
+       2.123325399514673,
+       2.3691960570761754
+      ],
+      [
+       4.813575023684586,
+       2.34061260163838,
+       2.0863236661221203,
+       2.3271029145608115
+      ],
+      [
+       4.7115486332489285,
+       2.3278304978003717,
+       2.071795349600841,
+       2.313569185577438
+      ]
+     ],
+     "CMViT": [
+      [
+       4.3556046621704825,
+       2.2899599507376833,
+       1.9447609034814268,
+       2.1364711977624316
+      ]
+     ],
+     "ANCHOR": [
+      [
+       3.7262707679808753,
+       1.9479385913108056,
+       1.6842281806966035,
+       1.8570819476625524
+      ],
+      [
+       3.730025365514049,
+       1.951818993699029,
+       1.6895829418125536,
+       1.8556408113276586
+      ],
+      [
+       3.723615072419244,
+       1.9500911544297919,
+       1.6859033480376333,
+       1.85431489122748
+      ]
+     ],
+     "ANCHOR, retrieval disabled": [
+      [
+       5.334695350752926,
+       2.495507692507706,
+       2.1544833250808813,
+       2.371546795639532
+      ],
+      [
+       5.705393066407613,
+       3.8727767617699294,
+       3.3782363882156936,
+       3.34652330523367
+      ],
+      [
+       4.989107997886047,
+       2.5794253911335043,
+       2.2075188684237714,
+       2.3855769963089437
+      ]
+     ]
+    }
+   },
+   "snow": {
+    "labels": [
+     "no snow",
+     "snow"
+    ],
+    "n_pixels": [
+     43312553,
+     4619261
+    ],
+    "sum_truth": [
+     285401819.8773829,
+     60827339.17021641
+    ],
+    "MAE": {
+     "NASA temporal": [
+      2.221208204968866,
+      6.284362813962071
+     ],
+     "CRYSTAL (published)": [
+      2.118324376164633,
+      4.930121082932686
+     ],
+     "Hao et al. (published)": [
+      2.326895331018624,
+      4.880545651812304
+     ],
+     "Senseiver": [
+      2.298075169505663,
+      4.692516183367961
+     ],
+     "CMViT": [
+      2.1403603856584468,
+      4.298350320157522
+     ],
+     "ANCHOR": [
+      1.8470674080358986,
+      3.699266557039158
+     ],
+     "ANCHOR, retrieval disabled": [
+      2.7461082139490043,
+      5.437281211461079
+     ]
+    },
+    "rel_bias_pct": {
+     "NASA temporal": [
+      -1.1339757618073543,
+      -32.75273082489863
+     ],
+     "CRYSTAL (published)": [
+      -3.132156154693346,
+      -13.32574764457879
+     ],
+     "Hao et al. (published)": [
+      -1.6521968566209977,
+      -3.7915191982551057
+     ],
+     "Senseiver": [
+      -7.2443212723270705,
+      -7.495474260813611
+     ],
+     "CMViT": [
+      1.5145512019630325,
+      2.6156109136142387
+     ],
+     "ANCHOR": [
+      -1.509798076929817,
+      -3.3232326038767392
+     ],
+     "ANCHOR, retrieval disabled": [
+      11.117424137102594,
+      -13.113455678663634
+     ]
+    },
+    "MAE_per_run": {
+     "NASA temporal": [
+      [
+       2.221208204968866,
+       6.284362813962071
+      ]
+     ],
+     "CRYSTAL (published)": [
+      [
+       2.118324376164633,
+       4.930121082932686
+      ]
+     ],
+     "Hao et al. (published)": [
+      [
+       2.326895331018624,
+       4.880545651812304
+      ]
+     ],
+     "Senseiver": [
+      [
+       2.3300820468651504,
+       4.662191017995574
+      ],
+      [
+       2.2889584001299026,
+       4.765047499025042
+      ],
+      [
+       2.275185061521936,
+       4.650310033083267
+      ]
+     ],
+     "CMViT": [
+      [
+       2.1403603856584468,
+       4.298350320157522
+      ]
+     ],
+     "ANCHOR": [
+      [
+       1.8465020678469894,
+       3.698275183260576
+      ],
+      [
+       1.8485960439434352,
+       3.7021558954817246
+      ],
+      [
+       1.8461041123172712,
+       3.697368592375174
+      ]
+     ],
+     "ANCHOR, retrieval disabled": [
+      [
+       2.3618904704398536,
+       5.374922141565562
+      ],
+      [
+       3.481077792368376,
+       5.882680290215558
+      ],
+      [
+       2.3953563790387844,
+       5.054241202602119
+      ]
+     ]
+    }
+   },
+   "truth_bin_nW": {
+    "labels": [
+     "21.7-31.7",
+     "31.7-41.7",
+     "41.7-51.7",
+     "51.7-61.7",
+     "61.7-71.7",
+     "71.7-81.7",
+     "81.7-91.7",
+     "91.7-101.7",
+     "101.7-111.7",
+     "111.7-121.7",
+     "121.7-131.7",
+     "131.7-141.7",
+     "141.7-151.7",
+     "151.7-161.7",
+     "161.7-171.7",
+     "171.7-181.7",
+     "181.7-inf"
+    ],
+    "n_pixels": [
+     1585746,
+     966235,
+     639225,
+     418995,
+     282425,
+     184874,
+     131877,
+     89210,
+     61489,
+     48385,
+     37061,
+     30432,
+     21077,
+     17783,
+     13901,
+     10497,
+     51426
+    ],
+    "sum_truth": [
+     41680107.90774727,
+     35106668.997665405,
+     29606270.760692596,
+     23606654.287979126,
+     18746943.27589035,
+     14128429.5471344,
+     11390376.582473755,
+     8603410.383972168,
+     6553286.698417664,
+     5631362.38886261,
+     4684792.684616089,
+     4151368.500289917,
+     3088588.929031372,
+     2785312.7378082275,
+     2313327.503845215,
+     1852902.984954834,
+     13227436.74899292
+    ],
+    "MAE": {
+     "NASA temporal": [
+      8.205799066635015,
+      10.365388615593282,
+      12.961564112220858,
+      15.841689035996021,
+      19.427783787845033,
+      23.560798694862985,
+      27.408696526692914,
+      32.094916138642574,
+      37.506203271883244,
+      41.10462801960045,
+      46.9605416198868,
+      53.01616222528128,
+      58.7902494080691,
+      63.813481699298876,
+      69.18720254534638,
+      77.84797562196435,
+      138.74659521771773
+     ],
+     "CRYSTAL (published)": [
+      7.989715638565457,
+      10.168065342218153,
+      12.457592629224331,
+      14.877540791152345,
+      17.80624689007413,
+      21.23494849208164,
+      24.49029105182315,
+      27.839906306547938,
+      31.27666628873149,
+      34.36130066152027,
+      38.12448626359583,
+      41.90839960038286,
+      46.772590759012374,
+      50.09861636014326,
+      54.09576694820092,
+      60.515843572532084,
+      115.7533706381418
+     ],
+     "Hao et al. (published)": [
+      8.32978817623404,
+      10.43443242091956,
+      13.05091229328597,
+      15.988774458591502,
+      19.46706587919549,
+      23.101492502493063,
+      26.419933865336446,
+      29.717879319335964,
+      33.00614851972483,
+      36.574387203771195,
+      39.94434408329228,
+      43.21204660517936,
+      47.32701034728753,
+      50.63169635940991,
+      54.779093944245375,
+      59.142953339447075,
+      114.13405844608556
+     ],
+     "Senseiver": [
+      8.403566514410539,
+      10.86458505468641,
+      13.948699124503753,
+      17.640329785826903,
+      21.644331416753875,
+      25.819864801694887,
+      29.660344331254006,
+      33.62867037934219,
+      37.90113560722797,
+      42.298196502592305,
+      46.837514704402984,
+      50.30218929303692,
+      54.647691309264474,
+      58.70699977396569,
+      63.604695581310445,
+      67.34927890034042,
+      117.52589799934897
+     ],
+     "CMViT": [
+      7.613460221777973,
+      8.996320727044129,
+      10.652459896484423,
+      12.67656311173361,
+      15.198037945881685,
+      17.999068009814287,
+      20.537641575263834,
+      23.176878143904283,
+      25.92673257715996,
+      29.458564558381,
+      32.4729237784834,
+      35.31467448192189,
+      38.29081841020095,
+      40.738891663691035,
+      42.98670844408807,
+      47.74844694123946,
+      86.977964413568
+     ],
+     "ANCHOR": [
+      6.993560390116059,
+      8.794527698403583,
+      10.799614742261511,
+      13.062127463575202,
+      15.759504996579281,
+      18.64301959073629,
+      21.117228628818435,
+      23.964960124087042,
+      26.69468743885373,
+      29.97864369950882,
+      33.101301032237274,
+      36.322856102215795,
+      39.347024144434215,
+      41.75369844279514,
+      44.089640728430226,
+      48.4719899506345,
+      91.11118655830715
+     ],
+     "ANCHOR, retrieval disabled": [
+      7.332268508179406,
+      9.245547690950486,
+      11.711060176140057,
+      14.594883353408486,
+      18.126206629027596,
+      22.171304891530152,
+      25.92333771068138,
+      30.545386606318772,
+      35.18044478555931,
+      39.496773015091556,
+      45.01814344161034,
+      50.53362855623886,
+      55.79934346049765,
+      60.965863324187715,
+      65.78008756774096,
+      73.74078783956095,
+      134.18953123113238
+     ]
+    },
+    "rel_bias_pct": {
+     "NASA temporal": [
+      2.126431232396925,
+      -5.420270913188575,
+      -10.512056911559597,
+      -14.322723369465496,
+      -17.922050138996138,
+      -20.59628438483741,
+      -21.864777473664354,
+      -25.030646654068732,
+      -27.675484012543027,
+      -27.67813040816416,
+      -29.980873665271996,
+      -32.81510471987737,
+      -34.13555973827978,
+      -35.399960494567416,
+      -36.075769580162614,
+      -39.41706383566441,
+      -52.20237218791602
+     ],
+     "CRYSTAL (published)": [
+      1.4636823019109038,
+      -5.121826561825967,
+      -9.000810606274282,
+      -11.855381574003298,
+      -14.468112678488879,
+      -16.800105925323273,
+      -17.72662278887602,
+      -20.298896575640182,
+      -20.590317045725943,
+      -21.697477680811254,
+      -23.573268104760146,
+      -25.09938906161211,
+      -26.37251403949613,
+      -27.163889075786127,
+      -27.884776071327554,
+      -30.115899128837082,
+      -43.452098549250856
+     ],
+     "Hao et al. (published)": [
+      4.289003914339019,
+      -4.27276211595708,
+      -9.490758361384623,
+      -13.15325657679772,
+      -16.118498392359086,
+      -18.879148473287735,
+      -19.7720630651976,
+      -21.958845717914866,
+      -21.78677425451238,
+      -23.11713268564448,
+      -24.853058612908274,
+      -25.4013806736364,
+      -26.687352600948365,
+      -27.49917647185713,
+      -27.371338763064642,
+      -29.54825955076552,
+      -42.65217723360356
+     ],
+     "Senseiver": [
+      -0.4188867861896776,
+      -8.505888146738338,
+      -13.446549077295673,
+      -16.740364358681777,
+      -18.984352945854287,
+      -21.551673453252434,
+      -22.08921945382804,
+      -23.901123391694767,
+      -23.69542930687759,
+      -24.352337531298947,
+      -26.449047300934254,
+      -26.162445603587496,
+      -25.94996682864981,
+      -28.742777681776534,
+      -27.42883440736927,
+      -28.427211099218837,
+      -38.2508208748838
+     ],
+     "CMViT": [
+      10.295437884048601,
+      3.000380244921495,
+      -1.755931804740172,
+      -4.8244892031421625,
+      -7.7716318987737045,
+      -9.810778635900089,
+      -10.615004761865254,
+      -12.883136023023187,
+      -12.909856851821836,
+      -13.852655810469132,
+      -15.563459721946728,
+      -16.444151905672527,
+      -16.125514022951265,
+      -17.40808045446089,
+      -17.54305055411891,
+      -18.10043203668799,
+      -27.160605496388186
+     ],
+     "ANCHOR": [
+      4.032969234713617,
+      -2.1408775474202453,
+      -6.156093315166362,
+      -8.666689840421725,
+      -11.079867311880124,
+      -13.100839848780849,
+      -13.683070132187419,
+      -15.79013821078815,
+      -15.899811850827797,
+      -16.810191285484755,
+      -18.52428671136382,
+      -19.0880284478599,
+      -19.095025395452918,
+      -20.106447720952946,
+      -20.148130009213613,
+      -21.572785692005287,
+      -31.541275945715483
+     ],
+     "ANCHOR, retrieval disabled": [
+      3.588779216570101,
+      -5.650917268170967,
+      -11.746570777382752,
+      -15.98499636645881,
+      -19.835100530469358,
+      -23.041203689141764,
+      -24.8563403417772,
+      -27.859935417441218,
+      -29.897380382816966,
+      -30.825931672395722,
+      -33.1954690735264,
+      -35.02724250891236,
+      -36.30275565525275,
+      -37.41852520141803,
+      -38.451530447590265,
+      -40.90637188072687,
+      -51.90127188779948
+     ]
+    },
+    "MAE_per_run": {
+     "NASA temporal": [
+      [
+       8.205799066635015,
+       10.365388615593282,
+       12.961564112220858,
+       15.841689035996021,
+       19.427783787845033,
+       23.560798694862985,
+       27.408696526692914,
+       32.094916138642574,
+       37.506203271883244,
+       41.10462801960045,
+       46.9605416198868,
+       53.01616222528128,
+       58.7902494080691,
+       63.813481699298876,
+       69.18720254534638,
+       77.84797562196435,
+       138.74659521771773
+      ]
+     ],
+     "CRYSTAL (published)": [
+      [
+       7.989715638565457,
+       10.168065342218153,
+       12.457592629224331,
+       14.877540791152345,
+       17.80624689007413,
+       21.23494849208164,
+       24.49029105182315,
+       27.839906306547938,
+       31.27666628873149,
+       34.36130066152027,
+       38.12448626359583,
+       41.90839960038286,
+       46.772590759012374,
+       50.09861636014326,
+       54.09576694820092,
+       60.515843572532084,
+       115.7533706381418
+      ]
+     ],
+     "Hao et al. (published)": [
+      [
+       8.32978817623404,
+       10.43443242091956,
+       13.05091229328597,
+       15.988774458591502,
+       19.46706587919549,
+       23.101492502493063,
+       26.419933865336446,
+       29.717879319335964,
+       33.00614851972483,
+       36.574387203771195,
+       39.94434408329228,
+       43.21204660517936,
+       47.32701034728753,
+       50.63169635940991,
+       54.779093944245375,
+       59.142953339447075,
+       114.13405844608556
+      ]
+     ],
+     "Senseiver": [
+      [
+       8.418402498461363,
+       10.850525234597875,
+       13.944871440195097,
+       17.674255146795595,
+       21.703112105724294,
+       26.01609150926086,
+       30.043215434036732,
+       34.47221796589306,
+       38.827937246603916,
+       43.30680142899024,
+       47.97188023795248,
+       51.54135420118957,
+       56.07210821807936,
+       60.249429009323116,
+       64.97104646559971,
+       69.27651403740586,
+       120.72391133365632
+      ],
+      [
+       8.431234620668151,
+       10.962015768423836,
+       14.024648024788362,
+       17.72458503307883,
+       21.79544682702143,
+       26.045478495383453,
+       29.969688573594542,
+       33.86648056880901,
+       38.07467298988641,
+       42.80433909694272,
+       46.93981565305526,
+       50.66160656340551,
+       55.005651131666106,
+       58.657813224455694,
+       63.318355301534275,
+       66.72141494903552,
+       117.61834374059389
+      ],
+      [
+       8.361062424102101,
+       10.781214161037525,
+       13.8765779085278,
+       17.522149177606277,
+       21.434435317515906,
+       25.39802440044035,
+       28.96812898613074,
+       32.54731260332448,
+       36.800796585193595,
+       40.783448981843954,
+       45.60084822220121,
+       48.70360711451569,
+       52.86531457804794,
+       57.21375708811826,
+       62.52468497679736,
+       66.04990771457992,
+       114.23543892379672
+      ]
+     ],
+     "CMViT": [
+      [
+       7.613460221777973,
+       8.996320727044129,
+       10.652459896484423,
+       12.67656311173361,
+       15.198037945881685,
+       17.999068009814287,
+       20.537641575263834,
+       23.176878143904283,
+       25.92673257715996,
+       29.458564558381,
+       32.4729237784834,
+       35.31467448192189,
+       38.29081841020095,
+       40.738891663691035,
+       42.98670844408807,
+       47.74844694123946,
+       86.977964413568
+      ]
+     ],
+     "ANCHOR": [
+      [
+       6.996860884484012,
+       8.766502171515212,
+       10.754273706065918,
+       13.00189125503304,
+       15.688663018235191,
+       18.544766804543066,
+       21.048863616641935,
+       23.91787953892573,
+       26.664498060573827,
+       29.98014589945147,
+       33.187077238396256,
+       36.44707591479133,
+       39.3913133618682,
+       41.85406536150453,
+       43.958861363327735,
+       48.15288305205369,
+       90.96686510260305
+      ],
+      [
+       7.019106015367761,
+       8.842321908776546,
+       10.841458444254991,
+       13.068733805445541,
+       15.726119537674938,
+       18.608905941951754,
+       21.047908584964734,
+       23.950826921950487,
+       26.653376035996313,
+       29.96560154507152,
+       33.08501603306731,
+       36.39698140713319,
+       39.27448137479426,
+       41.63260321881783,
+       43.83083173112298,
+       48.25216571460443,
+       91.58367359030414
+      ],
+      [
+       6.964714270496406,
+       8.774759014918986,
+       10.80311207646362,
+       13.115757330247023,
+       15.863732433827712,
+       18.77538602571405,
+       21.25491368484863,
+       24.026173911384905,
+       26.766188219991058,
+       29.990183654003452,
+       33.03180982524824,
+       36.124510984722875,
+       39.375277696640175,
+       41.774426748063064,
+       44.479229090839965,
+       49.01092108524537,
+       90.78302098201425
+      ]
+     ],
+     "ANCHOR, retrieval disabled": [
+      [
+       6.5450083969321735,
+       9.303380804354608,
+       12.739840298815679,
+       16.599692902964573,
+       21.044119583187964,
+       25.97093013446974,
+       30.45461624727929,
+       35.99635434661154,
+       41.35899151120087,
+       46.179970664136405,
+       52.504623360475726,
+       58.61988590449314,
+       64.2710453526777,
+       70.04468176468535,
+       75.1780488491916,
+       83.48375118315941,
+       146.42104899891152
+      ],
+      [
+       8.875418333681674,
+       9.913469875839379,
+       11.286151680838373,
+       12.996393031023214,
+       15.469033288210275,
+       18.54784716170318,
+       21.570672812610063,
+       25.251163422431983,
+       29.20859466293661,
+       33.04325497138349,
+       37.616068347196915,
+       42.533464157587595,
+       47.408213233757714,
+       52.047880725450874,
+       56.48233984851227,
+       64.21754799995739,
+       123.15245435505204
+      ],
+      [
+       6.576378793924369,
+       8.519792392657472,
+       11.107188548766116,
+       14.188564126237676,
+       17.865467015684544,
+       21.995137378417535,
+       25.74472407215478,
+       30.388642049912793,
+       34.97374818254047,
+       39.267093409754786,
+       44.93373861715838,
+       50.44753560663586,
+       55.71877179505754,
+       60.805027482426894,
+       65.67987400551904,
+       73.52106433556604,
+       132.99509033943352
+      ]
+     ]
+    }
+   },
+   "nasa_bin_nW": {
+    "labels": [
+     "0-1",
+     "1-2",
+     "2-5",
+     "5-10",
+     "10-20",
+     "20-30",
+     "30-50",
+     "50-75",
+     "75-100",
+     "100-150",
+     "150-inf"
+    ],
+    "n_pixels": [
+     21532372,
+     9537197,
+     5929897,
+     2765651,
+     3119660,
+     1908256,
+     1916811,
+     807493,
+     245780,
+     131254,
+     37443
+    ],
+    "sum_truth": [
+     15458602.395334445,
+     15099624.85272631,
+     20314832.814514823,
+     21931250.803139187,
+     49037375.502178706,
+     49993196.48498392,
+     77855106.10980707,
+     50995471.339010715,
+     22016327.72628808,
+     16209692.787725925,
+     7317678.239972115
+    ],
+    "MAE": {
+     "NASA temporal": [
+      0.32983083755800835,
+      0.6715642699488206,
+      1.491183841588864,
+      3.304945874104465,
+      5.86726946431583,
+      9.290068630958391,
+      13.713752166446556,
+      20.251805336084423,
+      28.57941651413658,
+      39.946869847045264,
+      74.95454736796754
+     ],
+     "CRYSTAL (published)": [
+      0.2884217390362605,
+      0.5812434598369853,
+      1.3680688040517752,
+      3.1396573829346766,
+      5.490358145463915,
+      8.5532355147673,
+      12.465698706138866,
+      18.29099781994871,
+      26.191704790483936,
+      36.77165427110148,
+      69.33560130179917
+     ],
+     "Hao et al. (published)": [
+      0.27161795388678156,
+      0.6199913021327709,
+      1.57210280895465,
+      3.6703604955814395,
+      6.303160163304862,
+      9.322188575320698,
+      13.005868706108226,
+      19.02340129459783,
+      27.26966651261716,
+      38.03152728654572,
+      70.91756547433687
+     ],
+     "Senseiver": [
+      0.2502662938354822,
+      0.5149580751560331,
+      1.2975677072088239,
+      3.2755124790639463,
+      5.8313889545234,
+      9.285862590618814,
+      13.579591926952459,
+      20.458061170254016,
+      29.70006341930146,
+      43.47561387015352,
+      71.86851375297461
+     ],
+     "CMViT": [
+      0.46656216059779726,
+      0.619493527795588,
+      1.2985535005397095,
+      3.1210443640717522,
+      5.362881031024168,
+      8.189102571078868,
+      11.594982774717232,
+      16.485162522829064,
+      23.563790210453156,
+      33.02164939183821,
+      60.17678873803159
+     ],
+     "ANCHOR": [
+      0.19232100621918388,
+      0.4020387329564061,
+      1.084242530641059,
+      2.750825306113738,
+      4.801692440233425,
+      7.568528984148326,
+      11.001420383325673,
+      15.880547672162196,
+      22.697651661068353,
+      31.253943461687044,
+      55.07347471076059
+     ],
+     "ANCHOR, retrieval disabled": [
+      1.0086376255869718,
+      1.320804841700228,
+      1.981101853441892,
+      3.507512530973312,
+      5.7346605685128855,
+      8.759220887302225,
+      12.777743190943475,
+      18.789680686744216,
+      26.855398024167105,
+      37.64184451840696,
+      66.30112086741646
+     ]
+    },
+    "rel_bias_pct": {
+     "NASA temporal": [
+      -11.726709811038598,
+      -11.941861166864426,
+      -11.448494037777172,
+      -8.962514884972366,
+      -7.176369202392155,
+      -6.018088621785987,
+      -5.395970886937234,
+      -5.1768075128242845,
+      -4.653968214695669,
+      -4.192643235947848,
+      -2.4426421019164057
+     ],
+     "CRYSTAL (published)": [
+      -7.237965715346937,
+      -4.172790361049729,
+      -7.8384408347209815,
+      -8.76462969858241,
+      -5.087606783433802,
+      -4.8787446720268655,
+      -3.163930375926148,
+      -3.8391094281104214,
+      -3.920001986013558,
+      -4.491612565968328,
+      -11.415719825984914
+     ],
+     "Hao et al. (published)": [
+      3.549294885876205,
+      5.030527882762507,
+      5.408308277199428,
+      4.455559739123701,
+      5.1570625798641085,
+      1.5850857229086692,
+      -3.7116671764713636,
+      -8.623318996246272,
+      -11.25855101847256,
+      -14.210454050459054,
+      -22.65335007312352
+     ],
+     "Senseiver": [
+      7.387198245724915,
+      -2.0170363500919843,
+      -9.031872458781654,
+      -9.312133425747268,
+      -4.1603424774792215,
+      -3.7447008742591508,
+      -8.21659635898275,
+      -12.028223227363831,
+      -12.54772044181633,
+      -12.239033009345215,
+      -13.740336026089642
+     ],
+     "CMViT": [
+      -33.32913020271472,
+      -14.777362602990582,
+      -0.4144326463619477,
+      5.5460369546799955,
+      7.141443973999303,
+      6.090958667104399,
+      4.601460703063608,
+      2.6161431125500743,
+      1.78634662016736,
+      1.6907450854123176,
+      0.4646625416787715
+     ],
+     "ANCHOR": [
+      -2.5339442931477483,
+      -2.8283772508515663,
+      -3.622579170239508,
+      -4.037471834209941,
+      -1.7507537938432076,
+      -1.126682952575741,
+      -1.0354001202166108,
+      -1.0714490269110437,
+      -1.7554554301954386,
+      -2.5128320963108535,
+      -4.4023442908084585
+     ],
+     "ANCHOR, retrieval disabled": [
+      134.98297200943094,
+      70.64288399412531,
+      33.32146115169953,
+      10.338210485177294,
+      2.2027148526339073,
+      -2.6599129112489486,
+      -6.187450066374002,
+      -9.525331312503537,
+      -12.930834140031982,
+      -15.663584720242895,
+      -20.590624187308475
+     ]
+    },
+    "MAE_per_run": {
+     "NASA temporal": [
+      [
+       0.32983083755800835,
+       0.6715642699488206,
+       1.491183841588864,
+       3.304945874104465,
+       5.86726946431583,
+       9.290068630958391,
+       13.713752166446556,
+       20.251805336084423,
+       28.57941651413658,
+       39.946869847045264,
+       74.95454736796754
+      ]
+     ],
+     "CRYSTAL (published)": [
+      [
+       0.2884217390362605,
+       0.5812434598369853,
+       1.3680688040517752,
+       3.1396573829346766,
+       5.490358145463915,
+       8.5532355147673,
+       12.465698706138866,
+       18.29099781994871,
+       26.191704790483936,
+       36.77165427110148,
+       69.33560130179917
+      ]
+     ],
+     "Hao et al. (published)": [
+      [
+       0.27161795388678156,
+       0.6199913021327709,
+       1.57210280895465,
+       3.6703604955814395,
+       6.303160163304862,
+       9.322188575320698,
+       13.005868706108226,
+       19.02340129459783,
+       27.26966651261716,
+       38.03152728654572,
+       70.91756547433687
+      ]
+     ],
+     "Senseiver": [
+      [
+       0.25035723935593274,
+       0.5188611664605091,
+       1.3083389219786608,
+       3.3250346556704686,
+       5.942480006079981,
+       9.417854495587587,
+       13.592025153315863,
+       20.57930413948255,
+       30.043826970473308,
+       44.762516854120044,
+       72.739881566166
+      ],
+      [
+       0.24928884259322018,
+       0.5099914617044407,
+       1.290568995095138,
+       3.268790307821403,
+       5.784942859427936,
+       9.257635826406732,
+       13.658001980680627,
+       20.419499775193618,
+       29.702863378413564,
+       44.27983565421985,
+       72.9910994821598
+      ],
+      [
+       0.2511527995572936,
+       0.5160215973031494,
+       1.293795204552673,
+       3.2327124736999666,
+       5.766743998062284,
+       9.182097449862129,
+       13.488748646860882,
+       20.375379596085885,
+       29.353499909017508,
+       41.38448910212069,
+       69.87456021059802
+      ]
+     ],
+     "CMViT": [
+      [
+       0.46656216059779726,
+       0.619493527795588,
+       1.2985535005397095,
+       3.1210443640717522,
+       5.362881031024168,
+       8.189102571078868,
+       11.594982774717232,
+       16.485162522829064,
+       23.563790210453156,
+       33.02164939183821,
+       60.17678873803159
+      ]
+     ],
+     "ANCHOR": [
+      [
+       0.1920914836268774,
+       0.4015332231513349,
+       1.0862651633404994,
+       2.7554963318607646,
+       4.804134572283686,
+       7.574056859053916,
+       11.001761985701219,
+       15.861658217057368,
+       22.64019034471569,
+       31.035576079897968,
+       54.93995626457379
+      ],
+      [
+       0.19185975751252796,
+       0.4012323664789976,
+       1.0807645754837638,
+       2.750855719641927,
+       4.805539186109503,
+       7.5762796749266075,
+       11.02155280217761,
+       15.929479980684642,
+       22.73416686170085,
+       31.342504582302713,
+       54.86584450499871
+      ],
+      [
+       0.19301177751814624,
+       0.4033506092388857,
+       1.0856978530989136,
+       2.746123866838524,
+       4.795403562307087,
+       7.555250418464455,
+       10.98094636209819,
+       15.850504818744584,
+       22.718597776788528,
+       31.383749722860443,
+       55.41462336270928
+      ]
+     ],
+     "ANCHOR, retrieval disabled": [
+      [
+       0.654441612930262,
+       0.9044066092677027,
+       1.5198331474361413,
+       2.981139697904981,
+       5.17556550165652,
+       8.340447678172247,
+       12.71276485906771,
+       19.454284048333715,
+       28.599344004927218,
+       40.76562153377016,
+       70.36206419364837
+      ],
+      [
+       1.6465717974338243,
+       2.0339041103217355,
+       2.729055807213382,
+       4.360809559648557,
+       6.754679849701817,
+       9.782526266044762,
+       13.635766358304721,
+       19.119869095936945,
+       26.28404650444786,
+       35.8954595690035,
+       63.1475100995218
+      ],
+      [
+       0.724899466396829,
+       1.024103805511246,
+       1.6944166056761532,
+       3.1805883353663975,
+       5.2737363541803175,
+       8.154688717689668,
+       11.984698355457992,
+       17.794888915961984,
+       25.682803563126246,
+       36.26445245244722,
+       65.39378830907921
+      ]
+     ]
+    }
+   }
+  },
+  "pooled_MAE_all_identical_pixels": {
+   "NASA temporal": 2.612780525224547,
+   "CRYSTAL (published)": 2.3893014534643604,
+   "Hao et al. (published)": 2.572994452874521,
+   "Senseiver": 2.5288310510163585,
+   "CMViT": 2.3483291210537707,
+   "ANCHOR": 2.025566625553278,
+   "ANCHOR, retrieval disabled": 3.00546060296995
+  }
+ }
+}

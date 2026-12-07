@@ -1,0 +1,38 @@
+{
+ "model": "variants/no_prior_features",
+ "config": "configs/variants/no_prior_features.yaml",
+ "original_run": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr32lin_simple_nofp__attention_seed<k>",
+ "fp_standardiser_source": "dual-encoder-senseiver-ntl/data/prior_feat_std_strict.json",
+ "seeds": {
+  "0": {
+   "epoch": 194,
+   "source": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr32lin_simple_nofp__attention_seed0/version_0/checkpoints/best-epoch=194.ckpt",
+   "clean": "seed0.pt",
+   "clean_sha256": "12239fd67fe38aff850ef6f11af13bafb01db23a576ffc96027680554ea6049a",
+   "legacy": "legacy/seed0.ckpt",
+   "legacy_sha256": "8dadba473c7fed5f739e23a11f32be8c78db4fbf4a50ef7a8fba205afb6841a2",
+   "n_params": 263275,
+   "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+  },
+  "1": {
+   "epoch": 186,
+   "source": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr32lin_simple_nofp__attention_seed1/version_0/checkpoints/best-epoch=186.ckpt",
+   "clean": "seed1.pt",
+   "clean_sha256": "4212678f1cf232d6d8029a4df3ede5ed819e308e7d68063352695805e16867fb",
+   "legacy": "legacy/seed1.ckpt",
+   "legacy_sha256": "4bb391ccca4cc31649450ba4c86fe2907fdbb550f7424ceb79d337c4080ee1e3",
+   "n_params": 263275,
+   "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+  },
+  "2": {
+   "epoch": 196,
+   "source": "fusion-prior-ablation-ntl/runs_osc/p30_ep200_retr32lin_simple_nofp__attention_seed2/version_0/checkpoints/best-epoch=196.ckpt",
+   "clean": "seed2.pt",
+   "clean_sha256": "1e230d0219e42d569426b17b3fc3fe97c8825c11b510f04dc35912cde82c94c1",
+   "legacy": "legacy/seed2.ckpt",
+   "legacy_sha256": "3b728aea0b7001ec76702a01dcb3e9286e6ad3031dd23389126d26bd95a1810f",
+   "n_params": 263275,
+   "sanitized_for_public": "public release: paths, host names and user names replaced by placeholders (CHANGELOG.md)"
+  }
+ }
+}

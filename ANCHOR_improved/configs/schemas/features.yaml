@@ -1,0 +1,168 @@
+# Feature manifest: every channel E2 or the query may consume. `source` names the builder.
+# Groups expand recursively (anchor_improved/data/features.py: expand).
+channels:
+  # prior history (dynamic, strictly < t)
+  p30:            {kind: dynamic, source: anchor-ntl strict prior bank, unit: normalised log radiance}
+  p_std30:        {kind: dynamic, source: anchor-ntl strict prior bank (sd of the same window)}
+  p30_mad:        {kind: dynamic, source: scripts/make_p30_asof.py, unit: normalised log radiance}
+  p30_age:        {kind: dynamic, source: scripts/make_p30_asof.py, unit: log1p(days)}
+  p30_span:       {kind: dynamic, source: scripts/make_p30_asof.py, unit: log1p(days)}
+  p30_count:      {kind: dynamic, source: scripts/make_p30_asof.py, unit: count / 30}
+  p30_qfrac:      {kind: dynamic, source: scripts/make_p30_asof.py, unit: fraction}
+  # auxiliary anchor priors (scripts/build_aux_priors.py -> cache/priors; out-of-fold, normalised log radiance)
+  aux_aef:        {kind: prior, source: scripts/build_aux_priors.py (AlphaEarth -> train climatology, OOF)}
+  aux_osmpop:     {kind: prior, source: scripts/build_aux_priors.py (OSM + GHSL -> train climatology, OOF)}
+  aux_all:        {kind: prior, source: scripts/build_aux_priors.py (AlphaEarth + OSM + GHSL, OOF)}
+  aux_all_wx:     {kind: prior, source: scripts/build_aux_priors.py (aux_all x ERA5 / lunar / season, per night)}
+  # CMViT's shipped 30-observation composite (Last_30, linear mean of last 30 MQF=0 obs < t), per night
+  last30:         {kind: prior, source: scripts/build_last30_prior.py (shipped Last_30_Clear_Average), unit: normalised log radiance}
+  # OSM land use (area fraction of the native NTL cell; within-class union; multi-label)
+  lu_residential: {kind: static, source: scripts/build_osm_features.py, tags: "landuse=residential"}
+  lu_industrial:  {kind: static, source: scripts/build_osm_features.py, tags: "landuse=industrial"}
+  lu_commercial:  {kind: static, source: scripts/build_osm_features.py, tags: "landuse=commercial"}
+  lu_retail:      {kind: static, source: scripts/build_osm_features.py, tags: "landuse=retail"}
+  lu_railway:     {kind: static, source: scripts/build_osm_features.py, tags: "landuse=railway"}
+  lu_farmland:    {kind: static, source: scripts/build_osm_features.py, tags: "landuse=farmland"}
+  lu_vegetated:   {kind: static, source: scripts/build_osm_features.py, tags: "landuse=forest | natural=wood | landuse=meadow | landuse=grass (union)"}
+  lu_greenhouse:  {kind: static, source: scripts/build_osm_features.py, tags: "landuse=greenhouse_horticulture"}
+  lu_farmyard:    {kind: static, source: scripts/build_osm_features.py, tags: "landuse=farmyard"}
+  lu_construction: {kind: static, source: scripts/build_osm_features.py, tags: "landuse=construction"}
+  lu_quarry:      {kind: static, source: scripts/build_osm_features.py, tags: "landuse=quarry"}
+  lu_recreation:  {kind: static, source: scripts/build_osm_features.py, tags: "landuse=recreation_ground | leisure=stadium"}
+  water_frac:     {kind: static, source: scripts/build_osm_features.py, tags: "natural=water"}
+  # OSM roads (km of clipped centreline per km2 of cell)
+  road_major:     {kind: static, source: scripts/build_osm_features.py, tags: "highway=motorway,trunk,primary (+_link)", unit: km/km2}
+  road_secondary: {kind: static, source: scripts/build_osm_features.py, tags: "highway=secondary,tertiary (+_link)", unit: km/km2}
+  road_local:     {kind: static, source: scripts/build_osm_features.py, tags: "highway=residential,living_street,unclassified", unit: km/km2}
+  road_service:   {kind: static, source: scripts/build_osm_features.py, tags: "highway=service", unit: km/km2}
+  road_track:     {kind: static, source: scripts/build_osm_features.py, tags: "highway=track", unit: km/km2}
+  road_lit_yes:   {kind: static, source: scripts/build_osm_features.py, tags: "highway=* & lit=yes", unit: km/km2}
+  road_lit_no:    {kind: static, source: scripts/build_osm_features.py, tags: "highway=* & lit=no", unit: km/km2}
+  road_lit_known_frac: {kind: static, source: scripts/build_osm_features.py, tags: "lit-tagged length / highway length"}
+  street_lamp_density: {kind: static, source: scripts/build_osm_features.py, tags: "highway=street_lamp", unit: log1p(count/km2)}
+  building_cover: {kind: static, source: scripts/build_osm_features.py, tags: "building=* (union)"}
+  building_indcom_cover: {kind: static, source: scripts/build_osm_features.py, tags: "building=industrial,warehouse,commercial,retail,office (union)"}
+  parking_cover:  {kind: static, source: scripts/build_osm_features.py, tags: "amenity=parking (areas)"}
+  retail_poi_density: {kind: static, source: scripts/build_osm_features.py, tags: "shop=mall,supermarket", unit: log1p(count/km2)}
+  fuel_density:   {kind: static, source: scripts/build_osm_features.py, tags: "amenity=fuel", unit: log1p(count/km2)}
+  facility_density: {kind: static, source: scripts/build_osm_features.py, tags: "amenity=hospital,school,university | man_made=works | power=plant,substation | aeroway=aerodrome", unit: log1p(count/km2)}
+  osm_tag_coverage: {kind: static, source: scripts/build_osm_features.py, tags: "fraction of cell covered by ANY mapped landuse/natural/building polygon (proxy, not completeness)"}
+  # population (GHSL GHS-POP E2020 R2023A, 3 arc-second, count-conserving area weights)
+  pop_density:    {kind: static, source: scripts/build_population.py, unit: log1p(people/km2)}
+  # multiscale context (disc mean over the given radius on the same grid)
+  road_major_2km: {kind: static, source: scripts/build_osm_features.py, unit: km/km2, radius_km: 2}
+  road_local_2km: {kind: static, source: scripts/build_osm_features.py, unit: km/km2, radius_km: 2}
+  building_cover_2km: {kind: static, source: scripts/build_osm_features.py, radius_km: 2}
+  pop_density_1km: {kind: static, source: scripts/build_population.py, unit: log1p(people/km2), radius_km: 1}
+  pop_density_2km: {kind: static, source: scripts/build_population.py, unit: log1p(people/km2), radius_km: 2}
+  # Google / DeepMind AlphaEarth annual embedding (2023), mean over valid 10 m pixels per cell
+  aef_norm:       {kind: static, source: scripts/build_google_embeddings.py, unit: L2 norm of the cell-mean vector}
+  aef_pc00: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc01: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc02: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc03: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc04: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc05: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc06: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc07: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc08: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc09: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc10: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc11: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc12: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc13: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc14: {kind: static, source: scripts/build_google_embeddings.py}
+  aef_pc15: {kind: static, source: scripts/build_google_embeddings.py}
+  aef00: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A00 cell mean}
+  aef01: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A01 cell mean}
+  aef02: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A02 cell mean}
+  aef03: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A03 cell mean}
+  aef04: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A04 cell mean}
+  aef05: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A05 cell mean}
+  aef06: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A06 cell mean}
+  aef07: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A07 cell mean}
+  aef08: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A08 cell mean}
+  aef09: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A09 cell mean}
+  aef10: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A10 cell mean}
+  aef11: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A11 cell mean}
+  aef12: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A12 cell mean}
+  aef13: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A13 cell mean}
+  aef14: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A14 cell mean}
+  aef15: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A15 cell mean}
+  aef16: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A16 cell mean}
+  aef17: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A17 cell mean}
+  aef18: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A18 cell mean}
+  aef19: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A19 cell mean}
+  aef20: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A20 cell mean}
+  aef21: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A21 cell mean}
+  aef22: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A22 cell mean}
+  aef23: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A23 cell mean}
+  aef24: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A24 cell mean}
+  aef25: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A25 cell mean}
+  aef26: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A26 cell mean}
+  aef27: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A27 cell mean}
+  aef28: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A28 cell mean}
+  aef29: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A29 cell mean}
+  aef30: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A30 cell mean}
+  aef31: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A31 cell mean}
+  aef32: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A32 cell mean}
+  aef33: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A33 cell mean}
+  aef34: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A34 cell mean}
+  aef35: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A35 cell mean}
+  aef36: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A36 cell mean}
+  aef37: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A37 cell mean}
+  aef38: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A38 cell mean}
+  aef39: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A39 cell mean}
+  aef40: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A40 cell mean}
+  aef41: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A41 cell mean}
+  aef42: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A42 cell mean}
+  aef43: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A43 cell mean}
+  aef44: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A44 cell mean}
+  aef45: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A45 cell mean}
+  aef46: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A46 cell mean}
+  aef47: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A47 cell mean}
+  aef48: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A48 cell mean}
+  aef49: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A49 cell mean}
+  aef50: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A50 cell mean}
+  aef51: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A51 cell mean}
+  aef52: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A52 cell mean}
+  aef53: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A53 cell mean}
+  aef54: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A54 cell mean}
+  aef55: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A55 cell mean}
+  aef56: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A56 cell mean}
+  aef57: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A57 cell mean}
+  aef58: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A58 cell mean}
+  aef59: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A59 cell mean}
+  aef60: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A60 cell mean}
+  aef61: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A61 cell mean}
+  aef62: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A62 cell mean}
+  aef63: {kind: static, source: scripts/build_google_embeddings.py, unit: raw AlphaEarth band A63 cell mean}
+  # weather / QA covariates (query-level)
+  snow_flag:      {kind: qa, source: VIIRS VNP46A2 QF snow bit (anchor-ntl qf_columbus.npz)}
+  snow_tile_frac: {kind: qa, source: VIIRS VNP46A2 QF snow bit, tile mean}
+  lunar:          {kind: qa, source: VNP46A2 lunar irradiance (tile mean), log1p}
+  moon_down:      {kind: qa, source: lunar irradiance <= 0.5 nW}
+  snow_depth:     {kind: weather, source: scripts/build_weather.py (ERA5-Land snow_depth, m, at overpass hour)}
+  snowfall_24h:   {kind: weather, source: scripts/build_weather.py (ERA5-Land snowfall, cm, 24 h ending at overpass)}
+  precip_6h:      {kind: weather, source: scripts/build_weather.py (ERA5-Land precipitation, mm, 6 h ending at overpass)}
+  precip_24h:     {kind: weather, source: scripts/build_weather.py (ERA5-Land precipitation, mm, 24 h ending at overpass)}
+  t2m:            {kind: weather, source: scripts/build_weather.py (ERA5-Land 2 m temperature, C, overpass hour)}
+  d2m:            {kind: weather, source: scripts/build_weather.py (ERA5-Land 2 m dew point, C, overpass hour)}
+  rh:             {kind: weather, source: scripts/build_weather.py (relative humidity from t2m/d2m, percent)}
+groups:
+  prior_core: [p30, p30_mad, p30_age]
+  prior_rel: [p30_span, p30_count, p30_qfrac]
+  landuse: [lu_residential, lu_industrial, lu_commercial, lu_retail, lu_railway, lu_farmland, lu_vegetated]
+  roads: [road_major, road_secondary, road_local, road_service, road_lit_yes]
+  buildings: [building_cover, building_indcom_cover]
+  population: [pop_density]
+  osm_quality: [osm_tag_coverage]
+  core19: [prior_core, landuse, roads, buildings, population, osm_quality]
+  osm_extra: [road_track, road_lit_no, road_lit_known_frac, street_lamp_density, parking_cover, retail_poi_density, fuel_density, facility_density, water_frac, lu_recreation, lu_construction, lu_quarry, lu_greenhouse, lu_farmyard]
+  multiscale: [road_major_2km, road_local_2km, building_cover_2km, pop_density_1km, pop_density_2km]
+  google_pca16: [aef_pc00, aef_pc01, aef_pc02, aef_pc03, aef_pc04, aef_pc05, aef_pc06, aef_pc07, aef_pc08, aef_pc09, aef_pc10, aef_pc11, aef_pc12, aef_pc13, aef_pc14, aef_pc15]
+  qa_snow: [snow_flag, snow_tile_frac, lunar, moon_down]
+  era5_snow: [snow_depth, snowfall_24h]
+  era5_precip: [precip_6h, precip_24h]
+  era5_thermal: [t2m, d2m, rh]
+  google64: [aef00, aef01, aef02, aef03, aef04, aef05, aef06, aef07, aef08, aef09, aef10, aef11, aef12, aef13, aef14, aef15, aef16, aef17, aef18, aef19, aef20, aef21, aef22, aef23, aef24, aef25, aef26, aef27, aef28, aef29, aef30, aef31, aef32, aef33, aef34, aef35, aef36, aef37, aef38, aef39, aef40, aef41, aef42, aef43, aef44, aef45, aef46, aef47, aef48, aef49, aef50, aef51, aef52, aef53, aef54, aef55, aef56, aef57, aef58, aef59, aef60, aef61, aef62, aef63]

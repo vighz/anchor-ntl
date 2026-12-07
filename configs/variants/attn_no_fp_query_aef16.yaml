@@ -1,0 +1,7 @@
+# configs/variants/attn_no_fp_query_aef16.yaml — attn_no_fp + the pixel's AlphaEarth PCA-16
+# embedding and its 3x3 mean (32 features) as the pixel-question features (no f_p).
+# Paired control: attn_no_fp. Only the keys below differ from configs/anchor.yaml.
+base: ../anchor.yaml
+model:
+  fusion_mlp: false
+  query_features: [aef_pca16, aef_pca16_mean3x3]

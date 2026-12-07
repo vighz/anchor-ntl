@@ -1,0 +1,32 @@
+# anchor-ntl global settings (Phase 0 discovery filled the paths; see DATA_INVENTORY.md)
+model_name_ref: anchor_ntl/config.py:MODEL_NAME
+workspace_root: <WORKSPACE>
+ntl_root: <NTL_ROOT>          # read-only, shared
+h5_root: <NTL_ROOT>/h5_tiles  # raw VNP46A2 tiles (QF layers live only here)
+data_roots:
+  columbus: <NTL_ROOT>/Columbus
+  phoenix:  <NTL_ROOT>/Phoenix
+  dfw:      <NTL_ROOT>/Dallas-Fort Worth
+  cairo:    <NTL_ROOT>/Cairo
+  paris:    <NTL_ROOT>/Paris
+  xian:     <NTL_ROOT>/西安
+cmvit_manuscript: <CMVIT_MANUSCRIPT_PDF>
+cmvit_models: <WORKSPACE>/REU-2025-Orry-main/models/models
+optional_extra_cities: []
+allow_download: false
+gpu_ids: [0]
+gpu_mem_fraction: 0.45
+max_concurrent_gpu_jobs: 1
+cpu_workers: 24
+seeds: [0, 1, 2, 3, 4]
+loco_seeds_expensive: [0, 1, 2]       # for diffusion (CMViT retrain deferred)
+gpu_hour_budget_total: null          # plan budget ignored for this run (user)
+masks_real_per_date: 20
+masks_synth_per_date: 10
+splits: per-city, see anchor_ntl/splits.py   # 2026-10-14
+exclude_dates: [2024-07-24]
+regression_tolerance: 0.0005
+include_retrieval_row: RESOLVED    # 2026-10-19: retrieval is part of ANCHOR itself
+anchor_config: configs/anchor.yaml   # ANCHOR = retrieval dual encoder (2026-10-19); checkpoints/anchor/
+anchor_config_previous: fusion-prior-ablation-ntl/configs/p30_ep200__attention.yaml   # ANCHOR-200 (2026-10-14)
+track_a_masks: frozen/track_a

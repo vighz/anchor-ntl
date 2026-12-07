@@ -1,0 +1,15 @@
+# Python packages for the paper model (ANCHOR_improved/) and the benchmark framework (anchor_ntl/).
+# Versions are the ones this release was checked with (Python 3.11.13); the paper's checkpoints
+# were trained on OSC Pitzer with Python 3.10.19 and torch 2.8.0+cu126.
+torch          # checked: 2.5.1 (release checks), 2.8.0 (training)
+numpy          # checked: 2.4.6
+pandas         # checked: 3.0.3
+scipy          # checked: 1.17.1 (KD-tree neighbour search)
+pyyaml         # checked: 6.0.3
+einops         # checked: 0.8.2 (official Senseiver code, imported at start-up)
+
+# Optional, only for the baselines and for rebuilding data_products/ from raw tiles:
+#   timm      CMViT's released model code (registry methods cmvit*)
+#   rasterio  reading VNP46A2 GeoTIFFs (data builders, ANCHOR_improved/scripts/build_last30_prior.py)
+#   h5py      reading VNP46A2 HDF5 tiles (anchor_ntl/data/h5tiles.py)
+#   pillow    anchor_ntl/priors/strict_bank.py

@@ -1,0 +1,38 @@
+# small-model arm with a second (prior) encoder: S20 + narrow E2 (F01's E2 shape at width 16, narrow stem)
+base: ../../base.yaml
+experiment:
+  id: S20E2s
+  variant: small:S20E2s
+  phase: 10
+  description: "S20 plus a separate P30 encoder E2 at width 16 (stem 8/16, pyramid 56+28, 1 Swin per level); 15 % under CMViT size"
+  information_regime: causal
+data:
+  e1_residual_input: true
+  retrieval_kind: resid_rawy
+  e2_channels:
+  - p30
+  early_concat_channels:
+  - p30
+model:
+  e1:
+    patch_size: 4
+    latent_count: 4
+    latent_dim: 16
+    pos_embed: sincos
+    dim: 16
+    spatial_layers: 2
+    temporal_layers: 1
+  e2:
+    enabled: true
+    dim: 16
+    pyramid: [56, 28]
+    swin_layers: 1
+    stem_channels: [8, 16]
+  query:
+    global_read: true
+    dim: 16
+    pos_bands: 8
+  retrieval:
+    dim: 16
+train:
+  epochs: 800

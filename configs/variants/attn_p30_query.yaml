@@ -1,0 +1,8 @@
+# configs/variants/attn_p30_query.yaml — attention-only fusion; the pixel question keeps only
+# the pixel's own p30 (the 3x3 mean, 3x3 sd, gradient and p_std30 are dropped). Tests whether
+# the K=32 retrieval read makes f_p's local texture features redundant.
+# Only the keys below differ from configs/anchor.yaml.
+base: ../anchor.yaml
+model:
+  fusion_mlp: false
+  query_features: [p30]

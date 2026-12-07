@@ -1,0 +1,9 @@
+# configs/variants/attn_no_fp.yaml — attention-only fusion (no fusion MLP) and NO local prior
+# features f_p in the pixel question: q = [position code | reserved zeros | learned]. The pixel's
+# own p30 still anchors the residual head and reaches E2 and the retrieval tokens.
+# Control for the attn_no_fp_* daytime-layer arms. Earlier no-f_p run (with the fusion MLP):
+# 0.8476 +/- 0.0007. Only the keys below differ from configs/anchor.yaml.
+base: ../anchor.yaml
+model:
+  fusion_mlp: false
+  n_prior_features: 0

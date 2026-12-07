@@ -1,0 +1,6 @@
+# configs/variants/no_linear_loss.yaml — log-space loss only (no CMViT linear-z term).
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: closest: p30_ep200_retr32__attention (also had live helper stats and blanking); result: 0.8517 +/- 0.0006 (closest arm). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+loss:
+  lin_weight: 0.0

@@ -1,0 +1,61 @@
+# configs/anchor.yaml — ANCHOR, the main model (designated 2026-10-19).
+#
+# Retrieval dual-encoder Senseiver: encoder 1 reads tonight's visible pixels, encoder 2 the
+# strict 30-night prior image; attention fusion; per-pixel decoder with local prior
+# features, a read of the 32 nearest visible pixels, and the residual head
+# y = p30 + alpha * sigma * r. Trained with the log-space loss + 0.02 x CMViT's linear loss.
+#
+# Every value equals the trained run's hyper-parameters
+# (fusion-prior-ablation-ntl/configs/p30_ep200_retr32lin_simple__attention.yaml). The three
+# published checkpoints carry this same configuration inside them (checkpoints/anchor/).
+# Results on CMViT's test: R2_COD 0.8540 +/- 0.0004, MAE 1.995, RMSE 6.219 (3 seeds).
+
+model:
+  height: 224
+  width: 224
+  pos_bands: 32                 # Fourier position code: 4 x 32 = 128 channels
+  token_width: 64               # encoder token projection
+  n_latents: 4                  # latent array: 4 latents x 16 channels per encoder
+  latent_width: 16
+  n_rounds: 3                   # 1 own round + 1 shared round applied twice
+  enc_cross_heads: 2
+  enc_self_heads: 2
+  enc_self_layers: 3
+  prior_channels: [p30]         # encoder 2 image channels (standardised)
+  fusion_heads: 2
+  n_prior_features: 5           # f_p in the pixel question: p30, 3x3 mean, 3x3 sd, gradient, p_std30
+  fp_width: 16
+  query_width: 16
+  reserved_query_channels: 4    # always-zero slots kept for the trained weights (docs/legacy/ARCHITECTURE_B01.md)
+  decoder_heads: 1
+  retrieval_k: 32               # nearest visible pixels read by each hidden pixel
+  retrieval_token_width: 64
+  retrieval_heads: 1
+  residual_head: true
+  prior_dropout: 0.3            # training only: per-query zeroing of f_p
+  e2_dropout: 0.0               # training only: per-night zeroing of encoder 2's image (off)
+  # data constants: normalisation of the Columbus field, the anomaly scale and the f_p
+  # standardiser, all fitted on training nights only (dual-encoder-senseiver-ntl/data/)
+  log_lmin: 0.0
+  log_lmax: 8.240411758422852
+  sigma_anom: 0.03793291002511978
+  fp_mean: [0.15749099850654602, 0.1574694812297821, 0.01979435607790947, 0.022657910361886024, 0.04236443713307381]
+  fp_std: [0.12745416164398193, 0.12459063529968262, 0.01897807978093624, 0.024355676025152206, 0.018603986129164696]
+
+train:
+  city: columbus
+  epochs: 200
+  lr: 0.0001                    # Adam, no weight decay, no schedule
+  batch_frames: 3
+  batch_pixels: 2048
+  mask_min: 0.65                # training cloud masks hide U(0.65, 0.85) of the patches
+  mask_max: 0.85
+  val_masks: 2
+  val_pixels: 4096
+  val_mask_seed: 20231
+  num_workers: 6
+
+loss:
+  lambda_anom: 1.0
+  lin_weight: 0.02
+  huber_delta: 1.0

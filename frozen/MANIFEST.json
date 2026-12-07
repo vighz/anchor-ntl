@@ -1,0 +1,324 @@
+{
+  "built": "2026-10-14",
+  "base_seed": 20261012,
+  "anchor_min_valid": 0.9,
+  "source_min_visible": 0.05,
+  "missingness_range": [
+    0.1,
+    0.95
+  ],
+  "bins": [
+    [
+      0.1,
+      0.15
+    ],
+    [
+      0.15,
+      0.2
+    ],
+    [
+      0.2,
+      0.25
+    ],
+    [
+      0.25,
+      0.3
+    ],
+    [
+      0.3,
+      0.35
+    ],
+    [
+      0.35,
+      0.4
+    ],
+    [
+      0.4,
+      0.45
+    ],
+    [
+      0.45,
+      0.5
+    ],
+    [
+      0.5,
+      0.55
+    ],
+    [
+      0.55,
+      0.6
+    ],
+    [
+      0.6,
+      0.65
+    ],
+    [
+      0.65,
+      0.7
+    ],
+    [
+      0.7,
+      0.75
+    ],
+    [
+      0.75,
+      0.8
+    ],
+    [
+      0.8,
+      0.85
+    ],
+    [
+      0.85,
+      0.9
+    ],
+    [
+      0.9,
+      0.95
+    ]
+  ],
+  "per_anchor": {
+    "real_curve": 10,
+    "real_natural": 10,
+    "real_xcity": 5,
+    "synth_noise": 5,
+    "synth_box": 5
+  },
+  "min_eval_px": 200,
+  "exclude": [
+    "2024-07-24"
+  ],
+  "splits": {
+    "columbus": {
+      "train": [
+        "2012-01-19",
+        "2023-03-11"
+      ],
+      "val": [
+        "2023-03-12",
+        "2024-03-11"
+      ],
+      "test": [
+        "2024-03-12",
+        "2025-01-31"
+      ]
+    },
+    "phoenix": {
+      "train": [
+        "2012-01-19",
+        "2023-01-14"
+      ],
+      "val": [
+        "2023-01-15",
+        "2024-01-14"
+      ],
+      "test": [
+        "2024-01-15",
+        "2025-01-31"
+      ]
+    },
+    "dfw": {
+      "train": [
+        "2012-01-19",
+        "2023-03-11"
+      ],
+      "val": [
+        "2023-03-12",
+        "2024-03-11"
+      ],
+      "test": [
+        "2024-03-12",
+        "2025-01-31"
+      ]
+    },
+    "cairo": {
+      "train": [
+        "2012-01-19",
+        "2023-03-11"
+      ],
+      "val": [
+        "2023-03-12",
+        "2024-03-11"
+      ],
+      "test": [
+        "2024-03-12",
+        "2025-01-31"
+      ]
+    },
+    "paris": {
+      "train": [
+        "2012-01-19",
+        "2023-01-18"
+      ],
+      "val": [
+        "2023-01-19",
+        "2024-01-18"
+      ],
+      "test": [
+        "2024-01-19",
+        "2025-01-31"
+      ]
+    },
+    "xian": {
+      "train": [
+        "2012-01-19",
+        "2023-01-02"
+      ],
+      "val": [
+        "2023-01-03",
+        "2024-01-02"
+      ],
+      "test": [
+        "2024-01-03",
+        "2025-01-31"
+      ]
+    }
+  },
+  "summary": {
+    "val/columbus": {
+      "n_anchor_dates": 91,
+      "n_instances": 3185,
+      "first_anchor": "2023-03-15",
+      "last_anchor": "2024-03-11",
+      "n_source_masks": 248,
+      "curve_nearest_fallbacks": 0,
+      "median_n_eval": 26707
+    },
+    "val/phoenix": {
+      "n_anchor_dates": 157,
+      "n_instances": 5495,
+      "first_anchor": "2023-01-19",
+      "last_anchor": "2024-01-13",
+      "n_source_masks": 325,
+      "curve_nearest_fallbacks": 0,
+      "median_n_eval": 19074
+    },
+    "val/dfw": {
+      "n_anchor_dates": 129,
+      "n_instances": 4515,
+      "first_anchor": "2023-03-25",
+      "last_anchor": "2024-03-10",
+      "n_source_masks": 273,
+      "curve_nearest_fallbacks": 0,
+      "median_n_eval": 24092
+    },
+    "val/cairo": {
+      "n_anchor_dates": 195,
+      "n_instances": 6825,
+      "first_anchor": "2023-03-12",
+      "last_anchor": "2024-03-10",
+      "n_source_masks": 343,
+      "curve_nearest_fallbacks": 2,
+      "median_n_eval": 14001
+    },
+    "val/paris": {
+      "n_anchor_dates": 56,
+      "n_instances": 1960,
+      "first_anchor": "2023-01-31",
+      "last_anchor": "2024-01-16",
+      "n_source_masks": 209,
+      "curve_nearest_fallbacks": 0,
+      "median_n_eval": 24557
+    },
+    "val/xian": {
+      "n_anchor_dates": 101,
+      "n_instances": 3535,
+      "first_anchor": "2023-01-08",
+      "last_anchor": "2024-01-02",
+      "n_source_masks": 248,
+      "curve_nearest_fallbacks": 0,
+      "median_n_eval": 23285
+    },
+    "test/columbus": {
+      "n_anchor_dates": 81,
+      "n_instances": 2835,
+      "first_anchor": "2024-03-12",
+      "last_anchor": "2025-01-30",
+      "n_source_masks": 209,
+      "curve_nearest_fallbacks": 1,
+      "median_n_eval": 22907
+    },
+    "test/phoenix": {
+      "n_anchor_dates": 144,
+      "n_instances": 5040,
+      "first_anchor": "2024-01-15",
+      "last_anchor": "2025-01-31",
+      "n_source_masks": 316,
+      "curve_nearest_fallbacks": 0,
+      "median_n_eval": 16344
+    },
+    "test/dfw": {
+      "n_anchor_dates": 122,
+      "n_instances": 4270,
+      "first_anchor": "2024-03-12",
+      "last_anchor": "2025-01-31",
+      "n_source_masks": 247,
+      "curve_nearest_fallbacks": 2,
+      "median_n_eval": 22327
+    },
+    "test/cairo": {
+      "n_anchor_dates": 154,
+      "n_instances": 5390,
+      "first_anchor": "2024-03-12",
+      "last_anchor": "2025-01-31",
+      "n_source_masks": 284,
+      "curve_nearest_fallbacks": 83,
+      "median_n_eval": 11384
+    },
+    "test/paris": {
+      "n_anchor_dates": 41,
+      "n_instances": 1435,
+      "first_anchor": "2024-01-19",
+      "last_anchor": "2025-01-31",
+      "n_source_masks": 188,
+      "curve_nearest_fallbacks": 0,
+      "median_n_eval": 26772
+    },
+    "test/xian": {
+      "n_anchor_dates": 97,
+      "n_instances": 3395,
+      "first_anchor": "2024-01-03",
+      "last_anchor": "2025-01-29",
+      "n_source_masks": 244,
+      "curve_nearest_fallbacks": 0,
+      "median_n_eval": 23692
+    }
+  },
+  "sha256": {
+    "city_stats.json": "863c98b911c1c56c88a690308f98898f0389c36efaf3bb4bb3fd53b287df7adf",
+    "evalset_test_cairo.csv": "2692d9c543854dbf152bf0019cb29505913b0487d0c7f7b42271ce172d10e820",
+    "evalset_test_cairo.npz": "ae6313b3e02b639f41abc249414d3784d70a11c5e71b10074a6b63ab09b0cc09",
+    "evalset_test_columbus.csv": "e5e34f24d3bbb894221d3f9fc1341538952848de18fddb9eaaa532b327de0403",
+    "evalset_test_columbus.npz": "6ff423981f3a763abccc11423c8dbbf93f7bc53cfd9e47a00c7c117a3dd40a68",
+    "evalset_test_dfw.csv": "c23011df835acda66b6803fb592a2a87a9d39f45925de7d2755f18bb110682e0",
+    "evalset_test_dfw.npz": "84ad9fc7405ae602c515a41926e4d2883ac02525f941521c983b326d9bf7abd6",
+    "evalset_test_paris.csv": "ae56fbbe449f3897716e262faaebafd7682bef1ac9f0aa2684d28b4f745a6ac8",
+    "evalset_test_paris.npz": "97d9d1942b101642beb5a924c6587eb3351a656855255a6e632aab097b2b35c1",
+    "evalset_test_phoenix.csv": "4b44a30bb9e22d07cbd55f01b2ad65d2add60b3f510c91c311684836f5118fe9",
+    "evalset_test_phoenix.npz": "074706971d8cde9779bb9b47add554e97eb223241e95dff3f344345993b78f3d",
+    "evalset_test_xian.csv": "9f0b91c985be0ee106610b5231bf2ca35aed1e091d0647a1bf19b18f13b2c0fb",
+    "evalset_test_xian.npz": "46af34976e904add77af4d618a25078d554d84ec1eb2b9df461a1cca4dc755e2",
+    "evalset_val_cairo.csv": "565339f0dcbdae60d5ab1f72dc09ba687594b6a5688b31784ae94f90adfc58d6",
+    "evalset_val_cairo.npz": "878b7852c8f32b3322e02362d94d25f74603068280c33d5759cd53ff07a92a23",
+    "evalset_val_columbus.csv": "d33e0925e572bb8cd841caef3e31ae60120e30e31785897fff06c3dd39f2835d",
+    "evalset_val_columbus.npz": "b29499ecac14c089f0c72756fc63e6063a130e9f8fe03ec505038a1a21cb3031",
+    "evalset_val_dfw.csv": "aac6d61c2afc46bf00f56c613e6e04a415c769e7200bf2dc9255fc45a4785137",
+    "evalset_val_dfw.npz": "5e6aca3450972fa1e59fb2263bcef4fdeb9791b175a1b58f3066fce54f833273",
+    "evalset_val_paris.csv": "907f350dd2fee6c14d1aa8a12f220afaf0f1856af3a5c94ffebfb4f960dda7b5",
+    "evalset_val_paris.npz": "e5731296c36d4e9e49b4432c008acbb542cedb2ad26fe29d5a69ae655e29445a",
+    "evalset_val_phoenix.csv": "42b88fc1d60eca6e83bec52b8bd27270adffdf252b0a70ce030663adbc75a919",
+    "evalset_val_phoenix.npz": "be06d106a398d85ca62ff1d8d92f341261e654a5c9c530ff4aec125a0b960d51",
+    "evalset_val_xian.csv": "619b555fe4c4e26847f11d4d1c5c958c48ed76ab4bfb8cd9c2c14c6a305eb5d7",
+    "evalset_val_xian.npz": "6d33d36a210e8e27c9e74f4fba30dd7aeae6ec898cea30142d036a36dd676527",
+    "mask_bank/cairo_source_masks.npz": "afaf4e71c8a1135befc10ee15a337520e817213cde29961953aea1cc116738ee",
+    "mask_bank/columbus_source_masks.npz": "d9d0fe5f073e3d5bf88e2c9854b275454e419220a9789d7094ff6428103b6b5e",
+    "mask_bank/dfw_source_masks.npz": "d74cfc32be4be34200c2126bd48f677cd12b2443597983b1088961ad15169f9a",
+    "mask_bank/mask_bank_index.csv": "3208586ad92ecc4b01d7c149a6edb541f80c611d69f16bd1fac2a0375e1903f8",
+    "mask_bank/paris_source_masks.npz": "62b5332e4d2138c16dd9d4f8f4828ff2bc975ccecc0a386835e7b76a6f1f9646",
+    "mask_bank/phoenix_source_masks.npz": "79866f121e7ea99b3bbebbc6538f68d8fea3f6f05f064fd07aa0a7b1b7d0ce6e",
+    "mask_bank/xian_source_masks.npz": "7d9e64a88a355e9f067765bfe388319ae059f118d1dfa7396ad7f8ca20c1c65b",
+    "strata_edges.json": "1668e846e1c3282ce2223d00e598f07d903dc975c4d47e065c16a4787849507a",
+    "track_a/masks_test_columbus.npz": "43cb56009209d90b8407126f13d2b8c283a24cad7d201950805e985d3a125221",
+    "track_a/split_columbus.json": "76b50374d969e7eedbbbbff22fcc6fee559c38a4ba4c89aa21fce5fb4247bf34"
+  }
+}

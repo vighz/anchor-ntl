@@ -1,0 +1,51 @@
+# cities wave on ANCHOR_composite (2026-11-29): the Columbus ANCHOR_composite run (800 ep) fine-tuned on cairo
+# with the S20E2s_FT_cairo recipe (lr 2e-5 cosine to 1e-6, 200 epochs, city feature stats). The prior on every
+# route is cairo's own shipped Last_30 (cache/priors/cairo_last30.npy, Columbus transform constants); mu_p / s_p
+# refitted on all cairo train nights at run start (feature_fit_nights: 0); sigma kept from the parent, as
+# S20E2s_FT keeps its parent's. Diff vs S20E2s_FT_cairo = the five ANCHOR_composite keys only.
+base: ../../base.yaml
+experiment:
+  id: ANCHOR_composite_FT_cairo
+  variant: cities:ANCHOR_composite_FT_cairo
+  phase: 10
+  description: ANCHOR_composite (Columbus, 800 ep) fine-tuned on cairo, lr 2e-5 cosine to 1e-6 over 200 epochs, city feature stats, city Last_30 prior
+  information_regime: causal
+data:
+  city: cairo
+  e1_residual_input: true
+  retrieval_kind: resid_rawy
+  prior: last30
+  feature_fit_nights: 0
+  e2_channels:
+  - last30
+  early_concat_channels:
+  - last30
+model:
+  e1:
+    patch_size: 4
+    latent_count: 4
+    latent_dim: 16
+    pos_embed: sincos
+    dim: 16
+    spatial_layers: 2
+    temporal_layers: 1
+  e2:
+    enabled: true
+    dim: 16
+    pyramid: [56, 28]
+    swin_layers: 1
+    stem_channels: [8, 16]
+  query:
+    global_read: true
+    dim: 16
+    pos_bands: 8
+  retrieval:
+    dim: 16
+  head:
+    sigma: 0.04384031598728761
+train:
+  epochs: 200
+  lr: 2.0e-05
+  lr_schedule: cosine_tail
+  lr_tail_start: 0
+  lr_min: 1.0e-06

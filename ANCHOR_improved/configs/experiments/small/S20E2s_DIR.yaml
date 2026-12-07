@@ -1,0 +1,48 @@
+# S20E2s anchor ablation: predict normalised radiance directly, no P30 output anchor. Identical to
+# S20E2s (33,843 params, same data, retrieval, loss terms, 800 epochs) except the head:
+#   S20E2s:     y = P30(x)  + alpha * 0.03793 * r
+#   S20E2s_DIR: y = 0.14564 + alpha * 0.13103 * r     (train-period mean / sd of normalised radiance,
+#               all 1,984 train nights, valid pixels; 78.2 M px)
+# P30 is still an INPUT on routes 1-4 (E1 residual channel, E1 early concat, E2, retrieval delta).
+# The anomaly loss term now regresses sigma*r on (truth - 0.14564) instead of (truth - P30).
+base: ../../base.yaml
+experiment:
+  id: S20E2s_DIR
+  variant: small:S20E2s_DIR
+  phase: 10
+  description: "S20E2s with a direct head (constant base 0.14564, scale 0.13103) instead of the P30 output anchor; P30 kept as input"
+  information_regime: causal
+data:
+  e1_residual_input: true
+  retrieval_kind: resid_rawy
+  e2_channels:
+  - p30
+  early_concat_channels:
+  - p30
+model:
+  e1:
+    patch_size: 4
+    latent_count: 4
+    latent_dim: 16
+    pos_embed: sincos
+    dim: 16
+    spatial_layers: 2
+    temporal_layers: 1
+  e2:
+    enabled: true
+    dim: 16
+    pyramid: [56, 28]
+    swin_layers: 1
+    stem_channels: [8, 16]
+  query:
+    global_read: true
+    dim: 16
+    pos_bands: 8
+  retrieval:
+    dim: 16
+  head:
+    anchor: none
+    direct_base: 0.14564158391482604
+    sigma: 0.13102809366438445
+train:
+  epochs: 800

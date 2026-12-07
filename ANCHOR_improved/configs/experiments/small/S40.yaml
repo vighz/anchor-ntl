@@ -1,0 +1,33 @@
+# small-model arm (reports: "Shrinking F01 to CMViT size"); F01_L400 recipe, architecture shrunk only
+base: ../../base.yaml
+experiment:
+  id: S40
+  variant: small:S40
+  phase: 10
+  description: "F01 at CMViT size: fixed sin-cos pos, no E2 (P30 into E1), dim 24, 2 Swin, 1 temporal block"
+  information_regime: causal
+data:
+  e1_residual_input: true
+  retrieval_kind: resid_rawy
+  e2_channels: []
+  early_concat_channels:
+  - p30
+model:
+  e1:
+    patch_size: 4
+    latent_count: 4
+    latent_dim: 16
+    pos_embed: sincos
+    dim: 24
+    spatial_layers: 2
+    temporal_layers: 1
+  e2:
+    enabled: false
+  query:
+    global_read: true
+    dim: 24
+    pos_bands: 16
+  retrieval:
+    dim: 24
+train:
+  epochs: 400

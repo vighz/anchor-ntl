@@ -1,0 +1,36 @@
+{
+  "checkpoint": "CMViT_NTL_twoin_v1_0.75/checkpoint-924.pth",
+  "params": 541612,
+  "norm": [
+    7.006749153137207,
+    17.97350311279297
+  ],
+  "date_file": "VNP46A2_DNB_BRDF-Corrected_NTL_qflag_t2023_01_08.tif",
+  "x2_file": "VNP46A2_Last_30_Clear_Average_qflag_t2023_01_08.tif",
+  "input_shape": [
+    224,
+    224
+  ],
+  "input_finite_frac": 0.7693718112244898,
+  "output_shape": [
+    224,
+    224
+  ],
+  "output_finite": true,
+  "output_min": -9.78879451751709,
+  "output_max": 412.7131652832031,
+  "output_mean": 7.610598087310791,
+  "input_radiance_min": 0.0,
+  "input_radiance_max": 292.8999938964844,
+  "x2_min": 0.45333331823349,
+  "x2_max": 370.6833190917969,
+  "patch_mask_frac": 0.75,
+  "device": "cpu",
+  "threads": 4,
+  "load_s": 9.001,
+  "forward_s": [
+    8.095,
+    4.344,
+    4.73
+  ]
+}

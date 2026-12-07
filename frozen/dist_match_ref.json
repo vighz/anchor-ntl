@@ -1,0 +1,5 @@
+{
+  "mu": 0.14623168110847473,
+  "sd": 0.13165582716464996,
+  "definition": "Columbus finite train-window pixels, log1p+minmax space, every ~len/400-th train night"
+}

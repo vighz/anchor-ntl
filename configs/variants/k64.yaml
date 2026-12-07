@@ -1,0 +1,6 @@
+# configs/variants/k64.yaml — K = 64.
+# Only the keys below differ from configs/anchor.yaml.
+# Tested as: p30_ep200_retr64lin_simple__attention (seed 0); result: 0.8538 (seed 0). See docs/legacy/VARIANTS_B01.md.
+base: ../anchor.yaml
+model:
+  retrieval_k: 64

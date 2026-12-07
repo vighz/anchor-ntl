@@ -1,0 +1,51 @@
+# ANCHOR_composite (2026-11-28): S20E2s with CMViT's 30-observation composite (shipped Last_30 = linear
+# mean of the last 30 MQF=0 observations strictly before t) replacing strict P30 EVERYWHERE P30 enters:
+#   (1) E1 residual channel (y - C), (2) E1 early concat, (3) E2 input, (4) retrieval delta y - C,
+#   (5) output anchor y = C + alpha * sigma * r, and the anomaly loss term (sigma r - (y - C)).
+# Composite in normalised log space: x = clip(log1p(L) / 8.2404118, 0, 1) (scripts/build_last30_prior.py,
+# cache/priors/columbus_last30.{npy,json}). Statistics refitted on ALL 1,984 train nights:
+#   mu_p 0.14560495, s_p 0.12615932 (E2 / early-concat standardiser; fitted at run start with
+#   feature_fit_nights: 0, checked against the build json), sigma = sd(truth - C) over every valid
+#   train pixel = 0.04384032 (P30 on the same basis: 0.04325567; S20E2s keeps the inherited 0.03793291).
+# Everything else identical to S20E2s (33,843 params, 800 epochs, Adam 1e-4, val-loss checkpoint).
+base: ../../base.yaml
+experiment:
+  id: ANCHOR_composite
+  variant: small:ANCHOR_composite
+  phase: 10
+  description: "S20E2s with the shipped 30-observation composite (Last_30) replacing P30 on all five routes and in the loss; mu_p, s_p, sigma refitted on all train nights"
+  information_regime: causal
+data:
+  e1_residual_input: true
+  retrieval_kind: resid_rawy
+  prior: last30
+  feature_fit_nights: 0
+  e2_channels:
+  - last30
+  early_concat_channels:
+  - last30
+model:
+  e1:
+    patch_size: 4
+    latent_count: 4
+    latent_dim: 16
+    pos_embed: sincos
+    dim: 16
+    spatial_layers: 2
+    temporal_layers: 1
+  e2:
+    enabled: true
+    dim: 16
+    pyramid: [56, 28]
+    swin_layers: 1
+    stem_channels: [8, 16]
+  query:
+    global_read: true
+    dim: 16
+    pos_bands: 8
+  retrieval:
+    dim: 16
+  head:
+    sigma: 0.04384031598728761
+train:
+  epochs: 800

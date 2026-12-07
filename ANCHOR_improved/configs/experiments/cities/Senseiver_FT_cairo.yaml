@@ -1,0 +1,32 @@
+# Senseiver baseline (Columbus, configs/experiments/senseiver/Senseiver.yaml) fine-tuned on cairo with the ANCHOR
+# (S20E2s_FT) city recipe: lr 2e-5 cosine to 1e-6 over 200 epochs, min city-val-loss checkpoint (2026-11-29).
+# Differs from the parent only in data.city and the continuation-style lr keys; early stopping off (as S20E2s_FT).
+base: ../../base.yaml
+experiment:
+  id: Senseiver_FT_cairo
+  variant: cities:Senseiver_FT_cairo
+  phase: 11
+  description: Senseiver (Columbus) fine-tuned on cairo, lr 2e-5 cosine to 1e-6 over 200 epochs
+  information_regime: causal
+data:
+  city: cairo
+  frames: 1
+  retrieval_kind: none
+  e2_channels: []
+model:
+  arch: senseiver
+  senseiver:                   # official 'pipe' README example widths (user choice 2026-11-29): Nc 32, N_Qin 64
+    preproc_ch: 32
+    num_latents: 64
+    latent_channels: 32
+    dec_preproc_ch: 32
+  e2:
+    enabled: false
+train:
+  epochs: 200
+  lr: 2.0e-05
+  lr_schedule: cosine_tail
+  lr_tail_start: 0
+  lr_min: 1.0e-06
+loss:
+  kind: mse

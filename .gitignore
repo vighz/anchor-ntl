@@ -1,0 +1,20 @@
+data_products/
+runs/
+logs/*.log
+__pycache__/
+*.pyc
+reports/_src/
+logs_osc/
+results/track_a_osc/
+logs/*.sh
+
+# paper model (ANCHOR_improved/): derived caches (the Last_30 composite banks come from Zenodo,
+# docs/DATA.md), training and scoring outputs (runs/ above covers ANCHOR_improved/runs/), logs
+ANCHOR_improved/cache/
+ANCHOR_improved/logs/
+ANCHOR_improved/predictions/
+ANCHOR_improved/.code_version
+# credentials are never committed (the download script reads EARTHDATA_USER / EARTHDATA_PASS)
+.netrc
+.Renviron
+.env

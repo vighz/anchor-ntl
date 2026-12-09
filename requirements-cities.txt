@@ -1,0 +1,23 @@
+# Pinned environment of the 30 city fine-tunes in checkpoints/paper/ (S20E2s_FT_* and
+# ANCHOR_composite_FT_*, 5 cities x seeds 42-44): Python 3.11.13, torch 2.5.1+cu121 (CUDA 12.1),
+# trained on an RTX 4090 workstation. The same environment ran the release checks. Versions read
+# from that environment on 2026-12-08; they match the python / torch fields of the 30 run.json files.
+#
+#   python3.11 -m venv .venv && . .venv/bin/activate
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+#   pip install -r requirements-cities.txt
+torch==2.5.1
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+PyYAML==6.0.3
+einops==0.8.2
+fairscale==0.4.13
+
+# Optional, with the versions of the same environment (see requirements.txt for what needs them):
+# h5py==3.16.0
+# pillow==12.2.0
+# rasterio==1.4.4
+# matplotlib==3.11.0
+# pytorch-lightning==2.6.5
+# timm==0.4.12

@@ -1,0 +1,37 @@
+anchor-ntl
+Copyright (c) 2026 Vighnesh Prabhu, Shayan Mazloom, Jieun Hur, Abdollah Shafieezadeh, The Ohio State University
+
+This repository is released under the MIT licence (LICENSE), except for the third-party material
+listed in third_party/LICENSE-NOTICE.md, which keeps its own licence.
+
+-------------------------------------------------------------------------------------------------
+Perceiver IO (Apache License 2.0)
+-------------------------------------------------------------------------------------------------
+
+This product includes software derived from Perceiver IO, https://github.com/krasserm/perceiver-io,
+by Martin Krasser and Christoph Stumpf, licensed under the Apache License, Version 2.0. A copy of
+that licence is in third_party/perceiver_io/LICENSE (the upstream LICENSE file, unchanged; the
+upstream repository has no NOTICE file).
+
+The Perceiver IO code reaches this repository through Senseiver (Santos et al. 2023,
+https://github.com/OrchardLANL/Senseiver; copyright 2020 Triad National Security, LLC; BSD-3-Clause),
+whose model code states that it "is modified from https://github.com/krasserm/perceiver-io"
+(third_party/senseiver_none/code/senseiver/model.py, lines 9-10). The files concerned:
+
+  third_party/senseiver_none/code/senseiver/
+      The official Senseiver code, redistributed unchanged under its BSD-3-Clause licence
+      (LICENSE.md in that folder). model.py contains the Perceiver-IO-derived network.
+
+  anchor_ntl/model/blocks.py, anchor_ntl/model/encoders.py
+      Our implementation of Senseiver's Perceiver attention blocks and latent encoder (used by the
+      earlier ANCHOR-B01 model), written to reproduce Senseiver's parameter names and numerics so
+      that the B01 checkpoints load. MIT licence.
+
+  ANCHOR_improved/src/anchor_improved/models/senseiver.py
+      Imports the official Senseiver Encoder and Decoder unchanged and contains none of their code.
+      MIT licence.
+
+The paper model (ANCHOR = S20E2s) contains none of this code and does not call it: its attention
+blocks are a separate implementation (ANCHOR_improved/src/anchor_improved/models/blocks.py, PyTorch
+scaled-dot-product attention). The training and scoring entry points still load the Senseiver
+module at start-up, for the Senseiver baseline architecture.

@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.0.1 (unreleased)
+
+Added
+- `NOTICE`: credits Perceiver IO (https://github.com/krasserm/perceiver-io, Apache-2.0), from which
+  the vendored Senseiver model code derives, and lists the files concerned.
+- `third_party/perceiver_io/LICENSE`: the Apache License 2.0 text, copied unchanged from the
+  Perceiver IO repository (SHA-256 cfc7749b...; upstream has no NOTICE file).
+- `requirements-columbus.txt` (Python 3.10.19, torch 2.8.0+cu126) and `requirements-cities.txt`
+  (Python 3.11.13, torch 2.5.1+cu121): exact pins of the two environments the 6 Columbus
+  checkpoints and the 30 city fine-tunes were trained in.
+
+Fixed
+- `requirements.txt` lists `fairscale`. The official Senseiver code imports it, and the training
+  and scoring entry points load that code at start-up, so the GPU spot check
+  (`score_checkpoint.py`) stopped with `ModuleNotFoundError` on a fresh install.
+- `requirements.txt` no longer attributes Python 3.10.19 / torch 2.8.0 to every checkpoint: that
+  holds for the Columbus runs only.
+
+No code, weights, configs or results changed.
+
 ## 1.0.0 (2026-12-07): public release
 
 The first public version, published at https://github.com/vighz/anchor-ntl as a single commit

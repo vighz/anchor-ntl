@@ -17,7 +17,8 @@ from which the Columbus headline tables can be recomputed on a CPU without downl
 ## Install
 
 Python 3.11. The release was checked with 3.11.13. The Columbus checkpoints were trained with
-Python 3.10.19 and torch 2.8.0, the city fine-tunes with Python 3.11.13 and torch 2.5.1.
+Python 3.10.19 and torch 2.8.0, the city fine-tunes with Python 3.11.13 and torch 2.5.1; exact pins
+of both environments are in `requirements-columbus.txt` and `requirements-cities.txt`.
 
 ```bash
 git clone https://github.com/vighz/anchor-ntl.git && cd anchor-ntl

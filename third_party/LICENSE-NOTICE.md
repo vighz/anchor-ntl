@@ -50,7 +50,8 @@ National Laboratory), redistributed unchanged under its BSD-3-Clause licence. Th
 licence text is in `third_party/senseiver_none/code/senseiver/LICENSE.md` (copied from the
 upstream repository on 2026-12-07). Its model code derives from Perceiver IO
 (https://github.com/krasserm/perceiver-io, Apache-2.0). `ANCHOR_improved/src/anchor_improved/models/senseiver.py`
-imports that code unchanged and contains none of it.
+imports that code unchanged and contains none of it. The Perceiver IO attribution and the files it
+covers are in `../NOTICE`; the Apache License 2.0 text is in `perceiver_io/LICENSE`.
 
 ## CC BY-NC 4.0: full text
 

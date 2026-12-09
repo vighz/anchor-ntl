@@ -1,0 +1,23 @@
+# Pinned environment of the 6 Columbus training runs in checkpoints/paper/ (ANCHOR = S20E2s and the
+# same-input variant ANCHOR_composite, seeds 42-44): Python 3.10.19, torch 2.8.0+cu126 (CUDA 12.6),
+# trained on OSC Pitzer V100 GPUs. Versions read from that environment on 2026-12-08; they match the
+# python / torch fields of the six run.json files.
+#
+#   python3.10 -m venv .venv && . .venv/bin/activate
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu126
+#   pip install -r requirements-columbus.txt
+torch==2.8.0
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+PyYAML==6.0.3
+einops==0.8.1
+fairscale==0.4.13
+
+# Optional, with the versions of the same environment (see requirements.txt for what needs them):
+# h5py==3.16.0
+# pillow==11.3.0
+# rasterio==1.4.4
+# matplotlib==3.10.7
+# pytorch-lightning==2.6.5
+# timm: not installed in this environment (only the CMViT baselines need it)

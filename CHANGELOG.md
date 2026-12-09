@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.1 (unreleased)
+## 1.0.1 (2026-12-09)
 
 Added
 - `NOTICE`: credits Perceiver IO (https://github.com/krasserm/perceiver-io, Apache-2.0), from which

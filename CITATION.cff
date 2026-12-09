@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "ANCHOR: Attention over neighbours conditioned on a historical reference"
-version: 1.0.0
-date-released: 2026-12-07
+version: 1.0.1
+date-released: 2026-12-09
 repository-code: "https://github.com/vighz/anchor-ntl"
 license: MIT
 abstract: >-
